@@ -1142,7 +1142,7 @@ Half-formed ones are welcome.</p>
 </div>
 <h2>By email</h2>
 <p>If you would rather not open the app &mdash; or the app is the problem
-&mdash; write to <a href="mailto:support@getsimplefinance.com">support@getsimplefinance.com</a>.</p>
+&mdash; write to <a class="em" data-u="support" data-d="getsimplefinance.com" href="#">support [at] getsimplefinance [dot] com</a>.</p>
 <p>This is a separate mailbox from the in-app one, read by the same person. It
 is also where the app falls back to if it cannot send for you, which happens
 when you are not signed into iCloud. Replies come back by email, and usually go
@@ -1761,4 +1761,4 @@ and we will work from that.</p></div></div></main><footer class="sp-foot">
   }
 })();
 </script>
-</body></html>
+<script>document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mail'+'to:'+e;a.textContent=e})</script></body></html>

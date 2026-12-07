@@ -369,7 +369,7 @@
 </main>
 
 <footer>
-  Simple Finance is made by an independent developer. Questions: <a href="mailto:support@getsimplefinance.com">support@getsimplefinance.com</a>
+  Simple Finance is made by an independent developer. Questions: <a class="em" data-u="support" data-d="getsimplefinance.com" href="#">support [at] getsimplefinance [dot] com</a>
 </footer>
 
 <script>
@@ -450,5 +450,5 @@
   vids.forEach(function (v) { io.observe(v); });
 })();
 </script>
-</body>
+<script>document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mail'+'to:'+e;a.textContent=e})</script></body>
 </html>
