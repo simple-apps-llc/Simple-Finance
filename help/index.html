@@ -1,1 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Simple Finance Help Center</title><link rel="canonical" href="https://getsimplefinance.com/support"><meta http-equiv="refresh" content="0;url=../support"><meta name="robots" content="noindex,follow"></head><body><p><a href="../support">Simple Finance Help Center</a></p></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Simple Finance Help Center</title><link rel="canonical" href="https://getsimplefinance.com/support"><meta http-equiv="refresh" content="0;url=../support"><meta name="robots" content="noindex,follow"></head><body><p><a href="../support">Simple Finance Help Center</a></p><!-- getsimplefinance.com page counter (12-06). Daily totals only, no cookies, no IDs. Goes before </body> on every page. -->
+<script>
+(function(){try{
+var u="https://usage.getsimplefinance.com/v1/site",n=1;
+try{var s=window.sessionStorage;n=s.getItem("sfv")?0:1;s.setItem("sfv","1")}catch(e){}
+var h="";try{h=new URL(document.referrer).hostname.replace(/^www\./,"")}catch(e){}
+var r=!h?"direct":/(^|\.)getsimplefinance\.com$|github\.io$/.test(h)?"internal":/(^|\.)google\./.test(h)?"google":/(^|\.)bing\.com$/.test(h)?"bing":/duckduckgo\.com$/.test(h)?"duckduckgo":/(^|\.)yahoo\./.test(h)?"yahoo":/(^|\.)apple\.com$/.test(h)?"apple":/reddit\.com$/.test(h)?"reddit":/^(x\.com|t\.co|twitter\.com)$/.test(h)?"x":/facebook\.com$|^fb\.me$/.test(h)?"facebook":/instagram\.com$/.test(h)?"instagram":/tiktok\.com$/.test(h)?"tiktok":/youtube\.com$|^youtu\.be$/.test(h)?"youtube":/linkedin\.com$|^lnkd\.in$/.test(h)?"linkedin":/chatgpt\.com$|openai\.com$/.test(h)?"chatgpt":"other";
+function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
+send(location.pathname,n);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+}catch(e){}})();
+</script>
+</body></html>

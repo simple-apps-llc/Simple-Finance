@@ -1496,8 +1496,8 @@ body.nav-l .lp-index i{background:rgba(12,31,54,.22)}
   <div class="lp-horizon" aria-hidden="true"></div>
   <div class="lp-grain" aria-hidden="true"></div>
   <div class="lp-hero-copy">
-    <a class="lp-eyebrow" href="whats-new"><span class="lp-pulse"></span>Coming soon
-      <b>What’s new in 3.0</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="lp-eyebrow" href="whats-new"><span class="lp-pulse"></span>Out now
+      <b>What’s new in 3.4</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <h1 class="lp-h1" aria-label="Your whole financial life. On nobody&rsquo;s server but Apple&rsquo;s.">
       <span class="ln" aria-hidden="true"><span class="w" style="--wi:0">Your</span> <span class="w" style="--wi:1">whole</span> <span class="w" style="--wi:2">financial</span> <span class="w" style="--wi:3">life.</span></span>
       <span class="ln ln2" aria-hidden="true"><span class="w" style="--wi:0">On</span> <em class="w" style="--wi:1">nobody’s</em> <span class="w" style="--wi:2">server</span> <span class="w" style="--wi:3">but</span> <span class="w" style="--wi:4">Apple’s.</span></span>
@@ -1822,10 +1822,10 @@ aria-label="Your Mac, iPhone, iPad and Apple Watch sync with your own private iC
 <div class="lp-hbar" aria-hidden="true"><i></i></div></div>
 </section><section class="lp-sec lp-cmp tone-l" data-tone="l"><a class="lp-cmp-card rv" href="whats-new">
 <span class="lp-cmp-bd" aria-hidden="true"></span>
-<span class="lp-kicker">Coming soon</span>
-<span class="lp-cmp-h">What&rsquo;s new in 3.0: a new look, a 3D Fin who does things for you, and sharing rebuilt around&nbsp;people.</span>
-<span class="lp-cmp-p">A preview of the next update for iPhone, iPad and Mac.</span>
-<span class="lp-cmp-go">See what&rsquo;s coming <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></section><section class="lp-sec lp-cmp tone-l" data-tone="l"><a class="lp-cmp-card rv" href="compare">
+<span class="lp-kicker">Out now &middot; 3.4</span>
+<span class="lp-cmp-h">What&rsquo;s new in 3.4: a friendlier first day, numbers that agree on every screen, and an app that feels at home in more&nbsp;countries.</span>
+<span class="lp-cmp-p">Plus budgets by paycheck, a wall for your wins, a welcome tour, and everything since the 3.0 redesign.</span>
+<span class="lp-cmp-go">See what&rsquo;s new <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></section><section class="lp-sec lp-cmp tone-l" data-tone="l"><a class="lp-cmp-card rv" href="compare">
 <span class="lp-cmp-bd" aria-hidden="true"></span>
 <span class="lp-kicker">The honest comparison</span>
 <span class="lp-cmp-h">Why Simple Finance instead of YNAB, Monarch or&nbsp;Copilot?</span>
@@ -1855,7 +1855,7 @@ they&rsquo;re the better app for you.</span>
 </div></section><p class="lp-wordmark" aria-hidden="true">Simple Finance</p></main><div class="lp-foot"><footer>
   <img src="help/img/logo-96.png" alt="" width="26" height="26">
   <div class="fl">
-    <a href="whats-new">What&rsquo;s new in 3.0</a>
+    <a href="whats-new">What&rsquo;s new</a>
     <a href="demos">Demos</a>
     <a href="gallery">Screenshots</a>
     <a href="compare">Why Simple Finance</a>
@@ -2837,5 +2837,17 @@ they&rsquo;re the better app for you.</span>
   if (RM) { rows.forEach(function (r) { r.tr.style.transform = 'none'; }); }
   requestAnimationFrame(frame);
 })();
+</script>
+<!-- getsimplefinance.com page counter (12-06). Daily totals only, no cookies, no IDs. Goes before </body> on every page. -->
+<script>
+(function(){try{
+var u="https://usage.getsimplefinance.com/v1/site",n=1;
+try{var s=window.sessionStorage;n=s.getItem("sfv")?0:1;s.setItem("sfv","1")}catch(e){}
+var h="";try{h=new URL(document.referrer).hostname.replace(/^www\./,"")}catch(e){}
+var r=!h?"direct":/(^|\.)getsimplefinance\.com$|github\.io$/.test(h)?"internal":/(^|\.)google\./.test(h)?"google":/(^|\.)bing\.com$/.test(h)?"bing":/duckduckgo\.com$/.test(h)?"duckduckgo":/(^|\.)yahoo\./.test(h)?"yahoo":/(^|\.)apple\.com$/.test(h)?"apple":/reddit\.com$/.test(h)?"reddit":/^(x\.com|t\.co|twitter\.com)$/.test(h)?"x":/facebook\.com$|^fb\.me$/.test(h)?"facebook":/instagram\.com$/.test(h)?"instagram":/tiktok\.com$/.test(h)?"tiktok":/youtube\.com$|^youtu\.be$/.test(h)?"youtube":/linkedin\.com$|^lnkd\.in$/.test(h)?"linkedin":/chatgpt\.com$|openai\.com$/.test(h)?"chatgpt":"other";
+function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
+send(location.pathname,n);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+}catch(e){}})();
 </script>
 </body></html>
