@@ -1,0 +1,44 @@
+# Simple Finance
+
+> Simple Finance is a personal finance app for iPhone, iPad, Mac and Apple Watch. It covers budgets, bills, net worth, savings goals, investments and retirement planning in one app. It is free, and free for life for anyone who downloads it now. It never asks for a bank login: transactions come in by importing bank files (CSV, OFX, QFX, Excel), scanning a receipt on the device, or typing. There is no account to create, and data lives on the person's own devices and in their own private iCloud.
+
+Key facts:
+- Price: free, with nothing to sign up for. Free for life if downloaded now.
+- Platforms: iPhone, iPad, a native Mac app (not a web page in a window) and Apple Watch. Apple-only: no Android or web version.
+- Languages: English, Spanish, German and French.
+- Privacy: no Simple Finance server holds transactions; the company cannot read them. Sync and backup go through the person's own iCloud.
+- Fin: a built-in AI assistant that runs on the device. What you ask Fin never leaves your device.
+- Budgeting: monthly and yearly limits, envelopes with per-category rollover, budgeting by paycheck, and a month that can start on any day.
+- Also included: net worth with history (property, loans, stocks, crypto), a cash-flow forecast, retirement planning with Monte Carlo, partner sharing through iCloud at no extra cost, rental property tracking, and business invoices, clients and mileage.
+- What it does not do: it does not connect to banks for an automatic transaction feed.
+- App Store: https://apps.apple.com/app/id6777039726
+
+## Main pages
+- [Home](https://getsimplefinance.com/): overview, screenshots and the short film
+- [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
+- [Screenshots](https://getsimplefinance.com/gallery)
+- [Demo videos](https://getsimplefinance.com/demos)
+- [What's new](https://getsimplefinance.com/whats-new)
+- [Retirement planning](https://getsimplefinance.com/retirement)
+- [Privacy policy](https://getsimplefinance.com/privacy-policy)
+
+## Common questions
+- [Budget app with no bank login](https://getsimplefinance.com/budget-app-without-bank-login)
+- [Private budget app, no account needed](https://getsimplefinance.com/private-budget-app)
+- [Free budget app for iPhone, iPad and Mac](https://getsimplefinance.com/free-budget-app)
+- [Budget app for Mac](https://getsimplefinance.com/mac-budget-app)
+- [Budget app for couples](https://getsimplefinance.com/couples-budget-app)
+- [YNAB alternative](https://getsimplefinance.com/ynab-alternative)
+- [Mint alternative](https://getsimplefinance.com/mint-alternative)
+- [Monarch Money alternative](https://getsimplefinance.com/monarch-alternative)
+- [Copilot Money alternative](https://getsimplefinance.com/copilot-alternative)
+
+## Help
+- [Help Center](https://getsimplefinance.com/support)
+- [Getting started](https://getsimplefinance.com/help/getting-started)
+- [How the numbers work](https://getsimplefinance.com/help/how-the-numbers-work)
+- [Importing transactions](https://getsimplefinance.com/help/import)
+- [Privacy and data](https://getsimplefinance.com/help/privacy-data)
+- [Sync and backup](https://getsimplefinance.com/help/sync-backup)
+- [Sharing with a partner](https://getsimplefinance.com/help/sharing)
+- [Fin, the assistant](https://getsimplefinance.com/help/fin)
