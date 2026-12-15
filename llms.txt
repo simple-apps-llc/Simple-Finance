@@ -11,7 +11,7 @@ Key facts:
 - Budgeting: monthly and yearly limits, envelopes with per-category rollover, budgeting by paycheck, and a month that can start on any day.
 - Also included: net worth with history (property, loans, stocks, crypto), a cash-flow forecast, retirement planning with Monte Carlo, partner sharing through iCloud at no extra cost, rental property tracking, and business invoices, clients and mileage.
 - What it does not do: it does not connect to banks for an automatic transaction feed.
-- App Store: https://apps.apple.com/app/id6777039726
+- App Store: https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&ct=llms&mt=8
 
 ## Main pages
 - [Home](https://getsimplefinance.com/): overview, screenshots and the short film
