@@ -58,6 +58,16 @@ Key facts:
 - [Sharing with a partner](https://getsimplefinance.com/help/sharing)
 - [Fin, the assistant](https://getsimplefinance.com/help/fin)
 
+## Other languages
+
+- [Español](https://getsimplefinance.com/es/): Spanish home page, with Spanish versions of the main pages
+- [Deutsch](https://getsimplefinance.com/de/): German home page; [Haushaltsbuch-App ohne Bankzugang](https://getsimplefinance.com/de/haushaltsbuch-app)
+- [Français](https://getsimplefinance.com/fr/): French home page; [Application de budget sans connexion bancaire](https://getsimplefinance.com/fr/application-budget-sans-banque)
+
+## About
+
+- [About Simple Finance](https://getsimplefinance.com/about): who makes it (Simple Finance LLC, an independent developer), since June 2026, how it is funded
+
 ## Full text
 
 - [llms-full.txt](https://getsimplefinance.com/llms-full.txt): the full text of the main pages in one file

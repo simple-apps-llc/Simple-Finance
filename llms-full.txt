@@ -58,6 +58,16 @@ Key facts:
 - [Sharing with a partner](https://getsimplefinance.com/help/sharing)
 - [Fin, the assistant](https://getsimplefinance.com/help/fin)
 
+## Other languages
+
+- [Español](https://getsimplefinance.com/es/): Spanish home page, with Spanish versions of the main pages
+- [Deutsch](https://getsimplefinance.com/de/): German home page; [Haushaltsbuch-App ohne Bankzugang](https://getsimplefinance.com/de/haushaltsbuch-app)
+- [Français](https://getsimplefinance.com/fr/): French home page; [Application de budget sans connexion bancaire](https://getsimplefinance.com/fr/application-budget-sans-banque)
+
+## About
+
+- [About Simple Finance](https://getsimplefinance.com/about): who makes it (Simple Finance LLC, an independent developer), since June 2026, how it is funded
+
 ## Full text
 
 - [llms-full.txt](https://getsimplefinance.com/llms-full.txt): the full text of the main pages in one file
@@ -1209,4 +1219,47 @@ The watch cannot fetch prices on its own. Your iPhone fetches them for the ticke
 - Can people see my money when I raise my wrist?
 Only if you leave it visible. Hide Amounts masks money on the watch, a privacy option can blur amounts while your wrist is down and reveal them on a raise (it needs an always-on display), and the watch follows your iPhone's privacy mode and Net Worth lock.
 More: Best free budget apps · Free budget app · Budget app for Mac · No bank login · Retirement planner
+Free — and free for life if you download now.
+
+---
+
+# About Simple Finance — who makes it and how it is funded
+URL: https://getsimplefinance.com/about
+
+About
+## Who makes Simple Finance.
+Simple Finance is made by Simple Finance LLC, a small independent developer. It is a free budget app for iPhone, iPad, Mac and Apple Watch, on the App Store since June 2026, that works without a bank login or an account.
+At a glance
+## The facts.
+- Developer
+Simple Finance LLC
+- On the App Store since
+16 June 2026
+- Current version
+3.5, 12 December 2026
+- Price
+Free, and free for life if you download now
+- Devices
+iPhone, iPad, Mac and Apple Watch
+- Languages
+English, Spanish, German and French
+- Bank connection
+None
+- Account with us
+None
+- Where your data lives
+Your devices and your own iCloud
+Questions
+## Before you trust it.
+- Who makes Simple Finance?
+Simple Finance LLC, a small independent developer. It is not owned by a bank, a lender or an advisory firm.
+- How long has it been around?
+Simple Finance launched on the App Store on 16 June 2026. Version 3.5 came out on 12 December 2026.
+- How is it funded if it’s free?
+Simple Finance is free, and free for life for anyone who downloads it now. There are no ads, no referral fees from banks or card companies, and no selling of data — there is no data on our side to sell.
+- Is it safe to put my finances in it?
+Your data stays on your own devices and in your own private iCloud. Simple Finance never asks for a bank login, and has no server holding your transactions, so we can’t read them.
+- How do I reach a person?
+Send a message from inside the app or use the contact page. The developer answers support messages personally.
+More: Privacy policy · Contact · How it compares · Best free budget apps · App Store listing
 Free — and free for life if you download now.
