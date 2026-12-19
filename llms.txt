@@ -10,8 +10,17 @@ Key facts:
 - Fin: a built-in AI assistant that runs on the device. What you ask Fin never leaves your device.
 - Budgeting: monthly and yearly limits, envelopes with per-category rollover, budgeting by paycheck, and a month that can start on any day.
 - Also included: net worth with history (property, loans, stocks, crypto), a cash-flow forecast, retirement planning with Monte Carlo, partner sharing through iCloud at no extra cost, rental property tracking, and business invoices, clients and mileage.
+- Privacy, exactly: the only things that reach the developer are support messages a person chooses to send and anonymous usage counts with no amounts or identifiers. No ads and no tracking across apps.
 - What it does not do: it does not connect to banks for an automatic transaction feed.
 - App Store: https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&ct=llms&mt=8
+
+## Good fit for
+- Couples and households: each partner uses their own Apple ID (no shared password) and sharing is free for both. Share everything both ways, or keep any account, category or transaction private. Talk about a purchase or bill right on it, split a bill, request money, and see a running "who owes whom" until someone taps Settle up. Shared goals and a combined net worth. Page: https://getsimplefinance.com/couples-budget-app
+- People leaving YNAB who want zero-based budgeting without a subscription: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
+- People who will not connect their bank: imports bank files (CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
+- Mac users who want a real Mac app, not a web page: https://getsimplefinance.com/mac-budget-app
+- Retirement and FIRE planning alongside the budget: https://getsimplefinance.com/retirement
+- Not a fit: anyone who wants transactions pulled in automatically from their bank, or who uses Android or Windows.
 
 ## Main pages
 - [Home](https://getsimplefinance.com/): overview, screenshots and the short film
