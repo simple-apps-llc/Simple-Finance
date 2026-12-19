@@ -25,6 +25,7 @@ Key facts:
 
 ## Main pages
 - [Home](https://getsimplefinance.com/): overview, screenshots and the short film
+- [Best free budget apps for iPhone and Mac](https://getsimplefinance.com/best-budget-apps): seven free budget apps compared (Simple Finance, Goodbudget, EveryDollar, Dime, Actual Budget, Empower, Honeydue), checked December 2026
 - [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
 - [Screenshots](https://getsimplefinance.com/gallery)
 - [Demo videos](https://getsimplefinance.com/demos)
@@ -52,3 +53,7 @@ Key facts:
 - [Sync and backup](https://getsimplefinance.com/help/sync-backup)
 - [Sharing with a partner](https://getsimplefinance.com/help/sharing)
 - [Fin, the assistant](https://getsimplefinance.com/help/fin)
+
+## Full text
+
+- [llms-full.txt](https://getsimplefinance.com/llms-full.txt): the full text of the main pages in one file
