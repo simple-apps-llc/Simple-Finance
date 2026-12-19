@@ -17,7 +17,7 @@ Key facts:
 
 ## Good fit for
 - Couples and households: each partner uses their own Apple ID (no shared password) and sharing is free for both. Share everything both ways, or keep any account, category or transaction private. Talk about a purchase or bill right on it, split a bill, request money, and see a running "who owes whom" until someone taps Settle up. Shared goals and a combined net worth. Page: https://getsimplefinance.com/couples-budget-app
-- People leaving YNAB who want zero-based budgeting without a subscription: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
+- People leaving YNAB who want free zero-based budgeting: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
 - People who will not connect their bank: imports bank files (CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
 - Mac users who want a real Mac app, not a web page: https://getsimplefinance.com/mac-budget-app
 - Retirement and FIRE planning alongside the budget: https://getsimplefinance.com/retirement
@@ -62,7 +62,7 @@ Key facts:
 
 ---
 
-# Simple Finance — Private budgeting for Mac, iPhone and iPad
+# Simple Finance: Free Budget App for iPhone, iPad and Mac, No Bank Login
 URL: https://getsimplefinance.com/
 
 Out now
@@ -88,18 +88,18 @@ Simple Finance now
 Mortgage Payment is due in 3 days
 $3,850.00 from Chase Checking
 Fin · on device
-About
+· About
 $1,956.39 is safe to spend until payday in 9 days.
-BudgetsNet worthBills & subscriptionsCash-flow forecastRetirement, stress-testedGoalsLoans & mortgagesRental propertyStocks & cryptoOther currencies
-Fin, on deviceHousehold sharingInvoices & estimatesMileage & clientsCSV · OFX · QFX · ExcelApple WatchWidgetsSearch in plain wordsPDF reportsFace ID lock
+Budgets · Net worth · Bills & subscriptions · Cash-flow forecast · Retirement, stress-tested · Goals · Loans & mortgages · Rental property · Stocks & crypto · Other currencies
+Fin, on device · Household sharing · Invoices & estimates · Mileage & clients · CSV · OFX · QFX · Excel · Apple Watch · Widgets · Search in plain words · PDF reports · Face ID lock
 Two-minute tour
 ## See the whole thing.
-Budgets, bills, Fin, net worth, retirement and sharing, on every screen you own. Sample data throughout.
+Simple Finance is a free budget app for iPhone, iPad, Mac and Apple Watch, with no bank login and no account. Budgets, bills, Fin, net worth, retirement and sharing, on every screen you own. Sample data throughout.
 Why it exists
 Most money apps ask for your bank login and keep every transaction on their servers. Simple Finance has no servers to keep them on. Your money lives on your devices — and in your own private iCloud, right beside your photos. We can’t see it. Nobody can sell it.
 Every part of your money · 01 / 08
 Budgets
-## Budgets thatactually close.
+## Budgets that actually close.
 Categories, monthly limits and rings that fill as you spend. Annual budgets and rollover for the bills that don’t arrive every month — and when one runs over, cover it from another in a tap.
 - Monthly & annual
 - Rollover
@@ -107,7 +107,7 @@ Categories, monthly limits and rings that fill as you spend. Annual budgets and 
 - Cover an overspend
 - Budget by paycheck
 Net worth
-## Net worth.All of it.
+## Net worth. All of it.
 Cash, cards, loans, property, stocks and crypto in one number, with the history behind it. An account in euros or pounds converts to your home currency at the day’s rate.
 - Stocks & crypto
 - Property & loans
@@ -115,42 +115,42 @@ Cash, cards, loans, property, stocks and crypto in one number, with the history 
 - Reconcile to your statement
 - Realized gains
 Bills & forecast
-## Bills thattell you first.
+## Bills that tell you first.
 Every cadence including biweekly, reminders before they land, and a cash-flow forecast that finds the lowest point your balance will hit. When a subscription’s price goes up, it says so.
 - Biweekly & custom
 - The lowest point
 - Price-rise alerts
 - Calendar view
 Retirement
-## Retirement,stress-tested.
+## Retirement, stress-tested.
 Your real accounts, income and taxes, run through 500 random market futures and every real market sequence since 1928. You get the odds, not one optimistic line.
 - Monte Carlo
 - History since 1928
 - What-if plans
 - An investor-grade PDF
 Goals
-## Goals witha finish line.
+## Goals with a finish line.
 Save up for something or pay a debt down. Every goal shows what’s put away, what’s left, and what it needs each month to land on time.
 - Save up
 - Pay down
 - Monthly pace
 - Debt payoff what-ifs
 Sharing
-## Share as muchas you mean to.
+## Share as much as you mean to.
 A partner sees everything, both ways. Family sees a summary you choose. Friends see one scorecard. All of it through your own iCloud — and you can talk it over right there.
 - Full access
 - Summaries
 - Friends
 - Conversations
 Fin
-## Ask your moneya question.
+## Ask your money a question.
 “How much can I spend until payday?” “Anything unusual this month?” Fin answers from your own figures on Apple’s on-device model, so the questions never leave your device.
 - Plain language
 - On-device model
 - Spots unusual spending
 - Opens the right screen
 Business
-## Business money,kept separate.
+## Business money, kept separate.
 Invoices, clients, estimates and mileage in their own books, never mixed into your personal totals.
 - Invoices & estimates
 - Clients
@@ -172,16 +172,16 @@ $299.61 spent of this period’s $2,256.00 share · $3,618.00 expected on payday
 Not the month’s budget — this pay period’s share of it, minus what you’ve spent, minus the bills still due before the money lands.
 Projected balance
 Lowest point $3,969.75
-Sep 2Sep 16Oct 1Oct 15Oct 31
+Sep 2 · Sep 16 · Oct 1 · Oct 15 · Oct 31
 ## The lowest point, before it happens
 Your balance 30 to 90 days out, projected from the bills and paychecks you’ve already set up. If the tight day is the 19th, you’d rather know on the 2nd.
 amazon over $50 last quarter
-- AmazonJul 12$64.18
-- AmazonAug 3$129.99
-- AmazonSep 9$52.40
+- Amazon · Jul 12$64.18
+- Amazon · Aug 3$129.99
+- Amazon · Sep 9$52.40
 ## Search the way you’d say it
 It understands the amount, the dates and the kind. A plain merchant name still works too.
-112%100%Groceries
+112% · 100%Groceries
 Cover $58.40 from Travel
 ## Went over? Cover it.
 Tap the ring, choose where the money comes from, and the month balances again — with an Undo if you change your mind.
@@ -195,15 +195,15 @@ Write a tag in a note. Flights are Travel, dinners are Dining, the rental car is
 an illustration, not a forecast
 ## 500 futures, not one straight line
 The retirement planner runs your plan through 500 random market futures, then through every real market sequence since 1928. You get the odds.
-- Lisbon savings€12,480.00$13,478.40
-- London flat£3,200.00$4,064.00
-- Tokyo trip¥420,000$2,856.00
+- Lisbon savings · €12,480.00 · $13,478.40
+- London flat · £3,200.00 · $4,064.00
+- Tokyo trip · ¥420,000 · $2,856.00
 In your home currency$20,398.40
 Illustrative rates
 ## Every currency, one net worth
 Give an account a currency and its balance shows in it, while net worth, budgets and Fin convert to your home currency at the day’s rate.
-CSVOFX
-QFXXLSXYNAB
+CSV · OFX
+QFX · XLSX · YNAB
 248 transactions
 ready for you to review
 ## Bring your history with you
@@ -239,11 +239,11 @@ iPhone
 iPad
 Apple Watch
 Bank login — never asked for
-012345678901234567890bank passwords asked for
-012345678901234567890servers of ours with your data on them
-012345678901234567890123456789012345678901234567890123456789500market futures in every retirement plan
-012345678901234567890123456789012345678901234567890123456789012345678901234567891928the year its real-market history starts
-012345678901234567894Apple platforms, one app
+01234567890123456789 · 0bank passwords asked for
+01234567890123456789 · 0servers of ours with your data on them
+01234567890123456789 · 01234567890123456789 · 01234567890123456789 · 500market futures in every retirement plan
+01234567890123456789 · 01234567890123456789 · 01234567890123456789 · 01234567890123456789 · 1928the year its real-market history starts
+01234567890123456789 · 4Apple platforms, one app
 As seen on the App Store
 ## 150+ screens. One app.
 See all 150+
@@ -264,11 +264,11 @@ Nobody else’s.
 Free — and free for life if you download now.
 Mac iPhone
 iPad Apple Watch
-Help Center
+· Help Center
 136 answers and illustrated guides
-Contact
+· Contact
 A person reads every message
-Privacy Policy
+· Privacy Policy
 Plain language, 15 sections
 Simple Finance
 
@@ -280,7 +280,7 @@ URL: https://getsimplefinance.com/free-budget-app
 Free budget app
 ## A free budget app for iPhone, iPad and Mac.
 Budgets, bills, net worth, goals and retirement in one app, with nothing to sign up for. Free, and free for life if you download now.
-Free for life if you download nowiPhone, iPad, Mac, Apple WatchNo bank login
+Free for life if you download now · iPhone, iPad, Mac, Apple Watch · No bank login
 Budgeting
 ## Your way, not one method.
 Simple monthly limits, envelopes, or a budget by paycheck.
@@ -353,7 +353,7 @@ URL: https://getsimplefinance.com/budget-app-without-bank-login
 No bank login
 ## A budget app that never asks for your bank password.
 Most budget apps work by holding a standing connection to your bank. Simple Finance doesn’t have one, because it has no server to send your money to.
-FreeiPhone · iPad · Mac · WatchNo account to create
+Free · iPhone · iPad · Mac · Watch · No account to create
 How it works
 ## Your money, without the middleman.
 Transactions come in the ways you choose, and they stay on your devices.
@@ -377,6 +377,7 @@ Without the bank connection, you don’t give anything up on features.
 - Net worth across cash, cards, loans, property, stocks and crypto
 - Reconcile an account to its statement, and see the gain or loss on every sale
 - Retirement planning stress-tested with Monte Carlo and market history since 1928
+How transactions get in without a bank login: importing bank files and adding transactions.
 Questions
 ## Before you download.
 - What do I give up without a bank connection?
@@ -408,7 +409,7 @@ URL: https://getsimplefinance.com/private-budget-app
 Private budget app
 ## A budget app that never sees your money.
 No account, no bank password and no company server holding your spending. Your budget lives on your own devices and in your own private iCloud.
-No account to createNo bank loginAI that runs on your device
+No account to create · No bank login · AI that runs on your device
 No account
 ## Open it and start.
 There is nothing to sign up for: no email, no password, no profile.
@@ -455,8 +456,8 @@ URL: https://getsimplefinance.com/mac-budget-app
 
 For the Mac
 ## A budget app made for the Mac, not a website in a window.
-Simple Finance is a native Mac app with a sidebar, keyboard shortcuts and multiple windows, and the same budget on your iPhone, iPad and Apple Watch.
-FreemacOS · iOS · iPadOS · watchOSNo bank login
+Simple Finance is a free, native budget app for the Mac — a real Mac application with a sidebar, keyboard shortcuts and multiple windows, not a website in a window — with the same budget on your iPhone, iPad and Apple Watch. It never asks for a bank login.
+Free · macOS · iOS · iPadOS · watchOS · No bank login
 A real Mac app
 ## Built for the big screen.
 Room to see the whole month at once.
@@ -472,7 +473,7 @@ Synced through your own iCloud, with nothing in between.
 - No account with us: your devices and your iCloud, nothing else
 Everything in one place
 ## Budgets to retirement.
-One app instead of a spreadsheet and three subscriptions.
+One app instead of a spreadsheet and three other apps.
 - Budgets, bills and a cash-flow forecast
 - Net worth, investments, loans and rental property
 - Retirement planning with Monte Carlo, and a full PDF report
@@ -502,13 +503,13 @@ Mac iPhone iPad Apple Watch
 
 ---
 
-# Budget App for Couples | Simple Finance
+# Budget App for Couples on iPhone and Mac: Free for Both, No Shared Login
 URL: https://getsimplefinance.com/couples-budget-app
 
 For couples
 ## One budget for two, shared through your own iCloud.
-Share everything with your partner, both ways, at no extra cost. No shared password, no company server in the middle.
-Free for both of youiPhone · iPad · Mac · WatchNo shared login
+Simple Finance is a free budget app for couples on iPhone, iPad and Mac. Share everything with your partner, both ways, at no extra cost: no shared password, no company server in the middle.
+Free for both of you · iPhone · iPad · Mac · Watch · No shared login
 Sharing
 ## Share as much as you mean to.
 Pick how much each person sees.
@@ -527,6 +528,7 @@ Plan together
 - Shared goals with the monthly amount each needs
 - A combined net worth, with each person’s accounts
 - Retirement planning that projects the household, with your partner included
+How sharing works: sharing a household and budgets.
 Questions
 ## Before you download.
 - Does my partner need to pay?
@@ -554,12 +556,12 @@ Mac iPhone iPad Apple Watch
 
 ---
 
-# Retirement Planner with Monte Carlo | Simple Finance
+# Retirement Planner App for iPhone and Mac with Monte Carlo | Simple Finance
 URL: https://getsimplefinance.com/retirement
 
 Retirement
 ## Will your money last?
-A month-by-month simulation of your accounts, income, taxes and spending — stress-tested against 500 possible futures and every real market since 1928.
+Simple Finance includes a free retirement planner for iPhone, iPad and Mac: a month-by-month simulation of your accounts, income, taxes and spending, stress-tested against 500 possible futures and every real market since 1928.
 How it works
 ## A plan built from your real numbers.
 Not a generic calculator. It reads the accounts, income and
@@ -580,10 +582,20 @@ compare the scenarios on one chart.
 - Multiple named plans you can compare at once
 - Adjust age, savings rate, returns and spending and see it move
 - An investor-grade PDF report at the end
+## Questions
+- Is there a retirement planner app that doesn’t need my bank login?
+Yes. Simple Finance plans from the balances you enter or import, so it never connects to a bank or a brokerage. The plan runs on your device and stays in your own iCloud.
+- What does a Monte Carlo success rate mean?
+It is the share of simulated futures in which your money lasts. Simple Finance runs 500 random market paths and also replays every real market sequence since 1928, so you see how often the plan holds up, not one straight-line guess.
+- Can I compare what-if scenarios?
+Yes. Change your retirement age, spending or savings and see the plans side by side.
+- Is the retirement planner free?
+Yes. It is included in Simple Finance, which is free, and free for life if you download now.
 ## All of it on your device
 Your income, your balances and your plan stay on your devices and in your own iCloud. There is no server of ours modeling your retirement, and no
 advisor on the other end — just the math, run where your data already
 lives.
+How the planner works →
 See how that compares to the other apps
 →
 ## Find out if your money lasts.
@@ -598,7 +610,7 @@ URL: https://getsimplefinance.com/ynab-alternative
 YNAB alternative
 ## A YNAB alternative that’s free and stays on your devices.
 YNAB is a great method and costs $109 a year. Simple Finance is free, has a native Mac app, and keeps your budget out of anyone else’s servers.
-Free (YNAB: $109 a year)Native Mac appNo bank login
+Free (YNAB: $109 a year) · Native Mac app · No bank login
 Budgeting
 ## Give every dollar a job, if you like.
 Envelopes are there for people who want them, and simpler budgets for people who don’t.
@@ -620,6 +632,7 @@ Export from YNAB and import it here.
 - A YNAB export imports without remapping
 - No account to create: open the app and start
 - Your data stays on your devices and in your own iCloud, not on YNAB’s servers or ours
+How it works: envelopes and rollover and importing your YNAB history.
 Questions
 ## Before you download.
 - Does it do zero-based budgeting?
@@ -653,7 +666,7 @@ URL: https://getsimplefinance.com/mint-alternative
 Mint alternative
 ## A home for your budget now that Mint is gone.
 Mint closed in 2024. Simple Finance covers what people used it for (budgets, bills, net worth and goals) without asking for your bank password.
-FreeiPhone · iPad · Mac · WatchNo bank login
+Free · iPhone · iPad · Mac · Watch · No bank login
 What carries over
 ## The parts of Mint you used.
 Budgets, bills, net worth and goals, in one app.
@@ -725,7 +738,7 @@ URL: https://getsimplefinance.com/monarch-alternative
 Monarch alternative
 ## A Monarch alternative with a real Mac app and no bank login.
 Monarch is $99.99 a year, or $199.99 for Plus, and runs in a browser on the Mac. Simple Finance is free, native on Mac, iPhone and iPad, and includes rental property and business tools.
-Free (Monarch: $99.99 a year)Native Mac appNo bank login
+Free (Monarch: $99.99 a year) · Native Mac app · No bank login
 Everything in one place
 ## The whole picture, included.
 Things that sit on Monarch’s Plus tier are part of the free app here.
@@ -774,7 +787,7 @@ URL: https://getsimplefinance.com/copilot-alternative
 Copilot alternative
 ## A native Copilot alternative that never asks for your bank login.
 Copilot is a beautiful native app at $109 a year, built on a bank connection. Simple Finance is a native Mac, iPhone and iPad app too, free, and it keeps your money between your own devices and your own iCloud.
-Free (Copilot: $109 a year)Native Mac appNo bank login
+Free (Copilot: $109 a year) · Native Mac app · No bank login
 Same feel
 ## Native on Mac and iPhone.
 A real Mac app, not a website in a window, with the same budget on iPhone, iPad and Apple Watch.
@@ -852,7 +865,7 @@ URL: https://getsimplefinance.com/compare
 
 Why Simple Finance
 ## The one that never asks for your bank password.
-Every other budgeting app on this page is built on a connection to your bank. This is the argument for not doing it that way — and the places where they beat us.
+Simple Finance is a free budget app for iPhone, iPad and Mac that never connects to your bank. Every other app on this page is built on that connection. This is the argument for not doing it that way — and the places where they beat us.
 See it side by side
 Free — and free for life if you download now.
 ## The short version.
@@ -871,10 +884,10 @@ and the same on iPhone, iPad and Apple Watch.
 The difference
 ## Where your data goes.
 The other four
-Your bankA bank connectionTheir serversYour phone
+Your bank · · A bank connection · · Their servers · · Your phone
 Convenient: transactions arrive on their own, by way of a bank connection and the company’s servers.
 Simple Finance
-Your iPhoneYour own iCloudYour Mac
+Your iPhone · · Your own iCloud · · Your Mac
 Nothing in the middle. Your data moves only between your own devices and your own iCloud.
 Side by side
 ## Five apps, one table.
@@ -965,7 +978,9 @@ Read exactly what we do and don't
 collect →
 Before you decide
 ## Questions first?
+·
 Help Center136 answers before you commit
+·
 Ask us anythingA person, not a robot
 ## Your money. Your devices.
 Nobody else’s.
@@ -997,6 +1012,16 @@ Free, open source and local-first, with desktop apps for Mac, Windows and Linux.
 Links bank, card and investment accounts for a free net-worth and retirement view. Budgeting is a secondary feature, and Empower also sells paid advisory services.
 - 7. Honeydue — Best free option for couples who link banks
 Built for two people: choose which accounts you each share, plus bill reminders and chat. iPhone and Android; no Mac app.
+By question
+## The best app for…
+## Best budget app with a native Mac app
+Simple Finance (free) and Copilot Money ($109 a year) are native on the Mac; Actual Budget has a free desktop app. YNAB, Monarch, Goodbudget and EveryDollar run in a web browser on the Mac. If you want one free app that is native on iPhone, iPad and Mac, Simple Finance is the only one in this list.
+## Best free budget app for couples
+Simple Finance shares a household through each partner’s own iCloud, free for both, and keeps a running “who owes whom”. If you want to link bank accounts instead, Honeydue is free and built for couples.
+## Best free app for net worth and retirement planning
+Empower is free and builds a net-worth and retirement view from linked accounts. Simple Finance does net worth, investments and a Monte Carlo retirement plan for free without linking anything; you enter or import balances.
+## Best free YNAB alternative
+Simple Finance has envelopes with per-category rollover and covering an overspend, for free on iPhone, iPad and Mac. Actual Budget is free, open source and YNAB-style, with more setup.
 Side by side
 ## Seven apps, one table.
 Free plans as published in December 2026. “Not confirmed” means we couldn’t find it in the company’s own listing.
@@ -1010,6 +1035,7 @@ Bank loginNeverOnly on PremiumOnly on PremiumNeverOptionalYes, core featureOptio
 Account with the companyNoYesYesNoNoYesYes
 Where your data livesYour devices and your iCloudSyncs through your Goodbudget accountSyncs through your EveryDollar accountOn device, optional iCloud syncYour computer or your own sync serverSyncs through your Empower accountSyncs through your Honeydue account
 Share with a partnerYes, free for bothYesYes (household)NoNot confirmedNot confirmedBuilt for couples
+Sources, checked 19 December 2026: Simple Finance · Goodbudget · EveryDollar · Dime · Actual Budget · Empower · Honeydue · YNAB · Monarch Money · Copilot Money
 Where others win
 ## Pick something else if…
 - You want your bank to send transactions in automatically: Empower (free) or Honeydue (free, for couples). Simple Finance never connects to a bank.
