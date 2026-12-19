@@ -12,6 +12,7 @@ Key facts:
 - Budgeting: monthly and yearly limits, envelopes with per-category rollover, budgeting by paycheck, and a month that can start on any day.
 - Also included: net worth with history (property, loans, stocks, crypto), a cash-flow forecast, retirement planning with Monte Carlo, partner sharing through iCloud at no extra cost, rental property tracking, and business invoices, clients and mileage.
 - Privacy, exactly: the only things that reach the developer are support messages a person chooses to send and anonymous usage counts with no amounts or identifiers. No ads and no tracking across apps.
+- What the app fetches from the internet: stock, fund and crypto prices and exchange rates (only symbols and currency codes are sent), and company or store logos while that setting is on (never an amount).
 - What it does not do: it does not connect to banks for an automatic transaction feed.
 - App Store: https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&ct=llms&mt=8
 
@@ -26,6 +27,9 @@ Key facts:
 ## Main pages
 - [Home](https://getsimplefinance.com/): overview, screenshots and the short film
 - [Best free budget apps for iPhone and Mac](https://getsimplefinance.com/best-budget-apps): seven free budget apps compared (Simple Finance, Goodbudget, EveryDollar, Dime, Actual Budget, Empower, Honeydue), checked December 2026
+- [Net worth tracker](https://getsimplefinance.com/net-worth-tracker): track net worth (accounts, property, loans, stocks, crypto, other currencies) without linking accounts; history chart and PDF statement
+- [Envelope budgeting app](https://getsimplefinance.com/envelope-budgeting-app): envelope and zero-based budgeting: to-assign headline, rollover per category, cover an overspend, budget by paycheck
+- [Budget app for Apple Watch](https://getsimplefinance.com/apple-watch-budget-app): the Apple Watch app: left to spend, net worth, stocks, quick log, nine complications; needs the iPhone app
 - [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
 - [Screenshots](https://getsimplefinance.com/gallery)
 - [Demo videos](https://getsimplefinance.com/demos)
@@ -1061,4 +1065,148 @@ Simple Finance shares a household through each person’s own iCloud, free for b
 Yes. Simple Finance has envelopes, rollover per category and covering an overspend, for free. Actual Budget is free, open source and YNAB-style, with more setup. Goodbudget and EveryDollar have free envelope or zero-based plans with limits.
 - How did you check these apps?
 App Store listings and, where they loaded, each company’s own pricing pages, in December 2026. We make Simple Finance, so we say where the others are a better fit. Prices change; check the app’s own page before you pay.
+Free — and free for life if you download now.
+
+---
+
+# Net Worth Tracker App for iPhone and Mac, No Account Linking
+URL: https://getsimplefinance.com/net-worth-tracker
+
+Net worth tracker
+## A net worth tracker that never asks for your bank login
+Simple Finance is a free net worth tracker for iPhone, iPad and Mac that adds up your accounts, property, loans, stocks and crypto without linking to your bank. You enter or import balances yourself, and the app keeps the history.
+Free — and free for life if you download now.
+What it tracks
+## Every asset and every debt in one total
+Net worth here is total assets minus total debts, and each account has a type that decides which side it lands on.
+- Cash and bank accounts: checking, savings, cash and digital wallets such as PayPal or Apple Cash.
+- Investments: investment and retirement accounts (HSA and 529 accounts are offered for US users), with stocks, funds and crypto held inside or on their own.
+- Property and belongings: primary home, real estate, rental property, vehicles, collectibles, precious metals, a business, life insurance, or a catch-all other asset.
+- Debts: credit cards, mortgages, auto, student and personal loans, a HELOC, medical, tax and business debt. Loans can carry the original amount, rate, term and payment.
+- A "Count in net worth" switch on each account lets you leave one out of the total, such as an investment account, while it stays in your lists.
+Getting numbers in
+## Type it, import it, or let prices update it
+With no bank feed, there are four ways balances arrive, and the app is plain about which is which.
+- Tracked accounts start from a balance and add the transactions you enter or import. Manual accounts, like a house, hold exactly what you type, and the app flags any that have not been updated in about five weeks.
+- Import accounts from a spreadsheet or statement, and import holdings from your brokerage's export. You review every row first, and nothing is saved until you approve it.
+- Reconcile puts every account on one sheet so you can type what each really says today. The difference is stored as one dated adjustment, and your transaction history is left alone.
+- Stock, fund and crypto prices are fetched for the tickers you hold or follow, and exchange rates are fetched if you keep an account in another currency. Only symbols and currency codes go out, never balances or holdings.
+- Homes, vehicles and similar assets can optionally grow or shrink by a yearly rate you choose. It is off until you turn it on, and it is your estimate, not a live valuation.
+History and reports
+## See the trend, then export a statement
+The chart is built from dated snapshots, so it shows real history rather than today's balances recalculated.
+- View the net worth chart over 1M, 3M, 6M, year to date, 1Y, 5Y, All or a custom range.
+- Choose how often a snapshot is recorded: every day, every week, every month, or never. Reconcile All also records one.
+- Export a Net Worth Statement as a multi-page PDF, with a balance sheet, trajectory and allocation, to share or print.
+- Turn on Face ID or Touch ID for Net Worth to lock the numbers, and use the Net Worth widgets on the Lock Screen and the Apple Watch to glance at the total.
+- A projection screen carries your retirement inputs forward, so you can see where the line may go.
+Questions
+## Before you download.
+- Without a bank connection, how do balances stay current?
+Two ways. Accounts you keep transactions in compute their own balance from a starting figure plus those transactions. Anything else, such as a house or a brokerage cash balance, holds the number you type, and the app flags it when it has gone stale. A monthly Reconcile pass is the whole routine. Stock and crypto holdings revalue from public prices on their own.
+- Can I track my house, my car and the loans against them?
+Yes. Primary home, real estate, rental property and vehicle are account types, and mortgages, auto loans, student loans and personal loans are liabilities. A loan can hold its original amount, rate, term and payment, and a mortgage or auto loan can be linked so payments reduce the balance.
+- What does the app send over the internet?
+Market prices for tickers you hold or follow (stocks and funds, plus coins), and exchange rates when you have an account in a foreign currency. Those requests carry a symbol or currency code, not balances or identity. Company and merchant logos are fetched too while that setting is on, and those requests never contain an amount. Everything else stays on your devices and your own iCloud.
+- Can I track accounts in other currencies?
+Yes. Each account can be set to its own currency, and totals convert to your home currency using fetched exchange rates. If a rate is missing the app says so instead of assuming one-to-one.
+- How is this different from apps like Empower that link your accounts?
+Apps like Empower link your accounts and pull balances in automatically. Simple Finance does not, so you update manual balances yourself, and a monthly reconcile is about the effort. In exchange there is no login to hand over, no linking to break, and no company server that holds your balances. If automatic syncing matters more to you than that, a linked app is the better fit.
+More: Best free budget apps · Free budget app · Budget app for Mac · No bank login · Retirement planner
+Free — and free for life if you download now.
+
+---
+
+# Envelope Budgeting App for iPhone and Mac (Zero-Based, Free)
+URL: https://getsimplefinance.com/envelope-budgeting-app
+
+Envelope budgeting
+## Envelope budgeting, with every dollar given a job
+Simple Finance is a free envelope and zero-based budgeting app for iPhone, iPad and Mac. Turn on Envelope Budgeting, give each dollar of income a category, and watch what is left to assign, with no bank login.
+Free — and free for life if you download now.
+Zero-based
+## Give every dollar of income a job
+Envelope Budgeting is one switch that changes how the Budget tab reads, without changing your categories or transactions.
+- Turn it on in Settings, General, Envelope Budgeting. On iPhone the same switch is in the Budget tab menu under Budget Settings.
+- The headline becomes what is still to assign. It reads TO ASSIGN while income is unassigned, ALL ASSIGNED at zero, and OVER-ASSIGNED if you planned more than came in.
+- A line beneath shows how much is left to spend of what you budgeted, or how far over you are.
+- Saving counts as a job too, so zero means every dollar is assigned, not that it all gets spent.
+- It shows once income has landed this month, and in the monthly view for the whole household. It is off by default.
+Rollover and overspending
+## Carry balances forward, cover the overspend
+Envelopes keep their balance from month to month, and a category that runs dry can borrow from another.
+- With envelopes on, each category starts the month with what it had left, or had overspent, the month before, as a running balance.
+- Without envelopes, rollover is a separate setting, and each category can follow it, always roll over, or never roll over. Always suits a fund for car repairs or gifts.
+- Went over? Tap Cover on the category, pick where the money comes from, and the allowance moves for that month only. Your defaults stay as they were.
+- Every move is listed under This Month's Moves with an Undo.
+- Limits can be monthly or yearly, a single month can have its own limit, and a one-time expense like a wedding or a roof stays out of the monthly budgets.
+Paychecks and switching
+## Budget by paycheck, or bring your history over
+You can read the same budget by pay period, start the month on any day, and import a file from another app.
+- Budget by paycheck: tap the month on the Budget tab and choose Paycheck. It splits your monthly budget by the days between paydays and counts each bill in the paycheck it is due in. It needs your pay entered as recurring income.
+- Start your month on any day from the 1st to the 28th, for example the 25th to the 24th.
+- Import a transactions export from YNAB, Monarch, Mint, Copilot or Rocket Money. Columns are recognized automatically and you review every row before it is saved.
+- The same budget is on iPhone, iPad and Mac, and Budget can open in its own window on the Mac.
+- Transactions come in by importing bank files (CSV, OFX, QFX, Excel), scanning a receipt, or typing. There is no automatic bank feed.
+Questions
+## Before you download.
+- What is the difference between envelope budgeting and zero-based budgeting here?
+In Simple Finance they are one switch. Envelope Budgeting makes the Budget tab ask the zero-based question first: how much of this month's income has not been given a job yet. Each category then behaves like an envelope that keeps its balance into next month.
+- What happens when I overspend an envelope?
+The category shows as over. You can use Cover to move room from another category for that month, and Undo it later from This Month's Moves. If you do not cover it, the overspend carries into next month, but a carried overspend never pushes that month's allowance below zero.
+- Can I choose which categories roll over?
+Yes, when Envelope Budgeting is off: each category can follow the budget's rollover setting, always roll over, or never. With Envelope Budgeting on, every category carries its balance, because an envelope keeps what is in it.
+- How do I move over from YNAB?
+Export your transactions from YNAB as a CSV and import the file. The importer recognizes YNAB columns, including inflow and outflow, and shows every row for review. It brings in transactions, so you set your category amounts again in Simple Finance.
+- Is the money actually set aside in separate accounts like a bank envelope system?
+No. Envelopes are category limits that carry a balance, not separate pots of money. Nothing moves between your accounts, and because there is no bank feed you add transactions by import, receipt scan or typing.
+More: Best free budget apps · Free budget app · Budget app for Mac · No bank login · Retirement planner
+Free — and free for life if you download now.
+
+---
+
+# Budget App for Apple Watch: Spending, Net Worth, Quick Log
+URL: https://getsimplefinance.com/apple-watch-budget-app
+
+Apple Watch
+## A budget app on your wrist
+Simple Finance is a free budget app for iPhone, iPad, Mac and Apple Watch, with no bank login. The watch app shows what is left to spend, your net worth and your stocks, and lets you log a purchase from your wrist.
+Free — and free for life if you download now.
+On the wrist
+## Six screens, one swipe apart
+The watch opens on Home. Swipe to move between pages, and the numbers come from the budget on your iPhone.
+- Home: this month's cash flow, what is left to spend (or left this paycheck), a budget ring or bar, income and spent, and a breakdown of every category.
+- Stocks: your holdings led by today's move in percent and dollars, then the tickers you follow. One swipe left of Home.
+- Recent: this month's transactions grouped by day, newest first.
+- Net Worth: your total, assets against debts, and what you saved, invested and paid down this year. From there you can open your accounts and their balances.
+- Year, and More: year to date income, expenses and cash flow against last year, plus goals, accounts, settings and a refresh button.
+Quick log
+## Log a purchase without taking out your phone
+Quick log records an expense or income from the watch, and your iPhone creates the real transaction.
+- Choose expense or income, then a place from your top places or a custom name.
+- Type the amount on the number pad, or dial it with the Digital Crown.
+- Pick a category, or tap a saved transaction to fill in its amount and category.
+- If your iPhone is out of reach, the entry is queued and delivered when it can be. A duplicate guard keeps a retried delivery from logging twice.
+- The Budget + Log complication opens the log sheet from the watch face.
+Watch faces and sync
+## Complications, and how the watch stays current
+The watch app is a companion to the iPhone app, so it shows a copy of your budget that the iPhone sends over.
+- Nine complications are available: Budget + Log, Left to Spend, Budget, Budget %, Category Rings, Adaptive, Spend Curve, Goal and Upcoming payments.
+- Category Rings can show up to five budget categories that you choose.
+- Data syncs from the iPhone automatically. The watch keeps the last copy it received and shows when it was updated, and More has a Refresh from iPhone button.
+- In Customize, choose a ring or bars, an accent color, and whether Fin's insight shows. Hide Amounts masks money on the watch, and an option blurs it while your wrist is down.
+- If you lock Net Worth with Face ID on the iPhone, the watch's Net Worth page stays locked too.
+Questions
+## Before you download.
+- Does the watch app work without my iPhone?
+It needs the iPhone app. The watch is a companion: your budget, goals and accounts are set up on the iPhone, and the watch shows a copy that the phone sends. Away from the phone it still shows the last copy it received, and quick-logged entries wait to be delivered.
+- Can I set up or change budgets on the watch?
+No. The watch is for looking and quick logging. Budgets and goals are created on the iPhone, and the watch says so if none exist yet.
+- Which complications can I put on a watch face?
+Budget + Log, Left to Spend, Budget, Budget %, Category Rings, Adaptive (which rotates through a few figures), Spend Curve, Goal and Upcoming payments. Several have circular, inline and rectangular sizes, and Category Rings and Goal let you choose what they show.
+- How do stock prices get to the watch?
+The watch cannot fetch prices on its own. Your iPhone fetches them for the tickers you hold or follow and sends them over, and opening the Stocks page asks the iPhone for fresh prices when it is within reach.
+- Can people see my money when I raise my wrist?
+Only if you leave it visible. Hide Amounts masks money on the watch, a privacy option can blur amounts while your wrist is down and reveal them on a raise (it needs an always-on display), and the watch follows your iPhone's privacy mode and Net Worth lock.
+More: Best free budget apps · Free budget app · Budget app for Mac · No bank login · Retirement planner
 Free — and free for life if you download now.

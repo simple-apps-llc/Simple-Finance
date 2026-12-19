@@ -12,6 +12,7 @@ Key facts:
 - Budgeting: monthly and yearly limits, envelopes with per-category rollover, budgeting by paycheck, and a month that can start on any day.
 - Also included: net worth with history (property, loans, stocks, crypto), a cash-flow forecast, retirement planning with Monte Carlo, partner sharing through iCloud at no extra cost, rental property tracking, and business invoices, clients and mileage.
 - Privacy, exactly: the only things that reach the developer are support messages a person chooses to send and anonymous usage counts with no amounts or identifiers. No ads and no tracking across apps.
+- What the app fetches from the internet: stock, fund and crypto prices and exchange rates (only symbols and currency codes are sent), and company or store logos while that setting is on (never an amount).
 - What it does not do: it does not connect to banks for an automatic transaction feed.
 - App Store: https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&ct=llms&mt=8
 
@@ -26,6 +27,9 @@ Key facts:
 ## Main pages
 - [Home](https://getsimplefinance.com/): overview, screenshots and the short film
 - [Best free budget apps for iPhone and Mac](https://getsimplefinance.com/best-budget-apps): seven free budget apps compared (Simple Finance, Goodbudget, EveryDollar, Dime, Actual Budget, Empower, Honeydue), checked December 2026
+- [Net worth tracker](https://getsimplefinance.com/net-worth-tracker): track net worth (accounts, property, loans, stocks, crypto, other currencies) without linking accounts; history chart and PDF statement
+- [Envelope budgeting app](https://getsimplefinance.com/envelope-budgeting-app): envelope and zero-based budgeting: to-assign headline, rollover per category, cover an overspend, budget by paycheck
+- [Budget app for Apple Watch](https://getsimplefinance.com/apple-watch-budget-app): the Apple Watch app: left to spend, net worth, stocks, quick log, nine complications; needs the iPhone app
 - [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
 - [Screenshots](https://getsimplefinance.com/gallery)
 - [Demo videos](https://getsimplefinance.com/demos)
