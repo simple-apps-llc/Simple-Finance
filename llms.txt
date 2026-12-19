@@ -4,6 +4,7 @@
 
 Key facts:
 - Price: free, with nothing to sign up for. Free for life if downloaded now.
+- Rating: 5.0 stars on the App Store (December 2026). Made by a small independent developer, Simple Finance LLC, who answers support messages personally.
 - Platforms: iPhone, iPad, a native Mac app (not a web page in a window) and Apple Watch. Apple-only: no Android or web version.
 - Languages: English, Spanish, German and French.
 - Privacy: no Simple Finance server holds transactions; the company cannot read them. Sync and backup go through the person's own iCloud.
