@@ -928,8 +928,8 @@ From Quicken’s own page, checked December 2026. The price is the regular rate;
 Looking ahead
 ## See the low point before it comes.
 - A forecast built from your real bills and paychecks
-- Reminders before each bill lands
-- An alert when a subscription’s price goes up
+- Reminders before each bill lands, if you turn them on
+- An optional alert when a subscription’s price goes up
 - Retirement tested against hundreds of random futures
 Your data
 ## No bank login. No account.
@@ -964,7 +964,7 @@ URL: https://getsimplefinance.com/subscription-tracker
 
 Subscription tracker
 ## A free subscription tracker that never asks for your bank login.
-See every subscription, what it costs a year and when it charges next. Get a reminder first, and an alert when the price goes up.
+See every subscription, what it costs a year and when it charges next. Turn on reminders to hear before each charge, and alerts for when a price goes up.
 Finds repeat charges · Price-increase alerts · No bank login
 All of them
 ## One list. One yearly number.
@@ -977,8 +977,8 @@ Import a bank file and charges that keep coming back at a steady pace are pulled
 - Nothing to import? Add them by hand
 Before it charges
 ## Know first.
-- Reminders before each one lands
-- An alert when a price goes up
+- Turn on reminders to hear before each one lands
+- Turn on price alerts to hear when one goes up
 - Every charge in your cash-flow forecast, so you see the low point coming
 Ending one
 ## Straight to the right page.
@@ -993,7 +993,7 @@ It looks for charges from the same place that repeat at a steady pace in the tra
 - Will it cancel subscriptions for me?
 No. It links you to the page where you cancel. If you want a service that cancels for you, Rocket Money’s Premium plan does that.
 - Does it track free trials?
-You can add a trial as a subscription with its first charge date, and get a reminder before that date.
+There’s no separate trial feature. You can add the trial as a bill with its first charge date, and turn on bill reminders to hear about it first.
 - Is it only a subscription tracker?
 No. It is a full budget app too, with net worth, goals, forecasts and retirement. Use as much of it as you like.
 - Is Simple Finance really free?
@@ -1025,7 +1025,7 @@ YNAB’s columns are recognized, so dates, names and amounts land in the right p
 - Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
 - Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
 - Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
-- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import on that same device, even days later.
 More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
 What to expect
 ## What comes over, and what doesn’t.
@@ -1070,7 +1070,7 @@ Rocket Money’s columns are recognized, so dates, names and amounts land in the
 - Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
 - Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
 - Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
-- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import on that same device, even days later.
 More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
 What to expect
 ## What comes over, and what doesn’t.
@@ -1081,7 +1081,7 @@ What to expect
 Questions
 ## Before you download.
 - Does Simple Finance cancel subscriptions?
-No. It lists them, reminds you before each charge, and links you to the page where you cancel.
+No. It lists them, can remind you before each charge, and links you to the page where you cancel.
 - I’m on a Mac. Where does the file go?
 Your Downloads folder, usually. Open Import in Simple Finance and drag it in. It syncs to your iPhone through iCloud.
 - Will transactions still arrive on their own?
@@ -1114,7 +1114,7 @@ Copilot’s columns are recognized, so dates, names and amounts land in the righ
 - Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
 - Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
 - Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
-- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import on that same device, even days later.
 More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
 What to expect
 ## What comes over, and what doesn’t.
