@@ -1787,6 +1787,14 @@ html.menu .bar{background:transparent!important;border-bottom-color:transparent!
 html.menu .bar .brand,html.menu .bar .menu-btn{color:#fff!important}
 html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important}html.menu .bar .seg button:not([aria-pressed=true]):not([aria-selected=true]):not(.on){color:rgba(232,246,241,.78)!important}
 </style>
+<style id="sf-rv">
+.lp-proof q{display:grid;text-align:center}.lp-proof q::before,.lp-proof q::after{content:none!important}
+.lp-proof q i{grid-area:1/1;font-style:normal;opacity:0;transform:translateY(7px);transition:opacity .45s var(--ease),transform .45s var(--ease)}.lp-proof q i::before{content:"\201C"}.lp-proof q i::after{content:"\201D"}
+.lp-proof q i.on{opacity:1;transform:none}.lp-proof q i.off{opacity:0;transform:translateY(-7px)}
+@media(max-width:700px){.lp-proof.sf-many a{flex-direction:column;gap:5px;white-space:nowrap}.lp-proof.sf-many{font-size:15px;margin-top:16px}.lp-proof.sf-many .lp-proof-stars{display:inline;font-size:16px;letter-spacing:2.5px}}
+@media(max-width:399px){.lp-cta .lp-ghost{display:none}}@media(max-width:374px){.lp-proof.sf-many{font-size:13.5px}}
+@media (prefers-reduced-motion:reduce){.lp-proof q i{transition:none}}
+</style>
 </head><body class="landing">
 <a class="skip" href="#main">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1844,7 +1852,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
       <a class="lp-ghost" href="#flow">See it move <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
     <p class="lp-free"><span class="lp-dot"></span>Free &mdash; and free for life if you
     download now.</p>
-    <p class="lp-proof"><a href="#reviews"><span class="lp-proof-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><q>The best DIY finance tracking app out there</q><span>App Store review</span></a></p>
+    <p class="lp-proof sf-many"><a href="#reviews"><span class="lp-proof-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><q><i class=on>The best DIY finance tracking app out there</i><i aria-hidden=true>Simply the best!</i><i aria-hidden=true>You will switch as I did</i><i aria-hidden=true>Outstanding budgeting and forecasting tool</i><i aria-hidden=true>I have a new home for my finances</i><i aria-hidden=true>Helps you see spending clearly!</i><i aria-hidden=true>It has everything I was looking for. Love!</i><i aria-hidden=true>Very easy to use and so informative</i></q><span>App Store review</span></a></p>
   </div>
 
   <div class="lp-stage" aria-hidden="true"><div class="lp-deck">
@@ -2485,7 +2493,8 @@ aria-label="Your Mac, iPhone, iPad and Apple Watch sync with your own private iC
   function bind(list) { list.forEach(function (l) { l.el = deck && $(l.s, deck); }); return list; }
   bind(LAY); bind(LAYM);
   var dw = 0, dh = 0, phone = false;
-  function measureDeck() { if (deck) { dw = deck.offsetWidth; dh = deck.offsetHeight; phone = vw < 700; } }
+  var peekX = 0;
+  function measureDeck() { if (deck) { dw = deck.offsetWidth; dh = deck.offsetHeight; phone = vw < 700; peekX = phone && copy ? clamp((copy.offsetTop + copy.offsetHeight + 18) / vh - .82, 0, .17) : 0; } }
   measureDeck();
 
   function heroFrame(t, dt, rect) {
@@ -2506,7 +2515,7 @@ aria-label="Your Mac, iPhone, iPad and Apple Watch sync with your own private iC
     // action; the scroll lifts it, flattens it and brings it to full size.
     // In px of the VISIBLE height: on a phone, CSS vh is the height with the
     // toolbar gone, and the peek has to clear the toolbar that is still there.
-    var rest = vw < 700 ? .44 : vh < 780 ? .62 : .57;
+    var rest = vw < 700 ? .44 + peekX : vh < 780 ? .62 : .57;
     var lift = RM ? 0 : ((1 - e1) * rest + .03 - e2 * (phone ? -.02 : .05)) * vh;
     // With no pointer to follow, the deck breathes on its own.
     var sway = RM ? 0 : Math.sin(t * .31) * 1.4, nod = RM ? 0 : Math.cos(t * .23) * .8;
@@ -3253,4 +3262,6 @@ function up(){var k=+y.value,to=cur.dataset.p*k,w=k+(k===1?' year':' years');o.t
 c.forEach(function(e,i){e.classList.toggle('on',i<k)});cancelAnimationFrame(raf);if(rm)return put(to);var f=shown,t=performance.now();
 raf=requestAnimationFrame(function g(z){var p=Math.max(0,Math.min(1,(z-t)/450));put(p<1?f+(to-f)*(1-Math.pow(1-p,3)):to);if(p<1)raf=requestAnimationFrame(g)})}
 b.forEach(function(e){e.addEventListener('click',function(){cur=e;b.forEach(function(x){x.setAttribute('aria-pressed',x===e)});up()})});y.addEventListener('input',up);if(+y.value!==5)up()})();</script>
+<script id="sf-rv-js">(function(){var q=[].slice.call(document.querySelectorAll('.lp-proof q i')),k=0;if(q.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+setInterval(function(){if(document.hidden||scrollY>innerHeight)return;var a=q[k];k=(k+1)%q.length;q.forEach(function(e){e.classList.remove('off')});a.classList.remove('on');a.classList.add('off');a.setAttribute('aria-hidden','true');q[k].classList.add('on');q[k].removeAttribute('aria-hidden')},3600)})();</script>
 </body></html>
