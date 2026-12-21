@@ -80,7 +80,7 @@ Key facts:
 URL: https://getsimplefinance.com/
 
 Out now
-What’s new in 3.5
+What’s new in 3.6
 ##
 Your whole financial life.
 On nobody’s server but Apple’s.
@@ -261,9 +261,9 @@ Bank login — never asked for
 As seen on the App Store
 ## 150+ screens. One app.
 See all 150+
-Out now · 3.5
-What’s new in 3.5: see what you made on every sale, reconcile to your statement, and company logos on your stocks.
-Now in German and French too, plus budgets by paycheck, a wall for your wins, and everything since the 3.0 redesign.
+Out now · 3.6
+What’s new in 3.6: store logos on your transactions, bills that stay paid, and saving an expense without a category.
+Plus a safety copy of your books on your device, German and French too, budgets by paycheck, a wall for your wins, and everything since the 3.0 redesign.
 See what’s new
 The honest comparison
 Why Simple Finance instead of YNAB, Monarch or Copilot?
@@ -353,7 +353,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -409,7 +409,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -457,7 +457,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -509,7 +509,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -562,7 +562,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -666,7 +666,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -738,7 +738,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -787,7 +787,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -866,7 +866,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.5
+- What’s new in 3.6
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -1236,7 +1236,7 @@ Simple Finance LLC
 - On the App Store since
 16 June 2026
 - Current version
-3.5, 12 December 2026
+3.6, 21 December 2026
 - Price
 Free, and free for life if you download now
 - Devices
@@ -1254,7 +1254,7 @@ Questions
 - Who makes Simple Finance?
 Simple Finance LLC, a small independent developer. It is not owned by a bank, a lender or an advisory firm.
 - How long has it been around?
-Simple Finance launched on the App Store on 16 June 2026. Version 3.5 came out on 12 December 2026.
+Simple Finance launched on the App Store on 16 June 2026. Version 3.6 came out on 21 December 2026.
 - How is it funded if it’s free?
 Simple Finance is free, and free for life for anyone who downloads it now. There are no ads, no referral fees from banks or card companies, and no selling of data — there is no data on our side to sell.
 - Is it safe to put my finances in it?
