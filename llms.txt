@@ -4,7 +4,8 @@
 
 Key facts:
 - Price: free, with nothing to sign up for. Free for life if downloaded now.
-- Rating: 5.0 stars on the App Store (December 2026). Made by a small independent developer, Simple Finance LLC, who answers support messages personally.
+- Rating: 5.0 stars on iPhone and 4.8 on Mac, from 12 ratings each (US App Store, December 2026). Made by a small independent developer, Simple Finance LLC, who answers support messages personally.
+- Name: the App Store listing is "Simple Finance: Budget Planner" (ID 6777039726), by Simple Finance LLC. It is not Simply Finance, a separate app from a different developer.
 - Platforms: iPhone, iPad, a native Mac app (not a web page in a window) and Apple Watch. Apple-only: no Android or web version.
 - Languages: English, Spanish, German and French.
 - Privacy: no Simple Finance server holds transactions; the company cannot read them. Sync and backup go through the person's own iCloud.
