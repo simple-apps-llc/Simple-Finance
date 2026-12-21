@@ -1650,7 +1650,7 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 .wx-dev::before{bottom:calc(100% - 26px);border-radius:34px 34px 0 0;-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%)}
 .wx-dev::after{top:calc(100% - 26px);border-radius:0 0 34px 34px;-webkit-mask:linear-gradient(#000 30%,transparent);mask:linear-gradient(#000 30%,transparent)}
 .wx-case{position:relative;z-index:1;padding:8.5%;border-radius:30%/25%;background:#050607;box-shadow:inset 0 0 0 2px #59626B,inset 0 0 0 7px #1B2025,0 50px 90px -30px rgba(0,0,0,.8)}
-.wx-face{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;border-radius:22%/18%;aspect-ratio:416/496;background:#000;scrollbar-width:none}
+.wx-face{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;border-radius:19%/16%;aspect-ratio:416/496;background:#000;scrollbar-width:none}
 .wx-face::-webkit-scrollbar{display:none}
 .wx-face:focus-visible{outline:3px solid #4BE4B8;outline-offset:4px}
 .wx-face img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;scroll-snap-stop:always}
@@ -1687,6 +1687,30 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 @media (max-width:999px){.nw{justify-self:start;margin-top:14px}}
 @media (max-width:430px){.nw-r{padding:12px;gap:11px}.nw-t small{font-size:12.5px}
 .lp-plats{flex-wrap:nowrap;gap:5px;font-size:12.5px;white-space:nowrap}.lp-plats svg{width:16px;height:16px;margin-left:5px}}
+</style>
+<style id="sf-flow">
+.fw{position:relative;background:radial-gradient(70% 60% at 50% 70%,rgba(18,184,139,.17),transparent 70%),linear-gradient(#0A1A2D,#0D2A3B);color:var(--ink)}
+.fw.live{height:480vh}
+.fw-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.fw canvas{position:absolute;inset:0;width:100%;height:100%}
+.fw-caps{position:absolute;inset:0;z-index:2;pointer-events:none}
+.fw-cap{position:absolute;left:0;right:0;top:clamp(84px,11.5vh,128px);padding:0 22px;text-align:center;opacity:0;transform:translateY(26px);transition:opacity .45s,transform .7s var(--ease);visibility:hidden}
+.fw-cap.up{transform:translateY(-26px)}
+.fw-cap.on{opacity:1;transform:none;visibility:visible}
+.fw-cap h2,.fw-cap h3{margin:0;color:var(--ink);font:700 clamp(33px,4.6vw,66px)/1.04 var(--display);letter-spacing:-.04em;text-wrap:balance}
+.fw-cap em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;color:#72F0CC}
+.fw-cap p{margin:12px auto 0;max-width:46ch;color:var(--body);font-size:clamp(16px,1.35vw,20px);line-height:1.5;text-wrap:balance}
+.fw-badge{display:inline-block;margin-top:20px;pointer-events:auto}.fw-badge img{display:block;height:54px;width:auto}
+.fw-lab{position:absolute;left:0;top:0;opacity:var(--fl,0);text-align:center;white-space:nowrap;font-size:14px;line-height:1.3;color:var(--mute)}
+.fw-lab b{display:block;color:var(--ink);font:650 18px/1.25 var(--display);font-variant-numeric:tabular-nums}
+.fw-mid{position:absolute;left:0;top:0;opacity:var(--fm,0);text-align:center;color:var(--body);font-size:clamp(13px,1.3vw,18px)}
+.fw-mid b{display:block;color:var(--ink);font:700 clamp(40px,6vw,88px)/1 var(--display);letter-spacing:-.045em}
+@media(max-width:700px){.fw-badge{display:none}.fw.live{height:430vh}.fw-lab{font-size:12.5px}.fw-lab b{font-size:15.5px}.fw-cap{top:76px}}
+@media(max-height:560px){.fw-cap{top:62px}.fw-cap p{display:none}}
+.fw.still{height:auto}.fw:not(.live) .fw-stage,.fw.still .fw-stage{position:relative;height:auto}
+.fw:not(.live) canvas,.fw:not(.live) .fw-lab,.fw:not(.live) .fw-mid,.fw.still canvas,.fw.still .fw-lab,.fw.still .fw-mid,.fw:not(.live) .fw-dot,.fw.still .fw-dot{display:none}
+.fw:not(.live) .fw-caps,.fw.still .fw-caps{position:relative;display:grid;gap:44px;padding:90px 0}
+.fw:not(.live) .fw-cap,.fw.still .fw-cap{position:static;opacity:1;transform:none;visibility:visible}
 </style>
 </head><body class="landing">
 <a class="skip" href="#main">Aller au contenu</a>
@@ -1754,12 +1778,12 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 
     <div class="lp-l lp-card c1" style="--z:120;--k:0"><div class="lp-l-in lp-glass">
       <p class="cap"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.606" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-0.706 -0.706) scale(1.0588)"><circle cx="12" cy="12" r="8.5"/><path d="M14.4 9.4a2.6 2.6 0 0 0-2.4-1.3c-1.5 0-2.5.8-2.5 1.9 0 2.7 5.2 1.4 5.2 4.1 0 1.2-1.1 2-2.7 2a2.8 2.8 0 0 1-2.6-1.4"/><path d="M12 6.5v11"/></g></svg>Reste à dépenser</p>
-      <p class="big mint">$<span data-count="2032.10">2,032.10</span></p>
-      <p class="sm">sur un budget de $7,520.00</p>
-      <span class="bar"><i style="--to:.73"></i></span></div></div>
+      <p class="big mint">$<span data-count="1324" data-dp="0">1,324</span></p>
+      <p class="sm">sur un budget de $6,020</p>
+      <span class="bar"><i style="--to:.78"></i></span></div></div>
     <div class="lp-l lp-card c2" style="--z:190;--k:1"><div class="lp-l-in lp-glass">
       <p class="cap"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.000 0.500) scale(1.0000)"><path d="M3 17l5.5-5.5 3.5 3.5L21 6"/><path d="M15 6h6v6"/></g></svg>Patrimoine net</p>
-      <p class="big">$<span data-count="952061.29">952,061.29</span></p>
+      <p class="big">$<span data-count="1377643" data-dp="0">1,377,643</span></p>
       <p class="sm mint">&uarr; 1,6 % sur 30 jours</p>
       <svg class="spark" viewBox="0 0 120 40" preserveAspectRatio="none"><defs>
         <linearGradient id="spk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#19D8A6" stop-opacity=".45"/>
@@ -1768,9 +1792,9 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
         <path class="line" d="M0 38 L10 34 L20 36 L30 28 L40 30 L50 22 L60 25 L70 17 L80 19 L90 11 L100 13 L110 6 L120 2" pathLength="1"/></svg></div></div>
     <div class="lp-l lp-card c3" style="--z:230;--k:2"><div class="lp-l-in lp-glass">
       <div class="ring"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="32"/>
-        <circle class="arc" cx="40" cy="40" r="32" pathLength="100" style="--to:73"/></svg>
-        <b><span data-count="73" data-dp="0">73</span>%</b></div>
-      <div><p class="cap">Budget &middot; septembre</p><p class="md">$2,032.10 restants</p></div></div></div>
+        <circle class="arc" cx="40" cy="40" r="32" pathLength="100" style="--to:78"/></svg>
+        <b><span data-count="78" data-dp="0">78</span>%</b></div>
+      <div><p class="cap">Budget &middot; décembre</p><p class="md">$1,324 restants</p></div></div></div>
     <div class="lp-l lp-card c4" style="--z:90;--k:3"><div class="lp-l-in lp-glass lp-notif">
       <img src="../help/img/logo-96.png?v=2" alt="" width="34" height="34">
       <div><p class="cap">Simple Finance <span>maintenant</span></p>
@@ -1779,7 +1803,7 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
       <span class="bot"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-1.750 0.000) scale(1.0000)"><path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7z"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></g></svg></span>
       <div><p class="cap">Fin &middot; sur l’appareil</p>
       <p class="md typing"><span class="dots"><i></i><i></i><i></i></span><span class="msg">Environ
-      <b class="mint">$1,956.39</b> sont dépensables sans risque jusqu’au jour de paie, dans 9 jours.</span></p></div></div></div>
+      <b class="mint">$1,036</b> sont dépensables sans risque jusqu’au jour de paie.</span></p></div></div></div>
   </div></div>
 
 </div>
@@ -1787,7 +1811,7 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 <div class="lp-mani-in">
 <p class="lp-kicker">Pourquoi elle existe</p>
 <p class="lp-mani-t"><span class="mw">La</span> <span class="mw">plupart</span> <span class="mw">des</span> <span class="mw">apps</span> <span class="mw">d’argent</span> <span class="mw">demandent</span> <span class="mw">vos</span> <span class="mw">identifiants</span> <span class="mw">bancaires</span> <span class="mw">et</span> <span class="mw">gardent</span> <span class="mw">chaque</span> <span class="mw">transaction</span> <span class="mw">sur</span> <span class="mw">leurs</span> <span class="mw">serveurs.</span> <span class="mw">Simple</span> <span class="mw">Finance</span> <span class="mw">n’a</span> <em class="mw">aucun</em> <em class="mw">serveur</em> <span class="mw">où</span> <span class="mw">les</span> <span class="mw">garder.</span> <span class="mw">Votre</span> <span class="mw">argent</span> <span class="mw">vit</span> <span class="mw">sur</span> <span class="mw">vos</span> <span class="mw">appareils,</span> <span class="mw">et</span> <span class="mw">dans</span> <em class="mw">votre</em> <em class="mw">propre</em> <em class="mw">iCloud</em> <em class="mw">privé,</em> <span class="mw">juste</span> <span class="mw">à</span> <span class="mw">côté</span> <span class="mw">de</span> <span class="mw">vos</span> <span class="mw">photos.</span> <span class="mw">Nous</span> <span class="mw">ne</span> <span class="mw">pouvons</span> <span class="mw">pas</span> <span class="mw">le</span> <span class="mw">voir.</span> <span class="mw">Personne</span> <span class="mw">ne</span> <span class="mw">peut</span> <span class="mw">le</span> <span class="mw">vendre.</span></p>
-</div></section><section class="lp-scene lp-chapters tone-l" id="chapters" data-scene="chapters" data-tone="l"
+</div></section><section class="fw tone-d" id="flow" data-tone="d" data-amount="3 618 $"><div class="fw-stage"><canvas aria-hidden="true"></canvas><div class="fw-caps"><div class="fw-cap"><h2>Suivez <em>un salaire.</em></h2><p>3 618 $ viennent d’arriver. <span class="fw-dot">Chaque point vaut <span class="fw-u" data-f="# $">2 $</span>.</span></p></div><div class="fw-cap"><h3>Tout trouve <em>sa place.</em></h3><p>Les factures, les courses, un objectif. À chacun sa part.</p></div><div class="fw-cap"><h3>Vous voyez <em>ce qu’il reste.</em></h3><p>400 $ à dépenser jusqu’au prochain salaire.</p></div><div class="fw-cap"><h3>Ce que vous gardez <em>s’accumule.</em></h3><p>L’épargne et les placements font grandir votre patrimoine net, mois après mois.</p></div><div class="fw-cap"><h3>Puis regardez <em>plus loin.</em></h3><p>500 futurs possibles montrent combien de temps votre argent pourrait durer.</p></div><div class="fw-cap"><h3>Tout tient <em>dans une app.</em></h3><p>Gratuit. Sans connexion bancaire.</p><a class="fw-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-fr-home-flow&amp;mt=8" aria-label="Télécharger Simple Finance sur l’App Store"><img src="../help/img/appstore-badge-white.svg" alt="" width="162" height="54" loading="lazy"></a></div></div><div class="fw-lab" aria-hidden="true"><b>1 350 $</b>Logement</div><div class="fw-lab" aria-hidden="true"><b>420 $</b>Courses</div><div class="fw-lab" aria-hidden="true"><b>290 $</b>Transport</div><div class="fw-lab" aria-hidden="true"><b>160 $</b>Restaurants</div><div class="fw-lab" aria-hidden="true"><b>118 $</b>Factures</div><div class="fw-lab" aria-hidden="true"><b>380 $</b>Objectifs</div><div class="fw-lab" aria-hidden="true"><b>500 $</b>Investi</div><div class="fw-lab" aria-hidden="true"><b>400 $</b>Reste</div><div class="fw-mid" aria-hidden="true"><b>400 $</b>à dépenser</div></div></section><!--/flow--><section class="lp-scene lp-chapters tone-l" id="chapters" data-scene="chapters" data-tone="l"
   style="--n:8" data-colors='["#34C759", "#19D8A6", "#FF9F0A", "#7D7AFF", "#FF6482", "#FF7AA8", "#40A9FF", "#BF5AF2"]'>
 <div class="lp-ch-snaps" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i></div>
 <div class="lp-pin">
@@ -3120,7 +3144,7 @@ send(location.pathname,n);
 document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
-<script src="/try.js?v=2" defer></script>
+<script src="/try.js?v=3" defer></script>
 <script id="sf-wx">(function(){var f=document.getElementById('wx-face');if(!f)return;
 var b=[].slice.call(document.querySelectorAll('.wx-list button')),c=document.querySelector('.wx-crown'),cur=0,t=0,
 rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -3136,4 +3160,5 @@ addEventListener('resize',function(){go(cur,1)});
 if(!rm&&'IntersectionObserver' in window)new IntersectionObserver(function(e,o){if(!e[0].isIntersecting||t)return;o.disconnect();
 var n=0;t=setInterval(function(){n++;go(n%b.length);if(n>=b.length)stop()},2600)},{threshold:.7}).observe(f);
 })();</script>
+<script src="/flow.js?v=3" defer></script>
 </body></html>

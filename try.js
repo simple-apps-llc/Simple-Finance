@@ -167,6 +167,7 @@ const retire = () => {
 ra.oninput = sp.oninput = retire;
 
 spend(); loan(); retire();
+if (+root.dataset.start) show(+root.dataset.start);
 const again = new ResizeObserver(() => { loan(); retire(); });
 again.observe($('.ty-stage'));
 new MutationObserver(retire).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'class'] });

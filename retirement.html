@@ -1137,6 +1137,77 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 @media(min-width:701px) and (max-width:1120px){.bar-in>.navlink{display:none}.bar-in>.menu-btn{display:block}.sheet{display:flex}}
 @media(max-width:700px){footer .fl{gap:0 20px}footer .fl a{display:inline-block;padding:9px 0}}
 </style>
+<style id="sf-try">
+.ty{--ty-good:#0A8A68;--ty-bad:#D9603B}
+.ty-tabs{display:flex;justify-content:center;gap:6px;width:max-content;max-width:100%;margin:0 auto clamp(20px,3vh,30px);padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.ty-tabs button{min-height:44px;padding:0 22px;border:0;border-radius:999px;background:none;color:var(--body);font:650 16px/1.2 var(--display);cursor:pointer}
+.ty-tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.ty button:focus-visible,.ty input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ty-stage{max-width:1080px;margin:0 auto;border-radius:32px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-lg);overflow:hidden}
+.ty-p{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(20px,3.6vw,48px);align-items:center;min-height:500px}
+.ty-p[hidden]{display:none}
+.ty-p>*{min-width:0}
+.ty-p h3{margin:0 0 8px;font:700 clamp(24px,2.6vw,34px)/1.12 var(--display);letter-spacing:-.015em;color:var(--ink)}
+.ty-p p{margin:0;font-size:16px;line-height:1.6;color:var(--body)}
+.ty-buys{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 14px}
+.ty-buy{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);text-align:left;font:inherit;cursor:pointer;transition:transform .16s}
+.ty-buy:active{transform:scale(.96)}
+.ty-buy svg{flex:none;width:26px;height:26px;color:var(--accent)}
+.ty-buy b{display:block;font:650 16px/1.25 var(--display)}
+.ty-buy span{min-width:0}
+.ty-buy small{font-size:14px;color:var(--body);font-variant-numeric:tabular-nums}
+.ty-msg{min-height:84px}
+.ty-p .ty-say{font-weight:600;color:var(--ink)}
+.ty-cover{margin-top:10px;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:var(--card);font:650 15px/1.2 var(--display);cursor:pointer}
+.ty-reset{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:650 15px/1.2 var(--display);cursor:pointer}
+.ty-ring{position:relative;width:min(230px,64vw);margin:0 auto 24px}
+.ty-ring svg{display:block;width:100%;transform:rotate(-90deg)}
+.ty-ring circle{fill:none;stroke:var(--line);stroke-width:15}
+.ty-ring .ty-arc{stroke:var(--accent);stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1)}
+.ty-ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:0 24px}
+.ty-left{font:700 32px/1.05 var(--display);color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ty-left-l{font-size:14px;color:var(--body)}
+.ty-cat{display:grid;grid-template-columns:1fr auto;gap:5px 12px;padding:7px 0;font-size:15px}
+.ty-cat b{font-weight:650;color:var(--ink)}
+.ty-cat span{color:var(--body);font-variant-numeric:tabular-nums}
+.ty-cat>i{grid-column:1/-1;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.ty-cat>i i{display:block;height:100%;border-radius:9px;background:var(--accent);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ty-cat.over>i i{background:var(--ty-bad)}
+.ty-cat.over span{color:var(--ty-bad);font-weight:650}
+.ty-fly{position:absolute;z-index:3;width:26px;height:26px;border-radius:50%;background:var(--accent);pointer-events:none}
+.ty-sl{display:block;margin-top:22px}
+.ty-sl>span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:16px;font-weight:600;color:var(--ink)}
+.ty-sl output{font:700 24px/1.1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.ty-sl input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:0;background:none;cursor:grab}
+.ty-sl input::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:var(--line)}
+.ty-sl input::-moz-range-track{height:8px;border-radius:9px;background:var(--line)}
+.ty-sl input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-12px;border-radius:50%;border:4px solid var(--card);background:var(--accent);box-shadow:0 2px 8px rgba(12,31,54,.3)}
+.ty-sl input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;border:4px solid var(--card);background:var(--accent);box-shadow:0 2px 8px rgba(12,31,54,.3)}
+.ty-figs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.ty-figs b,.ty-odds{display:block;font:700 clamp(26px,3vw,38px)/1.05 var(--display);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.ty-figs span{font-size:15px;color:var(--body)}
+.ty-odds{font-size:clamp(54px,7vw,84px);color:var(--accent)}
+.ty-p .ty-fine{margin-top:16px;font-size:13.5px;line-height:1.55;color:var(--body)}
+.ty-loan-c,.ty-fan{display:block;width:100%;height:clamp(250px,34vw,380px)}
+.ty-fan{-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.ty-loan-c .a0{fill:var(--line);opacity:.6}.ty-loan-c .a1{fill:var(--accent);opacity:.2}
+.ty-loan-c .l0{fill:none;stroke:var(--mute);stroke-width:2}.ty-loan-c .l1{fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round}
+.ty-loan-c .ax{stroke:var(--mute);stroke-width:1}
+.ty-loan-c .dot{fill:var(--accent);stroke:var(--card);stroke-width:3}
+.ty-loan-c .tx{font-size:13px;font-weight:600;fill:var(--body)}.ty-loan-c .t1{fill:var(--accent);font-size:14px}.ty-loan-c .t0{font-size:14px}
+@media (max-width:760px){.ty-p{grid-template-columns:minmax(0,1fr);min-height:0}.ty-stage{border-radius:24px}.ty-tabs button{padding:0 14px;font-size:15px}.ty-spend>div{display:contents}.ty-spend{gap:0}.ty-spend .ty-ring{order:1;margin-top:20px}.ty-spend .ty-buys{order:2}.ty-spend .ty-msg{order:3}.ty-spend .ty-cat{order:4}.ty-spend .ty-reset{order:5;justify-self:start;margin-top:8px}.ty-loan-c,.ty-fan{order:-1;height:220px}.ty-ring{width:176px;margin-bottom:12px}.ty-left{font-size:26px}.ty-cat{padding:5px 0}.ty-buys{margin-top:14px}}
+@media (max-width:430px){.ty-tabs{gap:2px;padding:4px}.ty-tabs button{padding:0 11px;font-size:14px}.ty-buys{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.ty-buy{gap:8px;padding:9px 9px}.ty-buy svg{width:21px;height:21px}.ty-buy b{font-size:14px}.ty-p{padding:20px 16px}}
+@media (max-width:350px){.ty-buy{padding:9px 7px}.ty-buy b{font-size:13px}.ty-buy svg{display:none}.ty-tabs button{padding:0 8px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.ty *{transition:none!important}}
+</style>
+<style id="sf-try-sub">
+.ty.sub{--mute:var(--muted);position:relative;z-index:2;padding:clamp(56px,9vh,104px) clamp(16px,4vw,48px) 0}
+.ty.sub .lp-head{max-width:900px;margin:0 auto clamp(26px,4vh,44px);text-align:center}
+.ty.sub .lp-kicker{margin:0 0 12px;font:650 12.5px/1.2 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.ty.sub .lp-h2{margin:0;font:700 clamp(32px,4.4vw,60px)/1.05 var(--display);letter-spacing:-.04em;color:var(--ink)}
+.ty.sub .lp-h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;color:var(--accent)}
+.ty.sub .lp-lede{margin:16px auto 0;max-width:56ch;font-size:clamp(16px,1.35vw,19px);line-height:1.6;color:var(--body)}
+</style>
 </head><body class="sp sp-overlap">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1179,7 +1250,13 @@ the app runs 500 against your own numbers</small></p>
 <canvas class="sp-mc-c" aria-hidden="true"></canvas>
 <div class="sp-mc-key"><span><i style="background:#C9C7FF"></i>The middle outcome</span>
 <span><i style="background:rgba(125,122,255,.55)"></i>The middle 80%</span>
-<span><i style="background:rgba(255,120,110,.85)"></i>Ran out</span></div></figure></div><div class="sp-main"><div class="wrap"><p class="sp-kick" id="plan">How it works</p>
+<span><i style="background:rgba(255,120,110,.85)"></i>Ran out</span></div></figure></div><div class="sp-main"><section class="ty sub" id="try" data-start="2"><div class="lp-head"><p class="lp-kicker">Try it right here</p><h2 class="lp-h2">Move the date. <em>See the odds.</em></h2><p class="lp-lede">Three things the app does every day, running live on this page. The numbers are samples, and nothing you tap is saved or sent.</p></div>
+<div class="ty-tabs" role="tablist" aria-label="Choose a demo"><button type="button" role="tab" id="ty-t0" aria-controls="ty-p0" aria-selected="true">Spend</button><button type="button" role="tab" id="ty-t1" aria-controls="ty-p1" aria-selected="false" tabindex=-1>Pay off a loan</button><button type="button" role="tab" id="ty-t2" aria-controls="ty-p2" aria-selected="false" tabindex=-1>Retire</button></div>
+<div class="ty-stage">
+<div class="ty-p ty-spend" role="tabpanel" id="ty-p0" aria-labelledby="ty-t0"><div><h3>Tap a purchase</h3><p>Watch what’s left for the month change. Buy dinner a time or two and Dining runs over, so the app offers to cover it.</p><div class="ty-buys"><button class="ty-buy" type="button" data-c="g" data-a="64.20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5h17l-1.8 9.2a2 2 0 0 1-2 1.6H7.300a2 2 0 0 1-2-1.600z"/><path d="M8 9.500l3-6M16 9.500l-3-6M9.500 13v4M14.500 13v4"/></svg><span><b>Groceries</b><small>$64.20</small></span></button><button class="ty-buy" type="button" data-c="d" data-a="4.50"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12.500v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16.500 10.500H18a2.700 2.700 0 0 1 0 5.400h-1.700M8 3v2.500M12 3v2.500"/></svg><span><b>Coffee</b><small>$4.50</small></span></button><button class="ty-buy" type="button" data-c="t" data-a="41.00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 20.500V5a1.500 1.500 0 0 1 1.500-1.500h6A1.500 1.500 0 0 1 13.500 5v15.500M3 20.500h12M7 7h4v3.500H7z"/><path d="M13.500 12h1.700a1.500 1.500 0 0 1 1.500 1.500v2.700a1.700 1.700 0 0 0 3.300 0V8.500l-3-3"/></svg><span><b>Gas</b><small>$41.00</small></span></button><button class="ty-buy" type="button" data-c="d" data-a="58.75"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.500v17M4 3.500V8a3 3 0 0 0 6 0V3.500M17 20.500v-7M17 13.500c-2.500 0-3-2-3-4.500 0-3 1.200-5.500 3-5.500z"/></svg><span><b>Dinner</b><small>$58.75</small></span></button></div><div class="ty-msg"><p class="ty-say" role="status"></p><button class="ty-cover" type="button" hidden></button></div><button class="ty-reset" type="button">Start over</button></div><div class="ty-out"><div class="ty-ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="88"/><circle class="ty-arc" cx="100" cy="100" r="88"/></svg><div><b class="ty-left"></b><span class="ty-left-l"></span></div></div><div class="ty-cat" data-c="g"><b>Groceries</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="d"><b>Dining</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="t"><b>Transport</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="v"><b>Travel</b><span></span><i aria-hidden="true"><i></i></i></div></div></div>
+<div class="ty-p" role="tabpanel" id="ty-p1" aria-labelledby="ty-t1" hidden><div><h3>Pay a little extra</h3><p>A $320,000 mortgage at 6.5% over 30 years. Drag to see what a bit more each month does.</p><label class="ty-sl" for="ty-extra"><span>Extra each month <output id="ty-extra-o" for="ty-extra"></output></span><input type="range" id="ty-extra" min="0" max="1000" step="25" value="200"></label><div class="ty-figs" aria-live="polite"><div><b class="ty-soon"></b><span>sooner</span></div><div><b class="ty-int"></b><span>less interest</span></div></div><p class="ty-fine">In the app this runs on your own loans, with your real balance and rate.</p></div><svg class="ty-loan-c" role="img" aria-label="Chart of the loan balance over 30 years, as agreed and with the extra payment"></svg></div>
+<div class="ty-p" role="tabpanel" id="ty-p2" aria-labelledby="ty-t2" hidden><div><h3>When could you stop?</h3><b class="ty-odds"></b><p>of 500 random futures last to age 92</p><label class="ty-sl" for="ty-age"><span>Retire at <output id="ty-age-o" for="ty-age"></output></span><input type="range" id="ty-age" min="50" max="75" step="1" value="64"></label><label class="ty-sl" for="ty-spend"><span>Spend each month <output id="ty-spend-o" for="ty-spend"></output></span><input type="range" id="ty-spend" min="2000" max="8000" step="100" value="4000"></label><p class="ty-fine">Age 40 today with $180,000 saved, adding $1,500 a month, in today’s money. Growth averages 5% a year and swings about 15%. An illustration, not a forecast.</p></div><canvas class="ty-fan" role="img" data-l="500 random futures drawn as lines from age 40 to 92. {p} still have money at 92."></canvas></div>
+</div></section><!--/try--><div class="wrap"><p class="sp-kick" id="plan">How it works</p>
 <h2>A plan built from your <em>real numbers.</em></h2>
 <p class="lede">Not a generic calculator. It reads the accounts, income and
 spending already in the app, then projects them forward to the age you choose.</p>
@@ -1854,4 +1931,5 @@ send(location.pathname,n);
 document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
+<script src="/try.js?v=3" defer></script>
 </body></html>
