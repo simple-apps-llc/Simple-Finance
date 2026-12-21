@@ -1142,6 +1142,12 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
   .cmp td:not(:first-child):not(.us),.cmp th:not(:first-child):not(.us){min-width:112px}}
 @media (prefers-reduced-motion:reduce){.cmp-cue svg{animation:none}}
 </style>
+<style id="sf-bar">
+/* One row at every width: 701-1340px wrapped to two (the bar is sticky, so it cost 100px of a laptop screen). */
+@media(min-width:701px) and (max-width:1360px){.bar-in{flex-wrap:nowrap}.bar-in>.navlink[href$="contact"]{display:none}
+.bar-in>.lang a{font-size:0;padding:6px 8px}.bar-in>.lang a::after{content:attr(data-lang);font-size:12.5px;text-transform:uppercase}}
+@media(min-width:701px) and (max-width:1120px){.bar-in>.navlink{display:none}.bar-in>.menu-btn{display:block}.sheet{display:flex}}
+</style>
 </head><body class="sp">
 <a class="skip" href="#content">Saltar al contenido</a>
 <div class="bar"><div class="bar-in">
