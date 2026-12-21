@@ -1771,6 +1771,10 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 .lp-details .lp-cell,.lp-details .lp-cell.w3{flex:0 0 min(84vw,360px);scroll-snap-align:center;translate:none!important}
 .lp-details{contain-intrinsic-size:auto 1000px!important}}
 </style>
+<style id="sf-swipe">
+/* Phones: one ordinary swipe moves one step. The steps sat 55vh apart, so a normal swipe stopped short of halfway and the snap pulled it back (measured in iPhone Safari 12-21: 2 of 3 swipes went nowhere). */
+@media (hover:none) and (pointer:coarse) and (max-width:900px){html.js .lp-chapters{--chs:26vh}.fw.live{height:320vh}html.js .lp-hero{height:165vh}}
+</style>
 </head><body class="landing">
 <a class="skip" href="#main">Skip to content</a>
 <div class="bar"><div class="bar-in">

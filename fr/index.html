@@ -1727,6 +1727,10 @@ body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 .vs-r>b{font-weight:550;padding-right:14px;text-wrap:balance}
 @media (prefers-reduced-motion:no-preference){html.js .rv .vs-y{transform:scale(0)}html.js .rv.in .vs-y{transform:none;transition:transform .55s cubic-bezier(.3,1.7,.5,1) calc(var(--r)*110ms + var(--c)*45ms + .35s)}}
 </style>
+<style id="sf-swipe">
+/* Phones: one ordinary swipe moves one step. The steps sat 55vh apart, so a normal swipe stopped short of halfway and the snap pulled it back (measured in iPhone Safari 12-21: 2 of 3 swipes went nowhere). */
+@media (hover:none) and (pointer:coarse) and (max-width:900px){html.js .lp-chapters{--chs:26vh}.fw.live{height:320vh}html.js .lp-hero{height:165vh}}
+</style>
 </head><body class="landing">
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="bar"><div class="bar-in">
