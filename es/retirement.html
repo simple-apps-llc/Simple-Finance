@@ -3,13 +3,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
-<!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
-     the platform CSS keys off html[data-p] — so if the saved choice is only
-     applied by the script at the end of <body>, every navigation paints the Mac
-     screenshots first and then swaps. Aaron, 2026-09-05: "when I click the home
-     button it shifts over to mac will quick and then back to iphone... doesn't
-     look super professional". A <head> script blocks rendering, so this lands
-     before first paint. Keep it tiny and dependency-free. -->
 <script>(function(){var p=null,d=document.documentElement;try{p=localStorage.getItem('sf-platform')}catch(e){}
 if(!p){var u=navigator.userAgent;p=/iPad/.test(u)?'ipad':(/iPhone|iPod/.test(u)?'ios':'mac')}
 d.setAttribute('data-p',p);d.classList.add('js');})();</script>
@@ -212,26 +205,6 @@ details[open] .caret{transform:rotate(90deg);color:var(--accent)}
 .shot.tall img{width:min(232px,46vw);border-radius:20px}
 .shot.watch img{width:min(180px,40vw);border-radius:34px;background:#000;
   border:3px solid #1a1a1a;box-shadow:var(--shadow-lg)}
-/* Make horizontal scroll obvious: a persistent accent scrollbar, plus the ▸
-   buttons the JS adds.
-   🔴 THE RIGHT-EDGE FADE IS GONE. It was a 46px mask that dissolved whatever sat
-   at the right of a strip, written before the scroll arrows existed and doing
-   the same job worse. Aaron, 2026-09-05, looking at the live site: "all the way
-   to the right we have a big blur and then kind of weird everything doesn't go
-   to the same width on the right side". The blur WAS the mask, and it sat on
-   top of a strip that already bleeds 22px past the content box (see the
-   negative margins below, which let images scroll to the gutter edge) — so the
-   two together made the right edge look ragged against the hero and the cards.
-   The arrows say "there's more" without eating a screenshot to say it. */
-/* 🔴 `proximity`, NOT `mandatory`. Aaron, 2026-09-05: "on the mac the photos
-   are not scrollable unless you click the arrow button". They were — but with
-   `mandatory` the browser MUST come to rest on a snap point, and the items are
-   620px wide and centre-aligned, so a trackpad swipe that did not carry past
-   the midpoint sprang straight back. It read as a dead strip. The arrow worked
-   the whole time because it jumps 85% of the container and clears the next
-   snap point. `proximity` snaps only when you already stopped near one.
-   `overscroll-behavior-x:contain` stops a horizontal swipe that reaches the end
-   of a strip from turning into the browser's back/forward page gesture. */
 .shots,.showcase,.posters{scrollbar-color:var(--accent) transparent}
 /* clickable scroll arrows added by JS when a strip overflows */
 .strip-wrap{position:relative}
@@ -321,15 +294,6 @@ footer img{width:26px;height:26px;border-radius:7px;opacity:.75;margin-bottom:10
 .showcase figure{margin:0;flex:0 0 auto;scroll-snap-align:center}
 .showcase img{display:block;height:auto;border-radius:14px;border:1px solid var(--line);
   box-shadow:var(--shadow-lg);background:var(--card2)}
-/* The strips bleed 22px past the content box (negative margin + matching
-   padding) so a card can scroll right up to the gutter on a phone, where the
-   page fills the screen and that reads as edge-to-edge. On a WIDE screen the
-   wrap is centred with space either side, and that same bleed just makes every
-   strip 44px wider than the hero and the cards above and below it — which is
-   the second half of what Aaron saw: "everything doesn't go to the same width
-   on the right side". Net content offset is already zero (the padding cancels
-   the margin); it is only the BOX that overhangs. So drop both on wide screens
-   and the edges line up. */
 @media (min-width:900px){
   .shots,.showcase,.posters{margin-inline:0;padding-inline:0}
 }
@@ -1220,6 +1184,28 @@ html.menu .bar{background:transparent!important;border-bottom-color:transparent!
 html.menu .bar .brand,html.menu .bar .menu-btn{color:#fff!important}
 html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important}html.menu .bar .seg button:not([aria-pressed=true]):not([aria-selected=true]):not(.on){color:rgba(232,246,241,.78)!important}
 </style>
+<style id="sf-sp-dl">
+.sp-dl{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:150;display:none;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:20px;background:rgba(12,31,51,.92);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(25,216,166,.35);box-shadow:0 18px 50px -12px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sp-dl.on{transform:none}
+.sp-dl img.ic{width:40px;height:40px;border-radius:22%;flex:none}
+.sp-dl .t{flex:1;min-width:0}
+.sp-dl b{display:block;font-size:15px;font-weight:700;line-height:1.2;color:#F3FBF8}
+.sp-dl span{display:block;font-size:12.5px;font-weight:500;line-height:1.3;color:rgba(243,251,248,.62)}
+.sp-dl a{display:block;flex:none}.sp-dl a img{width:120px;height:auto;display:block}
+@media (max-width:760px){.sp-dl{display:flex}}
+@media (prefers-reduced-motion:reduce){.sp-dl{transition:none}}
+</style>
+<style id="sf-cta2">
+/* The download button after the live demo and in the savings calculator. Phones already have the bar at the foot of the screen. */
+.ty-cta,.sv-cta{display:none}
+@media (min-width:761px){
+.ty-cta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 26px;margin:30px auto 0;text-align:center}
+.ty-cta p{margin:0;font-size:18px;font-weight:600;line-height:1.4;color:#0C1F36}
+.sv-cta{display:block;margin-top:34px}
+.ty-cta a,.sv-cta a{display:inline-block;line-height:0;transition:opacity .2s}
+.ty-cta a:hover,.sv-cta a:hover{opacity:.86}
+.ty-cta img,.sv-cta img{width:168px;height:auto;display:block}}
+</style>
 </head><body class="sp sp-overlap">
 <a class="skip" href="#content">Saltar al contenido</a>
 <div class="bar"><div class="bar-in">
@@ -1255,7 +1241,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
   <a class="sheet-badge" style="--k:6" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement&amp;mt=8" aria-label="Descarga Simple Finance en la App Store"><img
     src="../help/img/appstore-badge-white.svg" alt="Descárgala en la App Store" width="150" height="50"></a>
 </div></nav>
-<main id="content"><div class="sp-hero center purple"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Retiro</p><h1 class="sp-h1"><span class="w" style="--wi:0">¿Te</span> <span class="w" style="--wi:1">va</span> <span class="w" style="--wi:2">a</span> <em class="w" style="--wi:3">alcanzar?</em></h1><p class="sp-lede">Una simulación mes a mes de tus cuentas, ingresos, impuestos y gastos, puesta a prueba contra 500 futuros posibles y cada mercado real desde 1928.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement&amp;mt=8" aria-label="Descarga Simple Finance en la App Store"><img src="../help/img/appstore-badge-white.svg" alt="Descárgala en la App Store" width="180" height="60"></a><a class="sp-ghost" href="#plan">Cómo funciona<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div><figure class="sp-mc" aria-label="Una ilustración: un plan de retiro corrido a través de 120 futuros posibles">
+<main id="content"><div class="sp-hero center purple"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Retiro</p><h1 class="sp-h1"><span class="w" style="--wi:0">¿Te</span> <span class="w" style="--wi:1">va</span> <span class="w" style="--wi:2">a</span> <em class="w" style="--wi:3">alcanzar?</em></h1><p class="sp-lede">Una simulación mes a mes de tus cuentas, ingresos, impuestos y gastos, puesta a prueba contra 500 futuros posibles y cada mercado real desde 1928.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement-hero&amp;mt=8" aria-label="Descarga Simple Finance en la App Store"><img src="../help/img/appstore-badge-white.svg" alt="Descárgala en la App Store" width="180" height="60"></a><a class="sp-ghost" href="#plan">Cómo funciona<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div><figure class="sp-mc" aria-label="Una ilustración: un plan de retiro corrido a través de 120 futuros posibles">
 <div class="sp-mc-top"><p class="sp-mc-t">Un plan, 120 futuros posibles<small>Una ilustración: la app corre 500 con tus propias cifras</small></p>
 <p class="sp-mc-n"><span data-mc>–</span>%<small>de estos futuros alcanzan</small></p></div>
 <canvas class="sp-mc-c" aria-hidden="true"></canvas>
@@ -1267,7 +1253,8 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
 <div class="ty-p ty-spend" role="tabpanel" id="ty-p0" aria-labelledby="ty-t0"><div><h3>Toca una compra</h3><p>Mira cómo cambia lo que te queda del mes. Sal a cenar una o dos veces y Restaurantes se pasa, así que la app te ofrece cubrirlo.</p><div class="ty-buys"><button class="ty-buy" type="button" data-c="g" data-a="64.20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5h17l-1.8 9.2a2 2 0 0 1-2 1.6H7.300a2 2 0 0 1-2-1.600z"/><path d="M8 9.500l3-6M16 9.500l-3-6M9.500 13v4M14.500 13v4"/></svg><span><b>Supermercado</b><small>64,20 $</small></span></button><button class="ty-buy" type="button" data-c="d" data-a="4.50"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12.500v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16.500 10.500H18a2.700 2.700 0 0 1 0 5.400h-1.700M8 3v2.500M12 3v2.500"/></svg><span><b>Café</b><small>4,50 $</small></span></button><button class="ty-buy" type="button" data-c="t" data-a="41.00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 20.500V5a1.500 1.500 0 0 1 1.500-1.500h6A1.500 1.500 0 0 1 13.500 5v15.500M3 20.500h12M7 7h4v3.500H7z"/><path d="M13.500 12h1.700a1.500 1.500 0 0 1 1.500 1.500v2.700a1.700 1.700 0 0 0 3.300 0V8.500l-3-3"/></svg><span><b>Gasolina</b><small>41,00 $</small></span></button><button class="ty-buy" type="button" data-c="d" data-a="58.75"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.500v17M4 3.500V8a3 3 0 0 0 6 0V3.500M17 20.500v-7M17 13.500c-2.500 0-3-2-3-4.500 0-3 1.200-5.500 3-5.500z"/></svg><span><b>Cena</b><small>58,75 $</small></span></button></div><div class="ty-msg"><p class="ty-say" role="status"></p><button class="ty-cover" type="button" hidden></button></div><button class="ty-reset" type="button">Empezar de nuevo</button></div><div class="ty-out"><div class="ty-ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="88"/><circle class="ty-arc" cx="100" cy="100" r="88"/></svg><div><b class="ty-left"></b><span class="ty-left-l"></span></div></div><div class="ty-cat" data-c="g"><b>Supermercado</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="d"><b>Restaurantes</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="t"><b>Transporte</b><span></span><i aria-hidden="true"><i></i></i></div><div class="ty-cat" data-c="v"><b>Viajes</b><span></span><i aria-hidden="true"><i></i></i></div></div></div>
 <div class="ty-p" role="tabpanel" id="ty-p1" aria-labelledby="ty-t1" hidden><div><h3>Paga un poco más</h3><p>Una hipoteca de 320.000 $ al 6,5 % a 30 años. Desliza para ver qué consigue un poco más cada mes.</p><label class="ty-sl" for="ty-extra"><span>Extra cada mes <output id="ty-extra-o" for="ty-extra"></output></span><input type="range" id="ty-extra" min="0" max="1000" step="25" value="200"></label><div class="ty-figs" aria-live="polite"><div><b class="ty-soon"></b><span>antes</span></div><div><b class="ty-int"></b><span>menos de intereses</span></div></div><p class="ty-fine">En la app funciona con tus propios préstamos, con tu saldo y tu tipo reales.</p></div><svg class="ty-loan-c" role="img" aria-label="Gráfico del saldo del préstamo durante 30 años, según lo acordado y con el pago extra"></svg></div>
 <div class="ty-p" role="tabpanel" id="ty-p2" aria-labelledby="ty-t2" hidden><div><h3>¿Cuándo podrías parar?</h3><b class="ty-odds"></b><p>de 500 futuros al azar duran hasta los 92 años</p><label class="ty-sl" for="ty-age"><span>Jubilarte a los <output id="ty-age-o" for="ty-age"></output></span><input type="range" id="ty-age" min="50" max="75" step="1" value="64"></label><label class="ty-sl" for="ty-spend"><span>Gastar cada mes <output id="ty-spend-o" for="ty-spend"></output></span><input type="range" id="ty-spend" min="2000" max="8000" step="100" value="4000"></label><p class="ty-fine">40 años hoy, con 180.000 $ ahorrados y 1500 $ más cada mes, en dinero de hoy. El crecimiento medio es del 5 % al año y varía alrededor de un 15 %. Es una ilustración, no una previsión.</p></div><canvas class="ty-fan" role="img" data-l="500 futuros al azar dibujados como líneas de los 40 a los 92 años. En el {p} aún queda dinero a los 92."></canvas></div>
-</div></section><!--/try--><div class="wrap"><p class="sp-kick" id="plan">Cómo funciona</p>
+</div><div class="ty-cta"><p>Así funciona la app. Ahora pruébala con tus propios números.</p><a href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement-try&amp;mt=8" aria-label="Descarga Simple Finance en la App Store"><img src="../help/img/appstore-badge-black.svg" alt="Descárgala en la App Store" width="168" height="56" loading="lazy"></a></div>
+</section><!--/try--><div class="wrap"><p class="sp-kick" id="plan">Cómo funciona</p>
 <h2>Un plan hecho con tus <em>cifras reales.</em></h2>
 <p class="lede">No es una calculadora genérica. Lee las cuentas, los ingresos y los gastos que ya están en la app y los proyecta hasta la edad que elijas.</p>
 <ul class="feats">
@@ -1926,8 +1913,9 @@ function k(x){return /(^|\.)getsimplefinance\.com$|github\.io$/.test(x)?"interna
 var hr=h?k(h):"direct",qr=q?k(q):"",r=hr==="internal"?"internal":(qr&&qr!=="other"&&qr!=="internal"?qr:hr);
 function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
 send(location.pathname,n);
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/Macintosh/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
 <script src="/try.js?v=3" defer></script>
+<div class="sp-dl" id="sp-dl" aria-hidden="true"><img class="ic" src="../help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>Simple Finance</b><span>Sin conectar tu banco</span></div><a tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement-bar&amp;mt=8" aria-label="Descarga Simple Finance en el App Store"><img src="../help/img/appstore-badge-white.svg" alt="Descárgalo en el App Store" width="120" height="40"></a></div><script>(function(){try{var bar=document.getElementById('sp-dl'),hero=document.querySelector('a[href*="-hero&"]'),fins=[].slice.call(document.querySelectorAll('.sp-final,footer')),seen=[];if(!document.querySelector('.sp-final')){var ls=document.querySelectorAll('main a[href*="apps.apple.com"]'),l=ls[ls.length-1];if(l&&l!==hero)fins.push(l)}if(!bar||!hero||!('IntersectionObserver' in window))return;var heroOut=false,finIn=false,a=bar.querySelector('a');function set(){var on=heroOut&&!finIn;bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',on?'false':'true');if(a)a.tabIndex=on?0:-1}new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;set()}).observe(hero);var fo=new IntersectionObserver(function(e){e.forEach(function(x){var i=seen.indexOf(x.target);if(x.isIntersecting){if(i<0)seen.push(x.target)}else if(i>=0)seen.splice(i,1)});finIn=seen.length>0;set()});fins.forEach(function(x){fo.observe(x)})}catch(_){}})();</script>
 </body></html>

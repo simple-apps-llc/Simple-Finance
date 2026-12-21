@@ -3,13 +3,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
-<!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
-     the platform CSS keys off html[data-p] — so if the saved choice is only
-     applied by the script at the end of <body>, every navigation paints the Mac
-     screenshots first and then swaps. Aaron, 2026-09-05: "when I click the home
-     button it shifts over to mac will quick and then back to iphone... doesn't
-     look super professional". A <head> script blocks rendering, so this lands
-     before first paint. Keep it tiny and dependency-free. -->
 <script>(function(){var p=null,d=document.documentElement;try{p=localStorage.getItem('sf-platform')}catch(e){}
 if(!p){var u=navigator.userAgent;p=/iPad/.test(u)?'ipad':(/iPhone|iPod/.test(u)?'ios':'mac')}
 d.setAttribute('data-p',p);d.classList.add('js');})();</script>
@@ -197,26 +190,6 @@ details[open] .caret{transform:rotate(90deg);color:var(--accent)}
 .shot.tall img{width:min(232px,46vw);border-radius:20px}
 .shot.watch img{width:min(180px,40vw);border-radius:34px;background:#000;
   border:3px solid #1a1a1a;box-shadow:var(--shadow-lg)}
-/* Make horizontal scroll obvious: a persistent accent scrollbar, plus the ▸
-   buttons the JS adds.
-   🔴 THE RIGHT-EDGE FADE IS GONE. It was a 46px mask that dissolved whatever sat
-   at the right of a strip, written before the scroll arrows existed and doing
-   the same job worse. Aaron, 2026-09-05, looking at the live site: "all the way
-   to the right we have a big blur and then kind of weird everything doesn't go
-   to the same width on the right side". The blur WAS the mask, and it sat on
-   top of a strip that already bleeds 22px past the content box (see the
-   negative margins below, which let images scroll to the gutter edge) — so the
-   two together made the right edge look ragged against the hero and the cards.
-   The arrows say "there's more" without eating a screenshot to say it. */
-/* 🔴 `proximity`, NOT `mandatory`. Aaron, 2026-09-05: "on the mac the photos
-   are not scrollable unless you click the arrow button". They were — but with
-   `mandatory` the browser MUST come to rest on a snap point, and the items are
-   620px wide and centre-aligned, so a trackpad swipe that did not carry past
-   the midpoint sprang straight back. It read as a dead strip. The arrow worked
-   the whole time because it jumps 85% of the container and clears the next
-   snap point. `proximity` snaps only when you already stopped near one.
-   `overscroll-behavior-x:contain` stops a horizontal swipe that reaches the end
-   of a strip from turning into the browser's back/forward page gesture. */
 .shots,.showcase,.posters{scrollbar-color:var(--accent) transparent}
 /* clickable scroll arrows added by JS when a strip overflows */
 .strip-wrap{position:relative}
@@ -306,15 +279,6 @@ footer img{width:26px;height:26px;border-radius:7px;opacity:.75;margin-bottom:10
 .showcase figure{margin:0;flex:0 0 auto;scroll-snap-align:center}
 .showcase img{display:block;height:auto;border-radius:14px;border:1px solid var(--line);
   box-shadow:var(--shadow-lg);background:var(--card2)}
-/* The strips bleed 22px past the content box (negative margin + matching
-   padding) so a card can scroll right up to the gutter on a phone, where the
-   page fills the screen and that reads as edge-to-edge. On a WIDE screen the
-   wrap is centred with space either side, and that same bleed just makes every
-   strip 44px wider than the hero and the cards above and below it — which is
-   the second half of what Aaron saw: "everything doesn't go to the same width
-   on the right side". Net content offset is already zero (the padding cancels
-   the margin); it is only the BOX that overhangs. So drop both on wide screens
-   and the edges line up. */
 @media (min-width:900px){
   .shots,.showcase,.posters{margin-inline:0;padding-inline:0}
 }
@@ -1133,6 +1097,17 @@ html.menu .bar{background:transparent!important;border-bottom-color:transparent!
 html.menu .bar .brand,html.menu .bar .menu-btn{color:#fff!important}
 html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important}html.menu .bar .seg button:not([aria-pressed=true]):not([aria-selected=true]):not(.on){color:rgba(232,246,241,.78)!important}
 </style>
+<style id="sf-sp-dl">
+.sp-dl{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:150;display:none;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:20px;background:rgba(12,31,51,.92);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(25,216,166,.35);box-shadow:0 18px 50px -12px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sp-dl.on{transform:none}
+.sp-dl img.ic{width:40px;height:40px;border-radius:22%;flex:none}
+.sp-dl .t{flex:1;min-width:0}
+.sp-dl b{display:block;font-size:15px;font-weight:700;line-height:1.2;color:#F3FBF8}
+.sp-dl span{display:block;font-size:12.5px;font-weight:500;line-height:1.3;color:rgba(243,251,248,.62)}
+.sp-dl a{display:block;flex:none}.sp-dl a img{width:120px;height:auto;display:block}
+@media (max-width:760px){.sp-dl{display:flex}}
+@media (prefers-reduced-motion:reduce){.sp-dl{transition:none}}
+</style>
 </head><body class="sp">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1166,7 +1141,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
   <a class="sheet-badge" style="--k:6" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-apple-watch-budget-app&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img
     src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="150" height="50"></a>
 </div></nav>
-<main id="content"><div class="sp-hero center"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Apple Watch</p><h1 class="sp-h1">A budget app on your wrist</h1><p class="sp-lede">Simple Finance is a free budget app for iPhone, iPad, Mac and Apple Watch, with no bank login. The watch app shows what is left to spend, your net worth and your stocks, and lets you log a purchase from your wrist.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-apple-watch-budget-app&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="180" height="60"></a></div><p class="sp-free"><span class="sp-dot"></span>Free &mdash; and free for life if you download now.</p></div></div><div class="sp-main"><div class="wrap">
+<main id="content"><div class="sp-hero center"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Apple Watch</p><h1 class="sp-h1">A budget app on your wrist</h1><p class="sp-lede">Simple Finance is a free budget app for iPhone, iPad, Mac and Apple Watch, with no bank login. The watch app shows what is left to spend, your net worth and your stocks, and lets you log a purchase from your wrist.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-apple-watch-budget-app-hero&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="180" height="60"></a></div><p class="sp-free"><span class="sp-dot"></span>Free &mdash; and free for life if you download now.</p></div></div><div class="sp-main"><div class="wrap">
 <p class="sp-kick">On the wrist</p><h2>Six screens, one swipe apart</h2><p class="lede">The watch opens on Home. Swipe to move between pages, and the numbers come from the budget on your iPhone.</p><ul class="feats"><li>Home: this month&#x27;s cash flow, what is left to spend (or left this paycheck), a budget ring or bar, income and spent, and a breakdown of every category.</li><li>Stocks: your holdings led by today&#x27;s move in percent and dollars, then the tickers you follow. One swipe left of Home.</li><li>Recent: this month&#x27;s transactions grouped by day, newest first.</li><li>Net Worth: your total, assets against debts, and what you saved, invested and paid down this year. From there you can open your accounts and their balances.</li><li>Year, and More: year to date income, expenses and cash flow against last year, plus goals, accounts, settings and a refresh button.</li></ul>
 <p class="sp-kick">Quick log</p><h2>Log a purchase without taking out your phone</h2><p class="lede">Quick log records an expense or income from the watch, and your iPhone creates the real transaction.</p><ul class="feats"><li>Choose expense or income, then a place from your top places or a custom name.</li><li>Type the amount on the number pad, or dial it with the Digital Crown.</li><li>Pick a category, or tap a saved transaction to fill in its amount and category.</li><li>If your iPhone is out of reach, the entry is queued and delivered when it can be. A duplicate guard keeps a retried delivery from logging twice.</li><li>The Budget + Log complication opens the log sheet from the watch face.</li></ul>
 <p class="sp-kick">Watch faces and sync</p><h2>Complications, and how the watch stays current</h2><p class="lede">The watch app is a companion to the iPhone app, so it shows a copy of your budget that the iPhone sends over.</p><ul class="feats"><li>Nine complications are available: Budget + Log, Left to Spend, Budget, Budget %, Category Rings, Adaptive, Spend Curve, Goal and Upcoming payments.</li><li>Category Rings can show up to five budget categories that you choose.</li><li>Data syncs from the iPhone automatically. The watch keeps the last copy it received and shows when it was updated, and More has a Refresh from iPhone button.</li><li>In Customize, choose a ring or bars, an accent color, and whether Fin&#x27;s insight shows. Hide Amounts masks money on the watch, and an option blurs it while your wrist is down.</li><li>If you lock Net Worth with Face ID on the iPhone, the watch&#x27;s Net Worth page stays locked too.</li></ul>
@@ -1810,7 +1785,8 @@ function k(x){return /(^|\.)getsimplefinance\.com$|github\.io$/.test(x)?"interna
 var hr=h?k(h):"direct",qr=q?k(q):"",r=hr==="internal"?"internal":(qr&&qr!=="other"&&qr!=="internal"?qr:hr);
 function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
 send(location.pathname,n);
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/Macintosh/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
+<div class="sp-dl" id="sp-dl" aria-hidden="true"><img class="ic" src="help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>Simple Finance</b><span>No bank login needed</span></div><a tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-apple-watch-budget-app-bar&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="120" height="40"></a></div><script>(function(){try{var bar=document.getElementById('sp-dl'),hero=document.querySelector('a[href*="-hero&"]'),fins=[].slice.call(document.querySelectorAll('.sp-final,footer')),seen=[];if(!document.querySelector('.sp-final')){var ls=document.querySelectorAll('main a[href*="apps.apple.com"]'),l=ls[ls.length-1];if(l&&l!==hero)fins.push(l)}if(!bar||!hero||!('IntersectionObserver' in window))return;var heroOut=false,finIn=false,a=bar.querySelector('a');function set(){var on=heroOut&&!finIn;bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',on?'false':'true');if(a)a.tabIndex=on?0:-1}new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;set()}).observe(hero);var fo=new IntersectionObserver(function(e){e.forEach(function(x){var i=seen.indexOf(x.target);if(x.isIntersecting){if(i<0)seen.push(x.target)}else if(i>=0)seen.splice(i,1)});finIn=seen.length>0;set()});fins.forEach(function(x){fo.observe(x)})}catch(_){}})();</script>
 </body></html>

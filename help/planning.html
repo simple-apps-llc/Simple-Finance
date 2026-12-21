@@ -3,13 +3,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
-<!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
-     the platform CSS keys off html[data-p] — so if the saved choice is only
-     applied by the script at the end of <body>, every navigation paints the Mac
-     screenshots first and then swaps. Aaron, 2026-09-05: "when I click the home
-     button it shifts over to mac will quick and then back to iphone... doesn't
-     look super professional". A <head> script blocks rendering, so this lands
-     before first paint. Keep it tiny and dependency-free. -->
 <script>(function(){var p=null,d=document.documentElement;try{p=localStorage.getItem('sf-platform')}catch(e){}
 if(!p){var u=navigator.userAgent;p=/iPad/.test(u)?'ipad':(/iPhone|iPod/.test(u)?'ios':'mac')}
 d.setAttribute('data-p',p);d.classList.add('js');})();</script>
@@ -197,26 +190,6 @@ details[open] .caret{transform:rotate(90deg);color:var(--accent)}
 .shot.tall img{width:min(232px,46vw);border-radius:20px}
 .shot.watch img{width:min(180px,40vw);border-radius:34px;background:#000;
   border:3px solid #1a1a1a;box-shadow:var(--shadow-lg)}
-/* Make horizontal scroll obvious: a persistent accent scrollbar, plus the ▸
-   buttons the JS adds.
-   🔴 THE RIGHT-EDGE FADE IS GONE. It was a 46px mask that dissolved whatever sat
-   at the right of a strip, written before the scroll arrows existed and doing
-   the same job worse. Aaron, 2026-09-05, looking at the live site: "all the way
-   to the right we have a big blur and then kind of weird everything doesn't go
-   to the same width on the right side". The blur WAS the mask, and it sat on
-   top of a strip that already bleeds 22px past the content box (see the
-   negative margins below, which let images scroll to the gutter edge) — so the
-   two together made the right edge look ragged against the hero and the cards.
-   The arrows say "there's more" without eating a screenshot to say it. */
-/* 🔴 `proximity`, NOT `mandatory`. Aaron, 2026-09-05: "on the mac the photos
-   are not scrollable unless you click the arrow button". They were — but with
-   `mandatory` the browser MUST come to rest on a snap point, and the items are
-   620px wide and centre-aligned, so a trackpad swipe that did not carry past
-   the midpoint sprang straight back. It read as a dead strip. The arrow worked
-   the whole time because it jumps 85% of the container and clears the next
-   snap point. `proximity` snaps only when you already stopped near one.
-   `overscroll-behavior-x:contain` stops a horizontal swipe that reaches the end
-   of a strip from turning into the browser's back/forward page gesture. */
 .shots,.showcase,.posters{scrollbar-color:var(--accent) transparent}
 /* clickable scroll arrows added by JS when a strip overflows */
 .strip-wrap{position:relative}
@@ -306,15 +279,6 @@ footer img{width:26px;height:26px;border-radius:7px;opacity:.75;margin-bottom:10
 .showcase figure{margin:0;flex:0 0 auto;scroll-snap-align:center}
 .showcase img{display:block;height:auto;border-radius:14px;border:1px solid var(--line);
   box-shadow:var(--shadow-lg);background:var(--card2)}
-/* The strips bleed 22px past the content box (negative margin + matching
-   padding) so a card can scroll right up to the gutter on a phone, where the
-   page fills the screen and that reads as edge-to-edge. On a WIDE screen the
-   wrap is centred with space either side, and that same bleed just makes every
-   strip 44px wider than the hero and the cards above and below it — which is
-   the second half of what Aaron saw: "everything doesn't go to the same width
-   on the right side". Net content offset is already zero (the padding cancels
-   the margin); it is only the BOX that overhangs. So drop both on wide screens
-   and the edges line up. */
 @media (min-width:900px){
   .shots,.showcase,.posters{margin-inline:0;padding-inline:0}
 }
@@ -1774,7 +1738,7 @@ function k(x){return /(^|\.)getsimplefinance\.com$|github\.io$/.test(x)?"interna
 var hr=h?k(h):"direct",qr=q?k(q):"",r=hr==="internal"?"internal":(qr&&qr!=="other"&&qr!=="internal"?qr:hr);
 function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
 send(location.pathname,n);
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/Macintosh/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
 </body></html>

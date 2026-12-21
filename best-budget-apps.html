@@ -3,13 +3,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
-<!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
-     the platform CSS keys off html[data-p] — so if the saved choice is only
-     applied by the script at the end of <body>, every navigation paints the Mac
-     screenshots first and then swaps. Aaron, 2026-09-05: "when I click the home
-     button it shifts over to mac will quick and then back to iphone... doesn't
-     look super professional". A <head> script blocks rendering, so this lands
-     before first paint. Keep it tiny and dependency-free. -->
 <script>(function(){var p=null,d=document.documentElement;try{p=localStorage.getItem('sf-platform')}catch(e){}
 if(!p){var u=navigator.userAgent;p=/iPad/.test(u)?'ipad':(/iPhone|iPod/.test(u)?'ios':'mac')}
 d.setAttribute('data-p',p);d.classList.add('js');})();</script>
@@ -211,26 +204,6 @@ details[open] .caret{transform:rotate(90deg);color:var(--accent)}
 .shot.tall img{width:min(232px,46vw);border-radius:20px}
 .shot.watch img{width:min(180px,40vw);border-radius:34px;background:#000;
   border:3px solid #1a1a1a;box-shadow:var(--shadow-lg)}
-/* Make horizontal scroll obvious: a persistent accent scrollbar, plus the ▸
-   buttons the JS adds.
-   🔴 THE RIGHT-EDGE FADE IS GONE. It was a 46px mask that dissolved whatever sat
-   at the right of a strip, written before the scroll arrows existed and doing
-   the same job worse. Aaron, 2026-09-05, looking at the live site: "all the way
-   to the right we have a big blur and then kind of weird everything doesn't go
-   to the same width on the right side". The blur WAS the mask, and it sat on
-   top of a strip that already bleeds 22px past the content box (see the
-   negative margins below, which let images scroll to the gutter edge) — so the
-   two together made the right edge look ragged against the hero and the cards.
-   The arrows say "there's more" without eating a screenshot to say it. */
-/* 🔴 `proximity`, NOT `mandatory`. Aaron, 2026-09-05: "on the mac the photos
-   are not scrollable unless you click the arrow button". They were — but with
-   `mandatory` the browser MUST come to rest on a snap point, and the items are
-   620px wide and centre-aligned, so a trackpad swipe that did not carry past
-   the midpoint sprang straight back. It read as a dead strip. The arrow worked
-   the whole time because it jumps 85% of the container and clears the next
-   snap point. `proximity` snaps only when you already stopped near one.
-   `overscroll-behavior-x:contain` stops a horizontal swipe that reaches the end
-   of a strip from turning into the browser's back/forward page gesture. */
 .shots,.showcase,.posters{scrollbar-color:var(--accent) transparent}
 /* clickable scroll arrows added by JS when a strip overflows */
 .strip-wrap{position:relative}
@@ -320,15 +293,6 @@ footer img{width:26px;height:26px;border-radius:7px;opacity:.75;margin-bottom:10
 .showcase figure{margin:0;flex:0 0 auto;scroll-snap-align:center}
 .showcase img{display:block;height:auto;border-radius:14px;border:1px solid var(--line);
   box-shadow:var(--shadow-lg);background:var(--card2)}
-/* The strips bleed 22px past the content box (negative margin + matching
-   padding) so a card can scroll right up to the gutter on a phone, where the
-   page fills the screen and that reads as edge-to-edge. On a WIDE screen the
-   wrap is centred with space either side, and that same bleed just makes every
-   strip 44px wider than the hero and the cards above and below it — which is
-   the second half of what Aaron saw: "everything doesn't go to the same width
-   on the right side". Net content offset is already zero (the padding cancels
-   the margin); it is only the BOX that overhangs. So drop both on wide screens
-   and the edges line up. */
 @media (min-width:900px){
   .shots,.showcase,.posters{margin-inline:0;padding-inline:0}
 }
@@ -1160,6 +1124,17 @@ html.menu .bar{background:transparent!important;border-bottom-color:transparent!
 html.menu .bar .brand,html.menu .bar .menu-btn{color:#fff!important}
 html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important}html.menu .bar .seg button:not([aria-pressed=true]):not([aria-selected=true]):not(.on){color:rgba(232,246,241,.78)!important}
 </style>
+<style id="sf-sp-dl">
+.sp-dl{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:150;display:none;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:20px;background:rgba(12,31,51,.92);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(25,216,166,.35);box-shadow:0 18px 50px -12px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sp-dl.on{transform:none}
+.sp-dl img.ic{width:40px;height:40px;border-radius:22%;flex:none}
+.sp-dl .t{flex:1;min-width:0}
+.sp-dl b{display:block;font-size:15px;font-weight:700;line-height:1.2;color:#F3FBF8}
+.sp-dl span{display:block;font-size:12.5px;font-weight:500;line-height:1.3;color:rgba(243,251,248,.62)}
+.sp-dl a{display:block;flex:none}.sp-dl a img{width:120px;height:auto;display:block}
+@media (max-width:760px){.sp-dl{display:flex}}
+@media (prefers-reduced-motion:reduce){.sp-dl{transition:none}}
+</style>
 </head><body class="sp">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1195,7 +1170,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
   <a class="sheet-badge" style="--k:6" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-best-budget-apps&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img
     src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="150" height="50"></a>
 </div></nav>
-<main id="content"><div class="sp-hero center"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Free budget apps, December 2026</p><h1 class="sp-h1">The best free budget apps for <em>iPhone and Mac.</em></h1><p class="sp-lede">Seven apps you can actually use for free, checked against App Store listings and published pricing in December&nbsp;2026. We make one of them, so we say where the others are the better pick.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-best-budget-apps&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="180" height="60"></a><a class="sp-ghost" href="#side">See the table</a></div></div></div><div class="sp-main"><div class="wrap">
+<main id="content"><div class="sp-hero center"><div class="sp-aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="sp-hero-in"><p class="sp-kick">Free budget apps, December 2026</p><h1 class="sp-h1">The best free budget apps for <em>iPhone and Mac.</em></h1><p class="sp-lede">Seven apps you can actually use for free, checked against App Store listings and published pricing in December&nbsp;2026. We make one of them, so we say where the others are the better pick.</p><div class="sp-cta"><a class="sp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-best-budget-apps-hero&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="180" height="60"></a><a class="sp-ghost" href="#side">See the table</a></div></div></div><div class="sp-main"><div class="wrap">
 <p class="sp-kick">The short answer</p><h2>Seven picks, <em>by what you need.</em></h2>
 <ul class="feats"><li><b>1. Simple Finance</b> &mdash; Best for iPhone and Mac without a bank login<br>Free on iPhone, iPad, Mac and Apple Watch. Budgets with envelopes and rollover, bills, net worth, investments and retirement planning. Nothing to sign up for; data stays on your devices and in your own iCloud. Made by us. The trade-off: you import bank files or type transactions, because it never connects to your bank.</li><li><b>2. Goodbudget</b> &mdash; Best free envelope budget on a phone<br>Ten envelopes and ten annual envelopes free, shared across two devices. Manual on the free plan. Runs in the browser on a Mac. Good if you want strict envelopes and use Android too.</li><li><b>3. EveryDollar</b> &mdash; Best free zero-based budget with unlimited lines<br>Ramsey’s free zero-based budget, entered by hand. Bank sync and some extras are Premium ($79.99 a year). On a Mac, use the web app.</li><li><b>4. Dime</b> &mdash; Best simple tracker for iPhone<br>Dime: Budget &amp; Expense Tracker, by Rafael Soh. Free, no ads, no account, optional iCloud sync. A simple tracker for iPhone and iPad. No partner sharing and no native Mac app.</li><li><b>5. Actual Budget</b> &mdash; Best for tinkerers who want open source<br>Free, open source and local-first, with desktop apps for Mac, Windows and Linux. YNAB-style envelope budgeting. Syncing needs a server you run or rent, and the iPhone app is still in beta.</li><li><b>6. Empower</b> &mdash; Best free dashboard if you’re happy to link accounts<br>Links bank, card and investment accounts for a free net-worth and retirement view. Budgeting is a secondary feature, and Empower also sells paid advisory services.</li><li><b>7. Honeydue</b> &mdash; Best free option for couples who link banks<br>Built for two people: choose which accounts you each share, plus bill reminders and chat. iPhone and Android; no Mac app.</li></ul>
 <p class="sp-kick">By question</p><h2>The best app <em>for&hellip;</em></h2>
@@ -1849,7 +1824,8 @@ function k(x){return /(^|\.)getsimplefinance\.com$|github\.io$/.test(x)?"interna
 var hr=h?k(h):"direct",qr=q?k(q):"",r=hr==="internal"?"internal":(qr&&qr!=="other"&&qr!=="internal"?qr:hr);
 function send(p,v){var b=JSON.stringify({p:p,n:v,r:r});if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return;try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}}
 send(location.pathname,n);
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/mac/i.test(a.href+" "+a.textContent)?"@store-mac":"@store-ios",0)},true);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/Macintosh/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
+<div class="sp-dl" id="sp-dl" aria-hidden="true"><img class="ic" src="help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>Simple Finance</b><span>No bank login needed</span></div><a tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-best-budget-apps-bar&amp;mt=8" aria-label="Download Simple Finance on the App Store"><img src="help/img/appstore-badge-white.svg" alt="Download on the App Store" width="120" height="40"></a></div><script>(function(){try{var bar=document.getElementById('sp-dl'),hero=document.querySelector('a[href*="-hero&"]'),fins=[].slice.call(document.querySelectorAll('.sp-final,footer')),seen=[];if(!document.querySelector('.sp-final')){var ls=document.querySelectorAll('main a[href*="apps.apple.com"]'),l=ls[ls.length-1];if(l&&l!==hero)fins.push(l)}if(!bar||!hero||!('IntersectionObserver' in window))return;var heroOut=false,finIn=false,a=bar.querySelector('a');function set(){var on=heroOut&&!finIn;bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',on?'false':'true');if(a)a.tabIndex=on?0:-1}new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;set()}).observe(hero);var fo=new IntersectionObserver(function(e){e.forEach(function(x){var i=seen.indexOf(x.target);if(x.isIntersecting){if(i<0)seen.push(x.target)}else if(i>=0)seen.splice(i,1)});finIn=seen.length>0;set()});fins.forEach(function(x){fo.observe(x)})}catch(_){}})();</script>
 </body></html>
