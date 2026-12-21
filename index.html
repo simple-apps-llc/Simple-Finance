@@ -738,11 +738,11 @@ html.lp-intro-on body.landing{--d0:1.05s}
 .lp-glass .md{font-weight:600;font-size:1.02em;line-height:1.35;margin-top:.2em}
 .lp-glass .sm{font-size:.86em;color:rgba(226,240,236,.66);margin-top:.25em}
 .lp-glass .mint{color:#3FE3B5}
-.lp-glass .bar{display:block;height:.45em;border-radius:1em;background:rgba(255,255,255,.12);margin-top:.9em;overflow:hidden}
-.lp-glass .bar i{display:block;height:100%;width:calc(var(--to) * 100%);border-radius:inherit;
+.lp-glass .mbar{display:block;height:.45em;border-radius:1em;background:rgba(255,255,255,.12);margin-top:.9em;overflow:hidden}
+.lp-glass .mbar i{display:block;height:100%;width:calc(var(--to) * 100%);border-radius:inherit;
   background:linear-gradient(90deg,#19D8A6,#5DF0C4);transform-origin:left;transform:scaleX(0);
   transition:transform 1.6s var(--ease) .2s}
-.lp-card.shown .bar i{transform:scaleX(1)}
+.lp-card.shown .mbar i{transform:scaleX(1)}
 .lp-glass .spark{display:block;width:100%;height:3.2em;margin-top:.6em;overflow:visible}
 .spark .line{fill:none;stroke:#19D8A6;stroke-width:2;stroke-linejoin:round;
   stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s var(--ease) .15s}
@@ -1787,10 +1787,11 @@ html.menu .bar{background:transparent!important;border-bottom-color:transparent!
 html.menu .bar .brand,html.menu .bar .menu-btn{color:#fff!important}
 html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important}html.menu .bar .seg button:not([aria-pressed=true]):not([aria-selected=true]):not(.on){color:rgba(232,246,241,.78)!important}
 </style>
+<style id="sf-hc">@media(max-width:700px){.lp-hero .lp-card .lp-glass{background:linear-gradient(160deg,#2A4059,#1B2F48)}}</style>
 <style id="sf-rv">
 .lp-proof q{display:grid;text-align:center}.lp-proof q::before,.lp-proof q::after{content:none!important}
-.lp-proof q i{grid-area:1/1;font-style:normal;opacity:0;transform:translateY(7px);transition:opacity .45s var(--ease),transform .45s var(--ease)}.lp-proof q i::before{content:"\201C"}.lp-proof q i::after{content:"\201D"}
-.lp-proof q i.on{opacity:1;transform:none}.lp-proof q i.off{opacity:0;transform:translateY(-7px)}
+.lp-proof q i{grid-area:1/1;font-style:normal;opacity:0;transform:translateY(7px);transition:opacity .34s var(--ease),transform .34s var(--ease)}.lp-proof q i::before{content:"\201C"}.lp-proof q i::after{content:"\201D"}
+.lp-proof q i.on{opacity:1;transform:none;transition-delay:.32s}.lp-proof q i.off{opacity:0;transform:translateY(-7px)}
 @media(max-width:700px){.lp-proof.sf-many a{flex-direction:column;gap:5px;white-space:nowrap}.lp-proof.sf-many{font-size:15px;margin-top:16px}.lp-proof.sf-many .lp-proof-stars{display:inline;font-size:16px;letter-spacing:2.5px}}
 @media(max-width:399px){.lp-cta .lp-ghost{display:none}}@media(max-width:374px){.lp-proof.sf-many{font-size:13.5px}}
 @media (prefers-reduced-motion:reduce){.lp-proof q i{transition:none}}
@@ -1866,7 +1867,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
       <p class="cap"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.606" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-0.706 -0.706) scale(1.0588)"><circle cx="12" cy="12" r="8.5"/><path d="M14.4 9.4a2.6 2.6 0 0 0-2.4-1.3c-1.5 0-2.5.8-2.5 1.9 0 2.7 5.2 1.4 5.2 4.1 0 1.2-1.1 2-2.7 2a2.8 2.8 0 0 1-2.6-1.4"/><path d="M12 6.5v11"/></g></svg>Left to spend</p>
       <p class="big mint">$<span data-count="1324" data-dp="0">1,324</span></p>
       <p class="sm">of $6,020 budget</p>
-      <span class="bar"><i style="--to:.78"></i></span></div></div>
+      <span class="mbar"><i style="--to:.78"></i></span></div></div>
     <div class="lp-l lp-card c2" style="--z:190;--k:1"><div class="lp-l-in lp-glass">
       <p class="cap"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.000 0.500) scale(1.0000)"><path d="M3 17l5.5-5.5 3.5 3.5L21 6"/><path d="M15 6h6v6"/></g></svg>Net worth</p>
       <p class="big">$<span data-count="1377643" data-dp="0">1,377,643</span></p>
