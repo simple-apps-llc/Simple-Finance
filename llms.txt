@@ -19,6 +19,7 @@ Key facts:
 ## Good fit for
 - Couples and households: each partner uses their own Apple ID (no shared password) and sharing is free for both. Share everything both ways, or keep any account, category or transaction private. Talk about a purchase or bill right on it, split a bill, request money, and see a running "who owes whom" until someone taps Settle up. Shared goals and a combined net worth. Page: https://getsimplefinance.com/couples-budget-app
 - People leaving YNAB who want free zero-based budgeting: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
+- People looking for a free Rocket Money alternative, or a way to track subscriptions without linking a bank: budgets and net worth are free, subscriptions sit in one list with reminders before each charge and an alert when a price goes up, and Rocket Money exports import without remapping. It does not cancel subscriptions or negotiate bills. Page: https://getsimplefinance.com/rocket-money-alternative
 - People who will not connect their bank: imports bank files (CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
 - Mac users who want a real Mac app, not a web page: https://getsimplefinance.com/mac-budget-app
 - Retirement and FIRE planning alongside the budget: https://getsimplefinance.com/retirement

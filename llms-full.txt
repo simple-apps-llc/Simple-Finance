@@ -19,6 +19,7 @@ Key facts:
 ## Good fit for
 - Couples and households: each partner uses their own Apple ID (no shared password) and sharing is free for both. Share everything both ways, or keep any account, category or transaction private. Talk about a purchase or bill right on it, split a bill, request money, and see a running "who owes whom" until someone taps Settle up. Shared goals and a combined net worth. Page: https://getsimplefinance.com/couples-budget-app
 - People leaving YNAB who want free zero-based budgeting: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
+- People looking for a free Rocket Money alternative, or a way to track subscriptions without linking a bank: budgets and net worth are free, subscriptions sit in one list with reminders before each charge and an alert when a price goes up, and Rocket Money exports import without remapping. It does not cancel subscriptions or negotiate bills. Page: https://getsimplefinance.com/rocket-money-alternative
 - People who will not connect their bank: imports bank files (CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
 - Mac users who want a real Mac app, not a web page: https://getsimplefinance.com/mac-budget-app
 - Retirement and FIRE planning alongside the budget: https://getsimplefinance.com/retirement
@@ -793,6 +794,58 @@ Keep reading
 ## Try it free.
 Free — and free for life if you download now.
 Mac iPhone iPad Apple Watch
+
+---
+
+# Free Rocket Money Alternative for iPhone and Mac
+URL: https://getsimplefinance.com/rocket-money-alternative
+
+Rocket Money alternative
+## A free Rocket Money alternative, with nothing to link.
+Rocket Money charges $7 to $14 a month before you can set a budget or see your net worth. Simple Finance does both for free, without asking for your bank login.
+Budgets, free · Net worth, free · No bank login
+Free — and free for life if you download now.
+Free here
+## What you’d pay Premium for.
+Rocket Money’s free plan shows your subscriptions. Setting a budget or tracking net worth takes Premium.
+- Price. Simple Finance: Free. Rocket Money free: Free. Rocket Money Premium: $7–$14 a month.
+- Set a monthly budget. Simple Finance: Yes. Rocket Money free: No. Rocket Money Premium: Yes, unlimited.
+- Net worth tracking. Simple Finance: Yes. Rocket Money free: No. Rocket Money Premium: Yes.
+- Share with a partner. Simple Finance: Yes, on iCloud. Rocket Money free: No. Rocket Money Premium: Yes.
+- Use it on a computer. Simple Finance: Native Mac app. Rocket Money free: No. Rocket Money Premium: Yes.
+- Links your bank automatically. Simple Finance: No. Rocket Money free: Yes. Rocket Money Premium: Yes.
+- Cancels subscriptions for you. Simple Finance: No. Rocket Money free: No. Rocket Money Premium: Yes.
+From Rocket Money’s own plan comparison, checked December 2026.
+Subscriptions
+## See every one, before it charges.
+Your subscriptions and bills sit in one list, with what’s due and when.
+- Reminders before each bill lands
+- An alert when a subscription’s price goes up
+- Ask Fin to audit your subscriptions, right on your device
+- A cash-flow forecast that finds the lowest point your balance will hit
+Your data
+## No bank login. No account.
+Rocket Money has you create an account and link your banks through Plaid. Simple Finance does neither.
+- Open the app and start: there’s nothing to sign up for
+- Your data stays on your devices and in your own private iCloud
+- No ads, and nothing sold
+Switching
+## Bring your history.
+- Export your transactions from Rocket Money. It’s a Premium feature, so do it before you cancel
+- Open the file in Simple Finance. It comes in without remapping
+- Look it over: nothing saves until you approve it
+Questions
+## Before you download.
+- Does Simple Finance connect to my bank like Rocket Money?
+No. Rocket Money links your accounts through Plaid. Here, transactions come in by importing your bank’s CSV, OFX, QFX or Excel files, scanning a receipt, or typing. If an automatic bank feed is what you want, Rocket Money does that.
+- Will it cancel subscriptions or negotiate bills for me?
+No. It shows every subscription you’ve added, reminds you before each charge and tells you when a price goes up. You do the canceling. Rocket Money’s paid plans will do some of that for you.
+- Can I bring my Rocket Money history?
+Yes. A Rocket Money export imports without remapping. Rocket Money lists transaction export as a Premium feature, so if you pay for it, export before you cancel.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
 
 ---
 
