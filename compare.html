@@ -1129,6 +1129,16 @@ body.landing .lang a[aria-current]{color:#fff}
 body.landing.nav-l .lang{color:#5D707C}
 body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 </style>
+<style id="sf-cmp-phone">
+.cmp-cue{display:none;align-items:center;gap:6px;margin:14px 0 -8px;font-size:13px;font-weight:600;color:var(--muted)}
+.cmp-cue svg{width:15px;height:15px;animation:cmpNudge 1.6s ease-in-out infinite}
+@keyframes cmpNudge{0%,100%{transform:none}50%{transform:translateX(5px)}}
+@media (max-width:767px){.cmp-cue{display:flex}
+  .cmp td:first-child,.cmp th:first-child{min-width:128px;max-width:128px;font-size:14px}
+  .cmp th,.cmp td{padding:12px 14px}
+  .cmp td:not(:first-child):not(.us),.cmp th:not(:first-child):not(.us){min-width:112px}}
+@media (prefers-reduced-motion:reduce){.cmp-cue svg{animation:none}}
+</style>
 </head><body class="sp">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1188,7 +1198,7 @@ and the same on iPhone, iPad and Apple&nbsp;Watch.</p></div>
 <h2>Five apps, <em>one table.</em></h2>
 <p class="lede">Every figure below is each company&rsquo;s own published
 information, checked December&nbsp;2026.</p>
-<div class="cmp-wrap"><table class="cmp">
+<p class="cmp-cue" aria-hidden="true">Swipe the table to see every app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p><div class="cmp-wrap"><table class="cmp">
 <thead><tr><th></th><th class="us"><img src="help/img/logo-96.png?v=2" alt="" width="18" height="18">Simple&nbsp;Finance</th><th>YNAB</th>
 <th>Monarch</th><th>Copilot</th><th>Simplifi</th></tr></thead>
 <tbody>
