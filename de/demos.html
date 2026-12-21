@@ -1984,6 +1984,8 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)st.fo
 <!-- getsimplefinance.com page counter (12-06). Daily totals only, no cookies, no IDs. Goes before </body> on every page. -->
 <script>
 (function(){try{
+try{var o=(location.search.match(/[?&]count=(on|off)\b/)||[])[1],l=window.localStorage;if(o==="off")l.setItem("sf-nocount","1");if(o==="on")l.removeItem("sf-nocount");if(l.getItem("sf-nocount"))return}catch(e){}
+if(window.top!==window)return;
 var u="https://usage.getsimplefinance.com/v1/site",n=1;
 try{var s=window.sessionStorage;n=s.getItem("sfv")?0:1;s.setItem("sfv","1")}catch(e){}
 var h="";try{h=new URL(document.referrer).hostname.replace(/^www\./,"")}catch(e){}

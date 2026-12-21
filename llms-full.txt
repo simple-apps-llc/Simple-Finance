@@ -48,6 +48,12 @@ Key facts:
 - [Mint alternative](https://getsimplefinance.com/mint-alternative)
 - [Monarch Money alternative](https://getsimplefinance.com/monarch-alternative)
 - [Rocket Money alternative](https://getsimplefinance.com/rocket-money-alternative)
+- [EveryDollar alternative](https://getsimplefinance.com/everydollar-alternative)
+- [Simplifi alternative](https://getsimplefinance.com/simplifi-alternative)
+- [Subscription tracker](https://getsimplefinance.com/subscription-tracker)
+- [Switch from YNAB](https://getsimplefinance.com/switch-from-ynab)
+- [Switch from Rocket Money](https://getsimplefinance.com/switch-from-rocket-money)
+- [Switch from Copilot](https://getsimplefinance.com/switch-from-copilot)
 - [Copilot Money alternative](https://getsimplefinance.com/copilot-alternative)
 
 ## Help
@@ -846,6 +852,289 @@ Yes. A Rocket Money export imports without remapping. Rocket Money lists transac
 Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
 - Which devices does it run on?
 Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+
+---
+
+# Free EveryDollar Alternative with Net Worth & CSV
+URL: https://getsimplefinance.com/everydollar-alternative
+
+EveryDollar alternative
+## A free EveryDollar alternative, with nothing held back.
+EveryDollar’s free plan is a budget you fill in by hand. Its Premium is $79.99 a year or $17.99 a month. Simple Finance gives every dollar a job too, and the extras are free.
+Every dollar assigned · File import, free · No account
+Free here
+## The extras are included.
+EveryDollar’s free budget is a good one. Here is what changes when you want more than a budget.
+- Price. Simple Finance: Free. EveryDollar free: Free. EveryDollar Premium: $79.99 a year or $17.99 a month.
+- Give every dollar a job. Simple Finance: Yes. EveryDollar free: Yes. EveryDollar Premium: Yes.
+- Start with no account. Simple Finance: Yes. EveryDollar free: No. EveryDollar Premium: No.
+- Links your bank automatically. Simple Finance: No. EveryDollar free: No. EveryDollar Premium: Yes.
+- Export to CSV. Simple Finance: Yes. EveryDollar free: Not listed. EveryDollar Premium: Yes.
+- Budget coaching. Simple Finance: No. EveryDollar free: No. EveryDollar Premium: Yes.
+From EveryDollar’s own page, checked December 2026. “Not listed” means we couldn’t find it stated for that plan.
+Every dollar
+## Budget down to zero.
+See how much of this month’s income is still left to assign, and keep going until every dollar has a job.
+- Goals, savings and extra debt payments all count
+- Compare the debt snowball with paying the highest rate first
+- Move money between categories when one runs over
+- Keep a cushion if you’d rather: nothing breaks
+Past the budget
+## The rest of your money.
+- Net worth: accounts, investments, property and loans
+- A cash-flow forecast that finds your lowest balance before it happens
+- Retirement tested against hundreds of random futures
+- A native Mac app and an Apple Watch app
+Getting money in
+## Skip the typing.
+There is no bank login. You have three quick ways in instead.
+- Import CSV, OFX, QFX or Excel files from your bank
+- Scan a receipt
+- Say or type it, on your iPhone or your watch
+Questions
+## Before you download.
+- Can I do zero-based budgeting in Simple Finance?
+Yes. The Budget screen shows how much of this month’s income has no budget yet, and tells you when every dollar is assigned.
+- Does it connect to my bank like EveryDollar Premium?
+No. Transactions come in by importing your bank’s files, scanning a receipt, or typing. If you want transactions to arrive on their own, EveryDollar Premium does that.
+- Can it do the debt snowball?
+Yes. Debt Payoff compares the snowball, smallest balance first, with the avalanche, highest rate first, and shows which one finishes sooner for you.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
+
+---
+
+# Free Quicken Simplifi Alternative for iPhone & Mac
+URL: https://getsimplefinance.com/simplifi-alternative
+
+Simplifi alternative
+## A free Quicken Simplifi alternative, with a real Mac app.
+Simplifi’s regular price is $6.99 a month, billed yearly, and on a computer it runs in the browser. Simple Finance is free and has its own Mac app.
+Native Mac app · Forecasts, free · No bank login
+Side by side
+## Same questions, no yearly bill.
+Both show what’s left to spend, what’s coming and where you stand. The difference is price, and how the money gets in.
+- Price. Simple Finance: Free. Quicken Simplifi: $6.99 a month, billed yearly ($83.88).
+- Spending plan or budget. Simple Finance: Yes. Quicken Simplifi: Yes.
+- Cash-flow forecast. Simple Finance: Yes. Quicken Simplifi: Yes.
+- Retirement planning. Simple Finance: Yes. Quicken Simplifi: Yes.
+- On a computer. Simple Finance: Native Mac app. Quicken Simplifi: In the browser.
+- Works on Android. Simple Finance: No. Quicken Simplifi: Yes.
+- Links your bank automatically. Simple Finance: No. Quicken Simplifi: Yes.
+From Quicken’s own page, checked December 2026. The price is the regular rate; Quicken was showing a lower one for new customers.
+Looking ahead
+## See the low point before it comes.
+- A forecast built from your real bills and paychecks
+- Reminders before each bill lands
+- An alert when a subscription’s price goes up
+- Retirement tested against hundreds of random futures
+Your data
+## No bank login. No account.
+Simplifi links to your banks. Simple Finance never asks for a bank password.
+- Open the app and start: there’s nothing to sign up for
+- Your data stays on your devices and in your own private iCloud
+- No ads, and nothing sold
+Switching
+## Bring your history.
+Quicken’s steps are in its help center. The export is only on the web version.
+- On the Simplifi website, open Transactions and pick an account
+- Open the three-dot menu next to Filter and choose the export
+- Open the CSV in Simple Finance, look over every row, then import
+Questions
+## Before you download.
+- Does Simple Finance download transactions like Simplifi?
+No. You import your bank’s CSV, OFX, QFX or Excel files, scan a receipt, or type. If you want transactions to arrive on their own, Simplifi does that.
+- Can I share it with my partner?
+Yes. You can share with a partner through iCloud, and you choose what they see. Simplifi lets you share with one other person too.
+- Can I bring my Simplifi history?
+Yes, as a CSV file. Simple Finance finds the date, merchant and amount columns, and you can set them yourself if it misses one.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
+
+---
+
+# Free Subscription Tracker, No Bank Login
+URL: https://getsimplefinance.com/subscription-tracker
+
+Subscription tracker
+## A free subscription tracker that never asks for your bank login.
+See every subscription, what it costs a year and when it charges next. Get a reminder first, and an alert when the price goes up.
+Finds repeat charges · Price-increase alerts · No bank login
+All of them
+## One list. One yearly number.
+Small charges are easy to forget one at a time. Together they’re a number you can act on.
+Finding them
+## It spots the repeats.
+Import a bank file and charges that keep coming back at a steady pace are pulled out for you.
+- Weekly, monthly and yearly charges
+- One tap turns a repeat charge into a tracked bill
+- Nothing to import? Add them by hand
+Before it charges
+## Know first.
+- Reminders before each one lands
+- An alert when a price goes up
+- Every charge in your cash-flow forecast, so you see the low point coming
+Ending one
+## Straight to the right page.
+Simple Finance can’t cancel for you, because it never connects to your accounts. It takes you where you need to go.
+- For services it recognizes, a link opens the page to cancel or manage it
+- For anything else, it searches for the steps
+- Your past payments stay in your history
+Questions
+## Before you download.
+- How does it find subscriptions without my bank login?
+It looks for charges from the same place that repeat at a steady pace in the transactions you’ve imported or typed. You can also add a subscription by hand.
+- Will it cancel subscriptions for me?
+No. It links you to the page where you cancel. If you want a service that cancels for you, Rocket Money’s Premium plan does that.
+- Does it track free trials?
+You can add a trial as a subscription with its first charge date, and get a reminder before that date.
+- Is it only a subscription tracker?
+No. It is a full budget app too, with net worth, goals, forecasts and retirement. Use as much of it as you like.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
+
+---
+
+# How to Switch from YNAB and Keep Your History
+URL: https://getsimplefinance.com/switch-from-ynab
+
+Switch from YNAB
+## How to switch from YNAB, with your history.
+Export from YNAB on the web, open the file in Simple Finance, and look it over before anything saves.
+CSV import · Review every row · Undo any import
+In YNAB
+## Export your transactions.
+- Open YNAB on the web. Exporting is only in the web version, not the phone app.
+- Open the menu by your plan name. It’s at the top of the left sidebar.
+- Choose Export Plan. YNAB may ask you to click Export again.
+- Find the transactions file. You get two CSV files: your plan, and your transactions. You want the transactions.
+One account at a time: click the account in YNAB’s sidebar, tick its transactions, then export them from More in the bar that appears.
+From YNAB’s own export guide, checked December 2026.
+In Simple Finance
+## Bring the file in.
+YNAB’s columns are recognized, so dates, names and amounts land in the right place.
+- Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
+- Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
+- Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
+What to expect
+## What comes over, and what doesn’t.
+- Your dates, payees, amounts and categories come over
+- YNAB’s Outflow and Inflow columns are read as spending and income
+- Your targets and category notes don’t: YNAB leaves them out of the export
+- Your monthly budget amounts don’t import, so set those in the app
+Questions
+## Before you download.
+- Can I keep giving every dollar a job?
+Yes. The Budget screen shows how much of this month’s income is still unassigned, and tells you when every dollar has a job.
+- Should I export before I cancel YNAB?
+Yes. Export first so you’re sure to have your file, then cancel.
+- Will I miss automatic transactions?
+You might. Simple Finance has no bank link. You import your bank’s files, scan receipts, or type.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
+
+---
+
+# How to Switch from Rocket Money and Keep Your History
+URL: https://getsimplefinance.com/switch-from-rocket-money
+
+Switch from Rocket Money
+## How to switch from Rocket Money, with your history.
+Export your transactions while you still have Premium, then open the file in Simple Finance.
+CSV import · Review every row · Undo any import
+In Rocket Money
+## Export your transactions.
+- Open Transactions. In the app or on the Rocket Money website. Export is a Premium feature.
+- Start the export. In the app, tap the menu icon at the top right, then CSV Download. On the website, click Export.
+- Choose your filters and tap Export. Pick one account at a time if you want balances that add up.
+- Open the email on a computer. Rocket Money emails you a Download File link, and says to open it on a desktop or laptop.
+Do this before you cancel Premium. The free plan doesn’t include the export.
+From Rocket Money’s own export guide, checked December 2026.
+In Simple Finance
+## Bring the file in.
+Rocket Money’s columns are recognized, so dates, names and amounts land in the right place.
+- Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
+- Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
+- Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
+What to expect
+## What comes over, and what doesn’t.
+- Your dates, names, amounts and categories come over
+- Rocket Money writes spending as positive numbers. That’s flipped for you, so expenses stay expenses
+- Budgets don’t come over, so set those in the app
+- Subscriptions aren’t in the file, but repeat charges are spotted from your history
+Questions
+## Before you download.
+- Does Simple Finance cancel subscriptions?
+No. It lists them, reminds you before each charge, and links you to the page where you cancel.
+- I’m on a Mac. Where does the file go?
+Your Downloads folder, usually. Open Import in Simple Finance and drag it in. It syncs to your iPhone through iCloud.
+- Will transactions still arrive on their own?
+No. Simple Finance has no bank link. You import your bank’s files, scan receipts, or type.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
+
+---
+
+# How to Switch from Copilot and Keep Your History
+URL: https://getsimplefinance.com/switch-from-copilot
+
+Switch from Copilot
+## How to switch from Copilot, with your history.
+Copilot exports from your iPhone in a few taps. Open the file in Simple Finance and look it over.
+CSV import · Review every row · Undo any import
+In Copilot
+## Export your transactions.
+- Open Settings in Copilot. On your iPhone.
+- Tap Account. Then tap Export your transactions.
+- Tap the share button. It’s at the lower left. Save the CSV to Files.
+On a Mac or the web? You can filter to one account in Copilot’s Transactions tab first, then export just those.
+From Copilot’s own export guide, checked December 2026.
+In Simple Finance
+## Bring the file in.
+Copilot’s columns are recognized, so dates, names and amounts land in the right place.
+- Open Import. On iPhone or iPad, open the menu in Transactions and choose Import from CSV. On the Mac, click Import in the sidebar and drag the file in.
+- Pick the account it belongs to. Choose one under “Import into”, or make a new one there.
+- Look over every row. Untick what you don’t want and fix any name or category. Anything that looks like a transaction you already have is unticked for you.
+- Tap Import. That’s the moment it saves. If something looks wrong, you can undo the whole import, even days later.
+More than one account? Each import goes into one account. For balances that add up, export and import your accounts one at a time.
+What to expect
+## What comes over, and what doesn’t.
+- Your dates, names, amounts and categories come over
+- Tags come across as #tags in each transaction’s note
+- Copilot writes spending as positive numbers. That’s flipped for you, so expenses stay expenses
+- Budgets don’t come over, so set those in the app
+Questions
+## Before you download.
+- Is there a Mac app, like Copilot has?
+Yes. Simple Finance has a native Mac app, plus iPhone, iPad and Apple Watch, and they sync through your own iCloud.
+- Will transactions still arrive on their own?
+No. Simple Finance has no bank link. You import your bank’s files, scan receipts, or type.
+- Can I import more than once?
+Yes. Rows that look like transactions you already have are unticked for you.
+- Is Simple Finance really free?
+Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
+- Which devices does it run on?
+Mac, iPhone, iPad and Apple Watch. It is Apple-only: there is no Android or web version.
+Free for life if you download now.
 
 ---
 
