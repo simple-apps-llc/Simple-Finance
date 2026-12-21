@@ -2,7 +2,7 @@
 <html lang="en" data-p="mac"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="apple-itunes-app" content="app-id=6777039726">
+<meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
 <!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
      the platform CSS keys off html[data-p] — so if the saved choice is only
      applied by the script at the end of <body>, every navigation paints the Mac
@@ -1094,6 +1094,28 @@ html.js .sp-main .cmp-wrap.in tbody td.us{animation:spUs 1.6s var(--ease) both;
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://getsimplefinance.com/apple-watch-budget-app#webpage", "url": "https://getsimplefinance.com/apple-watch-budget-app", "name": "Budget App for Apple Watch: Spending, Net Worth, Quick Log", "description": "A budget app for Apple Watch: see what is left to spend, net worth and stocks on your wrist, log a purchase in seconds, and add watch-face complications. Free.", "isPartOf": {"@id": "https://getsimplefinance.com/#site"}, "about": {"@id": "https://getsimplefinance.com/#app"}, "mainEntity": {"@id": "https://getsimplefinance.com/#app"}, "dateModified": "2026-12-19", "inLanguage": "en", "publisher": {"@id": "https://getsimplefinance.com/#org"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the watch app work without my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "It needs the iPhone app. The watch is a companion: your budget, goals and accounts are set up on the iPhone, and the watch shows a copy that the phone sends. Away from the phone it still shows the last copy it received, and quick-logged entries wait to be delivered."}}, {"@type": "Question", "name": "Can I set up or change budgets on the watch?", "acceptedAnswer": {"@type": "Answer", "text": "No. The watch is for looking and quick logging. Budgets and goals are created on the iPhone, and the watch says so if none exist yet."}}, {"@type": "Question", "name": "Which complications can I put on a watch face?", "acceptedAnswer": {"@type": "Answer", "text": "Budget + Log, Left to Spend, Budget, Budget %, Category Rings, Adaptive (which rotates through a few figures), Spend Curve, Goal and Upcoming payments. Several have circular, inline and rectangular sizes, and Category Rings and Goal let you choose what they show."}}, {"@type": "Question", "name": "How do stock prices get to the watch?", "acceptedAnswer": {"@type": "Answer", "text": "The watch cannot fetch prices on its own. Your iPhone fetches them for the tickers you hold or follow and sends them over, and opening the Stocks page asks the iPhone for fresh prices when it is within reach."}}, {"@type": "Question", "name": "Can people see my money when I raise my wrist?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you leave it visible. Hide Amounts masks money on the watch, a privacy option can blur amounts while your wrist is down and reveal them on a raise (it needs an always-on display), and the watch follows your iPhone's privacy mode and Net Worth lock."}}]}</script>
+<style id="sf-nav-get">
+/* "Get the app" pill in the top bar: mint like the platform toggle's selected
+   button. Under 420px it shortens to one word so the bar never wraps. */
+.nav-get{display:inline-flex;align-items:center;flex:0 0 auto;padding:8px 14px;border-radius:999px;
+  background:#19D8A6;color:#04241B;font:650 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;
+  letter-spacing:-.01em;white-space:nowrap;text-decoration:none;transition:filter .2s,transform .2s}
+.nav-get:hover{text-decoration:none;color:#04241B;filter:brightness(1.07)}
+.nav-get:active{transform:scale(.97)}
+.nav-get .s{display:none}
+/* mid widths: the bar was already full, so the pill takes its one-word label
+   and below 1100 Contact (in Help and every footer) too, with the pill on its one-word label, rather than push the bar onto two rows */
+@media(min-width:701px) and (max-width:1240px){.nav-get .l{display:none}.nav-get .s{display:inline}}
+@media(min-width:701px) and (max-width:1100px){.nav-get .l{display:none}.nav-get .s{display:inline}.bar-in>.navlink[href$="contact"]{display:none}}
+@media(max-width:420px){.nav-get{padding:7px 11px;font-size:12.5px}.nav-get .l{display:none}.nav-get .s{display:inline}}
+/* decorative fans and rays may hang past the edge; never let them widen the page */
+.sp-hero,.sp-final{overflow-x:clip}
+/* home: the language switcher follows the bar from dusk to frosted white */
+body.landing .lang{color:rgba(232,246,241,.7)}
+body.landing .lang a[aria-current]{color:#fff}
+body.landing.nav-l .lang{color:#5D707C}
+body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
+</style>
 </head><body class="sp">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1112,6 +1134,7 @@ html.js .sp-main .cmp-wrap.in tbody td.us{animation:spUs 1.6s var(--ease) both;
     <button data-p="ios" aria-pressed="false">iPhone</button>
     <button data-p="ipad" aria-pressed="false">iPad</button>
   </div>
+  <a class="nav-get" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-apple-watch-budget-app-nav&amp;mt=8" aria-label="Download Simple Finance on the App Store"><span class="l">Get the app</span><span class="s" aria-hidden="true">Get</span></a>
   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
 </div><i class="bar-prog" aria-hidden="true"></i></div>
 <nav class="sheet" id="sheet" aria-label="Menu"><div class="sheet-in">

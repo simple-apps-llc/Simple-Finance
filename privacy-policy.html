@@ -2,7 +2,7 @@
 <html lang="en" data-p="mac"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="apple-itunes-app" content="app-id=6777039726">
+<meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
 <!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
      the platform CSS keys off html[data-p] — so if the saved choice is only
      applied by the script at the end of <body>, every navigation paints the Mac
@@ -30,9 +30,8 @@ d.setAttribute('data-p',p);d.classList.add('js');})();</script>
 .lang a:hover{opacity:1;text-decoration:none}
 .lang a[aria-current]{opacity:1;background:color-mix(in srgb,currentColor 15%,transparent)}
 body.sp .lang{color:rgba(232,246,241,.7)}
-body.sp.nav-l .lang{color:#5D707C}
 body.sp .lang a[aria-current]{color:#fff}
-body.sp.nav-l .lang a[aria-current]{color:#0C1F36}
+@media (prefers-color-scheme:light){body.sp.nav-l .lang{color:#5D707C}body.sp.nav-l .lang a[aria-current]{color:#0C1F36}}
 @media(max-width:700px){.bar-in>.lang{display:none}}
 </style>
 <link rel="icon" type="image/png" href="help/img/favicon.png?v=2">
@@ -1110,6 +1109,28 @@ html.js .sp-main .cmp-wrap.in tbody td.us{animation:spUs 1.6s var(--ease) both;
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Simple Finance Privacy Policy", "publisher": {"@type": "Organization", "name": "Simple Finance LLC"}}</script>
+<style id="sf-nav-get">
+/* "Get the app" pill in the top bar: mint like the platform toggle's selected
+   button. Under 420px it shortens to one word so the bar never wraps. */
+.nav-get{display:inline-flex;align-items:center;flex:0 0 auto;padding:8px 14px;border-radius:999px;
+  background:#19D8A6;color:#04241B;font:650 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;
+  letter-spacing:-.01em;white-space:nowrap;text-decoration:none;transition:filter .2s,transform .2s}
+.nav-get:hover{text-decoration:none;color:#04241B;filter:brightness(1.07)}
+.nav-get:active{transform:scale(.97)}
+.nav-get .s{display:none}
+/* mid widths: the bar was already full, so the pill takes its one-word label
+   and below 1100 Contact (in Help and every footer) too, with the pill on its one-word label, rather than push the bar onto two rows */
+@media(min-width:701px) and (max-width:1240px){.nav-get .l{display:none}.nav-get .s{display:inline}}
+@media(min-width:701px) and (max-width:1100px){.nav-get .l{display:none}.nav-get .s{display:inline}.bar-in>.navlink[href$="contact"]{display:none}}
+@media(max-width:420px){.nav-get{padding:7px 11px;font-size:12.5px}.nav-get .l{display:none}.nav-get .s{display:inline}}
+/* decorative fans and rays may hang past the edge; never let them widen the page */
+.sp-hero,.sp-final{overflow-x:clip}
+/* home: the language switcher follows the bar from dusk to frosted white */
+body.landing .lang{color:rgba(232,246,241,.7)}
+body.landing .lang a[aria-current]{color:#fff}
+body.landing.nav-l .lang{color:#5D707C}
+body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
+</style>
 </head><body class="sp sp-read">
 <a class="skip" href="#content">Skip to content</a>
 <div class="bar"><div class="bar-in">
@@ -1129,6 +1150,7 @@ html.js .sp-main .cmp-wrap.in tbody td.us{animation:spUs 1.6s var(--ease) both;
     <button data-p="ipad" aria-pressed="false">iPad</button>
   </div>
   <div class="lang" role="group" aria-label="Language"><a href="privacy-policy" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a><a href="es/privacy-policy" hreflang="es" lang="es" data-lang="es">Español</a><a href="de/privacy-policy" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="fr/privacy-policy" hreflang="fr" lang="fr" data-lang="fr">Français</a></div>
+  <a class="nav-get" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-privacy-policy-nav&amp;mt=8" aria-label="Download Simple Finance on the App Store"><span class="l">Get the app</span><span class="s" aria-hidden="true">Get</span></a>
   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
 </div><i class="bar-prog" aria-hidden="true"></i></div>
 <nav class="sheet" id="sheet" aria-label="Menu"><div class="sheet-in">

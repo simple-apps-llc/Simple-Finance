@@ -2,7 +2,7 @@
 <html lang="de" data-p="mac"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="apple-itunes-app" content="app-id=6777039726">
+<meta name="apple-itunes-app" content="app-id=6777039726, affiliate-data=pt=128975610&amp;ct=web-banner">
 <!-- 🔴 MUST be here, in <head>, and inline. Every page ships data-p="mac", and
      the platform CSS keys off html[data-p] — so if the saved choice is only
      applied by the script at the end of <body>, every navigation paints the Mac
@@ -31,9 +31,8 @@ d.setAttribute('data-p',p);d.classList.add('js');try{if(!sessionStorage.getItem(
 .lang a:hover{opacity:1;text-decoration:none}
 .lang a[aria-current]{opacity:1;background:color-mix(in srgb,currentColor 15%,transparent)}
 body.sp .lang{color:rgba(232,246,241,.7)}
-body.sp.nav-l .lang{color:#5D707C}
 body.sp .lang a[aria-current]{color:#fff}
-body.sp.nav-l .lang a[aria-current]{color:#0C1F36}
+@media (prefers-color-scheme:light){body.sp.nav-l .lang{color:#5D707C}body.sp.nav-l .lang a[aria-current]{color:#0C1F36}}
 @media(max-width:700px){.bar-in>.lang{display:none}}
 </style>
 <link rel="icon" type="image/png" href="../help/img/favicon.png?v=2">
@@ -1508,6 +1507,43 @@ html.lp-intro-on body.landing{--d0:.4s}
 <style>.sf-film{max-width:980px;margin:28px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(7,17,40,.45),0 0 0 1px rgba(7,17,40,.06);background:#0b1730;aspect-ratio:16/9}.sf-film video{display:block;width:100%;height:100%;object-fit:cover}.lp-film{padding-top:72px;padding-bottom:40px}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Simple Finance in zwei Minuten", "description": "Ein zweiminütiger Rundgang durch Simple Finance mit Beispieldaten: Budgets, Rechnungen, Erfassen per Sprache oder Beleg, Fin, Nettovermögen, Ruhestandsplanung, Ziele und Teilen, auf Mac, iPhone, iPad und Apple Watch.", "thumbnailUrl": "https://getsimplefinance.com/vid/simple-finance-film.webp", "contentUrl": "https://getsimplefinance.com/vid/simple-finance-film.mp4", "uploadDate": "2026-12-13T17:24:00-06:00", "duration": "PT2M22S", "publisher": {"@type": "Organization", "name": "Simple Finance LLC"}}</script>
 <meta name="msvalidate.01" content="9CE658E966F7811C395174D361DA29D2" />
+<style id="sf-nav-get">
+/* "Get the app" pill in the top bar: mint like the platform toggle's selected
+   button. Under 420px it shortens to one word so the bar never wraps. */
+.nav-get{display:inline-flex;align-items:center;flex:0 0 auto;padding:8px 14px;border-radius:999px;
+  background:#19D8A6;color:#04241B;font:650 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;
+  letter-spacing:-.01em;white-space:nowrap;text-decoration:none;transition:filter .2s,transform .2s}
+.nav-get:hover{text-decoration:none;color:#04241B;filter:brightness(1.07)}
+.nav-get:active{transform:scale(.97)}
+.nav-get .s{display:none}
+/* mid widths: the bar was already full, so the pill takes its one-word label
+   and below 1100 Contact (in Help and every footer) too, with the pill on its one-word label, rather than push the bar onto two rows */
+@media(min-width:701px) and (max-width:1240px){.nav-get .l{display:none}.nav-get .s{display:inline}}
+@media(min-width:701px) and (max-width:1100px){.nav-get .l{display:none}.nav-get .s{display:inline}.bar-in>.navlink[href$="contact"]{display:none}}
+@media(max-width:420px){.nav-get{padding:7px 11px;font-size:12.5px}.nav-get .l{display:none}.nav-get .s{display:inline}}
+/* decorative fans and rays may hang past the edge; never let them widen the page */
+.sp-hero,.sp-final{overflow-x:clip}
+/* home: the language switcher follows the bar from dusk to frosted white */
+body.landing .lang{color:rgba(232,246,241,.7)}
+body.landing .lang a[aria-current]{color:#fff}
+body.landing.nav-l .lang{color:#5D707C}
+body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
+</style>
+<style id="sf-proof">
+/* one real App Store review under the hero button, linking to the rest */
+.lp-proof{margin:14px 0 0;text-align:center;font-size:13.5px;line-height:1.45;opacity:0;
+  animation:lpUp 1s var(--ease) calc(var(--d0,.1s) + 1.12s) forwards}
+.lp-proof a{color:var(--mute);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:4px 9px;flex-wrap:wrap;transition:color .25s}
+.lp-proof a:hover{color:var(--ink);text-decoration:none}
+.lp-proof-stars{color:#FFB020;letter-spacing:1.5px;font-size:12.5px}
+.lp-proof q{color:var(--ink);font-weight:600;quotes:"\201C" "\201D"}
+/* phones: the device rises right under the hero copy, so the line stays one
+   line: smaller stars, no byline (the link still lands on the reviews) */
+@media(max-width:700px){.lp-proof{margin-top:10px;font-size:12px}.lp-proof a{flex-wrap:nowrap;white-space:nowrap;gap:6px}
+  .lp-proof-stars{font-size:10px;letter-spacing:1px}.lp-proof a>span:last-child{display:none}}
+@media(max-width:374px){.lp-proof-stars{display:none}}
+@media (prefers-reduced-motion:reduce){.lp-proof{animation:none!important;opacity:1!important}}
+</style>
 </head><body class="landing">
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <div class="bar"><div class="bar-in">
@@ -1527,6 +1563,7 @@ html.lp-intro-on body.landing{--d0:.4s}
     <button data-p="ipad" aria-pressed="false">iPad</button>
   </div>
   <div class="lang" role="group" aria-label="Sprache"><a href="../" hreflang="en" lang="en" data-lang="en">English</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a><a href="./" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></div>
+  <a class="nav-get" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-de-home-nav&amp;mt=8" aria-label="Simple Finance im App Store laden"><span class="l">App laden</span><span class="s" aria-hidden="true">Laden</span></a>
   <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
 </div><i class="bar-prog" aria-hidden="true"></i></div>
 <nav class="sheet" id="sheet" aria-label="Menü"><div class="sheet-in">
@@ -1561,6 +1598,7 @@ html.lp-intro-on body.landing{--d0:.4s}
     <div class="lp-cta"><a class="cta lp-badge" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-de-home&amp;mt=8" aria-label="Simple Finance im App Store laden"><img src="../help/img/appstore-badge-white.svg" alt="Laden im App Store" width="180" height="60"></a>
       <a class="lp-ghost" href="#chapters">Sieh es in Bewegung <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
     <p class="lp-free"><span class="lp-dot"></span>Kostenlos – und für immer kostenlos, wenn du die App jetzt herunterlädst.</p>
+    <p class="lp-proof"><a href="#reviews"><span class="lp-proof-stars" role="img" aria-label="5 von 5 Sternen">★★★★★</span><q lang="en">The best DIY finance tracking app out there</q><span>App-Store-Bewertung</span></a></p>
   </div>
 
   <div class="lp-stage" aria-hidden="true"><div class="lp-deck">
