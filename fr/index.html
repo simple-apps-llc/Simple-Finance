@@ -1465,43 +1465,7 @@ body.landing .lang a[aria-current]{color:#fff}
 body.landing.nav-l .lang{color:#5D707C}
 body.landing.nav-l .lang a[aria-current]{color:#0C1F36}
 </style>
-<style id="sf-proof">
-/* real five-star App Store reviews under the hero button: they turn on their
-   own, and a finger, the dots or the arrow keys turn them too */
-.lp-rvs{position:relative;max-width:640px;margin:14px auto 0;opacity:0;animation:lpUp 1s var(--ease) calc(var(--d0,.1s) + 1.12s) forwards}
-.lp-rvs-in{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;
-  -webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.lp-rvs-in::-webkit-scrollbar{display:none}
-.lp-rvs-in.free{scroll-snap-type:none}
-.lp-rvs-in.drag{cursor:grabbing;user-select:none}
-.lp-rvs-in:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:12px}
-.lp-rvs figure{--p:0;flex:0 0 100%;margin:0;padding:0 34px;box-sizing:border-box;scroll-snap-align:center;scroll-snap-stop:always;
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:4px 10px;text-align:center;
-  opacity:calc(1 - var(--p)*.9);transform:scale(calc(1 - var(--p)*.12))}
-.lp-rvs-s{display:flex;gap:2px;color:#FFB020;font-size:14px;line-height:1.2;order:2}
-.lp-rvs-s i{font-style:normal;display:block}
-.lp-rvs figure.now .lp-rvs-s i{animation:lpStar .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:calc(var(--i)*70ms)}
-@keyframes lpStar{from{opacity:.15;transform:scale(.3) rotate(-35deg)}to{opacity:1;transform:none}}
-.lp-rvs blockquote{flex:0 0 100%;margin:0;color:var(--ink);font-weight:600;font-size:16px;line-height:1.4;text-wrap:balance}
-.lp-rvs figcaption{color:var(--mute);font-size:13px;line-height:1.4;order:3}
-.lp-rvs-d{display:flex;justify-content:center}
-.lp-rvs-d button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.lp-rvs-d i{display:block;width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.28);overflow:hidden;transition:width .45s var(--ease)}
-.lp-rvs-d i::before{content:"";display:block;height:100%;border-radius:3px;background:var(--mint);transform:scaleX(0);transform-origin:0 50%}
-.lp-rvs-d [aria-current] i{width:22px}
-.lp-rvs-d [aria-current] i::before{transform:none}
-.lp-rvs.run .lp-rvs-d [aria-current] i::before{animation:lpFill var(--t,5s) linear both}
-.lp-rvs.hold .lp-rvs-d i::before{animation-play-state:paused!important}
-@keyframes lpFill{from{transform:scaleX(0)}to{transform:none}}
-@media(min-width:701px){.lp-hero .lp-sub{max-width:64ch}.lp-hero .lp-h1{font-size:clamp(40px,min(6.7vw,9.7vh),110px)}
-  .lp-rvs-d{margin-top:4px}.lp-rvs-d button{height:16px}}
-.lp-hero .lp-free{display:block;text-wrap:balance}.lp-hero .lp-free .lp-dot{display:inline-block;margin-right:9px;vertical-align:middle}
-@media(max-width:700px){.lp-rvs{max-width:440px;margin-top:12px}
-  .lp-rvs figure{flex-direction:column;flex-wrap:nowrap;padding:0 30px}.lp-rvs-s{order:0}
-  .lp-rvs blockquote{flex:none;font-size:14.5px}.lp-rvs figcaption{font-size:12px}}
-@media (prefers-reduced-motion:reduce){.lp-rvs{animation:none!important;opacity:1!important}.lp-rvs figure{transform:none}
-  .lp-rvs-s i,.lp-rvs-d i::before{animation:none!important}}
-</style>
+
 <style id="sf-round2">
 .lp-ways-imp{max-width:760px;margin:clamp(30px,4vh,46px) auto 0;text-align:center;font-size:16px;line-height:1.65;color:var(--body)}
 .lp-ways-imp b{color:var(--ink)}
@@ -1705,7 +1669,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
 <style id="sf-rv">
 @media(max-width:399px){.lp-cta .lp-ghost{display:none}}
 </style>
-<link rel="stylesheet" href="/site.css?v=1"><script src="/site.js?v=1" defer></script><style id="sf-p1">
+<link rel="stylesheet" href="/site.css?v=2"><script src="/site.js?v=2" defer></script><style id="sf-p1">
 .sf-film{position:relative}
 .sf-film .fl-loop{position:absolute;inset:0;opacity:0;transition:opacity .5s}
 .sf-film .fl-loop.on{opacity:1}
@@ -3120,32 +3084,7 @@ var n=0;t=setInterval(function(){n++;go(n%b.length);if(n>=b.length)stop()},2600)
 <script id="sf-lz">(function(){var v=[].slice.call(document.querySelectorAll('video[data-poster]'));function s(e){e.poster=e.dataset.poster;e.removeAttribute('data-poster')}
 if(!('IntersectionObserver' in window)){v.forEach(s);return}
 var o=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting){s(e.target);o.unobserve(e.target)}})},{rootMargin:'1400px 600px'});v.forEach(function(e){o.observe(e)})})();</script>
-<script id="sf-rv-js">(function(){var r=document.querySelector('.lp-rvs');if(!r)return;
-var t=r.querySelector('.lp-rvs-in'),f=[].slice.call(t.children),d=[].slice.call(r.querySelectorAll('button')),n=d.length,k=0,x0=null,s0=0,busy=0,raf=0;
-var still=matchMedia('(prefers-reduced-motion: reduce)').matches,T=5000,acc=0,last=0,over=false,touch=false,idle=0;
-function paint(){var w=t.clientWidth||1,x=t.scrollLeft/w;f.forEach(function(e,i){e.style.setProperty('--p',still?0:Math.min(1,Math.abs(i-x)).toFixed(3))});
- var i=Math.max(0,Math.min(n-1,Math.round(x)));if(i!==k)mark(i)}
-function mark(i){d[k].removeAttribute('aria-current');f[k].classList.remove('now');k=i;d[k].setAttribute('aria-current','true');f[k].classList.add('now');acc=0}
-/* our own glide, so the turn is slow and soft in every browser */
-function go(i){i=(i+n)%n;var a=t.scrollLeft,b=i*t.clientWidth;cancelAnimationFrame(raf);if(still){t.scrollLeft=b;return}
- var u=0,D=Math.abs(i-k)>1?900:750;busy=1;t.classList.add('free');
- raf=requestAnimationFrame(function s(now){u=u||now;var q=Math.min(1,(now-u)/D),e=q<.5?4*q*q*q:1-Math.pow(-2*q+2,3)/2;t.scrollLeft=a+(b-a)*e;
-  if(q<1)raf=requestAnimationFrame(s);else{busy=0;t.classList.remove('free')}})}
-function stop(){if(busy){cancelAnimationFrame(raf);busy=0;t.classList.remove('free')}idle=performance.now()+6000;acc=0;r.classList.remove('run')}
-t.addEventListener('scroll',paint,{passive:true});addEventListener('resize',function(){t.scrollLeft=k*t.clientWidth;paint()});
-d.forEach(function(b,i){b.addEventListener('click',function(){stop();go(i)})});
-t.addEventListener('touchstart',function(){touch=true;stop()},{passive:true});['touchend','touchcancel'].forEach(function(e){addEventListener(e,function(){if(touch){touch=false;stop()}},{passive:true})});
-t.addEventListener('wheel',function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY))stop()},{passive:true});
-t.addEventListener('keydown',function(e){var m={ArrowRight:1,ArrowLeft:-1}[e.key];if(!m)return;e.preventDefault();stop();go(k+m)});
-t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button)return;stop();x0=e.clientX;s0=t.scrollLeft;t.classList.add('free','drag');e.preventDefault()});
-addEventListener('pointermove',function(e){if(x0!==null)t.scrollLeft=s0-(e.clientX-x0)});
-function up(e){if(x0===null)return;var m=e.clientX-x0,a=Math.round(s0/t.clientWidth);x0=null;t.classList.remove('drag');stop();go(Math.max(0,Math.min(n-1,Math.abs(m)>40?a-Math.sign(m):a)))}
-addEventListener('pointerup',up);addEventListener('pointercancel',up);
-r.addEventListener('mouseenter',function(){over=true});r.addEventListener('mouseleave',function(){over=false});
-r.style.setProperty('--t',T/1000+'s');f[0].classList.add('now');paint();
-if(!still)setInterval(function(){var now=performance.now(),dt=now-last;last=now;if(dt>1000)dt=0;
- var hold=over||touch||document.hidden||scrollY>innerHeight*.5||r.contains(document.activeElement)&&document.activeElement.matches(':focus-visible');
- r.classList.toggle('hold',hold);if(hold||now<idle||busy)return;r.classList.add('run');acc+=dt;if(acc>=T)go(k+1)},100)})();</script>
+
 <script id="sf-film-js">(function(){var b=document.querySelector('.sf-film');if(!b)return;var v=b.querySelector('video'),g=b.querySelector('.fl-go'),n=navigator.connection,l=null,on=false;
 v.removeAttribute('controls');
 g.addEventListener('click',function(){on=true;g.remove();if(l)l.remove();v.controls=true;v.preload='auto';v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});v.focus({preventScroll:true})});
