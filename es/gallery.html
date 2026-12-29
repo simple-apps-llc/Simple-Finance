@@ -1312,7 +1312,7 @@ Cada captura sale de una versión en ejecución con los datos de muestra, que so
     // they are on screen, and written to their own transform
     if (fan && !RM) {
       var r = fan.getBoundingClientRect();
-      if (r.bottom > -40 && r.top < innerHeight) fan.style.transform = 'translate3d(0,' + (-y * .1).toFixed(1) + 'px,0)';
+      if (r.bottom > -40 && r.top < innerHeight) fan.style.transform = 'translate3d(0,' + Math.max(-y * .1, -16).toFixed(1) + 'px,0)';
     }
   }
   addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(frame); } }, { passive: true });

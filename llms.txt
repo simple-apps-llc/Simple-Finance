@@ -53,6 +53,7 @@ Key facts:
 - [Monarch Money alternative](https://getsimplefinance.com/monarch-alternative)
 - [Rocket Money alternative](https://getsimplefinance.com/rocket-money-alternative)
 - [EveryDollar alternative](https://getsimplefinance.com/everydollar-alternative)
+- [Quicken alternative](https://getsimplefinance.com/quicken-alternative): for the Mac; reads Quicken CSV and QIF exports of bank and card accounts
 - [Simplifi alternative](https://getsimplefinance.com/simplifi-alternative)
 - [Subscription tracker](https://getsimplefinance.com/subscription-tracker)
 - [Switch from YNAB](https://getsimplefinance.com/switch-from-ynab)
