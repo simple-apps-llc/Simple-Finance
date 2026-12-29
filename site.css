@@ -207,3 +207,34 @@ body.sp .sp-hero.center .sp-fan{margin-top:clamp(20px,3vh,34px)}
 .qr-p span{display:block;text-wrap:balance;margin-top:3px;font-size:12.5px;line-height:1.4;color:#5D707C}
 .sp-cta .qr-w{margin-left:14px;vertical-align:middle}
 @media(prefers-reduced-motion:reduce){.qr-p{transition:none;transform:translate(-50%,0)}}
+
+@media(min-width:901px){body.sp .sp-hero.center:not(.sm) .sp-h1{max-width:23ch;margin-left:auto;margin-right:auto;font-size:clamp(38px,min(5vw,7.8vh),78px)}body.sp .sp-hero.center .sp-chips{margin-top:16px}body.sp .sp-hero.center .sp-cta{margin-top:20px}}
+.lp-cell .fx{display:block}
+.lp-cell .fx li{gap:12px}.lp-cell .fx .n{white-space:nowrap}.lp-cell .fx .flip,.lp-cell .fx .f{white-space:nowrap}
+.lp-cell .fx-sum{gap:14px;white-space:nowrap}
+summary .sq{flex:1 1 auto;min-width:0}
+/* comparison tables: every column fits on a computer, one whole rival shows on a phone */
+.cmp-wrap table.cmp th,.cmp-wrap table.cmp td{white-space:normal;overflow-wrap:normal;hyphens:manual}
+@media(min-width:901px){.cmp-wrap table.cmp{min-width:0;table-layout:auto}.cmp-wrap table.cmp th,.cmp-wrap table.cmp td{padding-left:12px;padding-right:12px}
+  .cmp-wrap table.cmp td:not(:first-child):not(.us),.cmp-wrap table.cmp th:not(:first-child):not(.us){min-width:0}
+  .cmp-wrap table.cmp .us{min-width:128px}}
+@media(max-width:700px){.cmp-wrap table.cmp{min-width:0;font-size:13.5px}.cmp-wrap table.cmp th,.cmp-wrap table.cmp td{padding:12px 8px}
+  .cmp-wrap table.cmp thead th{font-size:11px;letter-spacing:.02em}
+  .cmp-wrap table.cmp th:first-child,.cmp-wrap table.cmp td:first-child{min-width:112px;width:112px;max-width:112px;padding-left:0}
+  .cmp-wrap table.cmp .us{min-width:96px;width:96px}.cmp-wrap table.cmp th:nth-child(2),.cmp-wrap table.cmp td:nth-child(2){left:112px}
+  .cmp-wrap table.cmp td:not(:first-child):not(.us),.cmp-wrap table.cmp th:not(:first-child):not(.us){min-width:112px}
+  .cmp-wrap table.dp-cmpt td:not(:first-child):not(.us),.cmp-wrap table.dp-cmpt th:not(:first-child):not(.us){min-width:72px}
+  .cmp-wrap table.dp-cmpt th:first-child,.cmp-wrap table.dp-cmpt td:first-child{min-width:84px;width:84px}
+  body.sp .sp-hero .sp-h1{font-size:clamp(32px,9.4vw,40px)}html[lang=de] body.sp .sp-hero .sp-h1{font-size:clamp(29px,8vw,34px);hyphens:manual}}
+
+/* get button, help and app pages */
+.nav-get{display:inline-flex;align-items:center;flex:0 0 auto;padding:8px 14px;border-radius:999px;
+  background:#19D8A6;color:#04241B;font:650 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;
+  letter-spacing:-.01em;white-space:nowrap;text-decoration:none;transition:filter .2s,transform .2s}
+.nav-get:hover{text-decoration:none;color:#04241B;filter:brightness(1.07)}
+.nav-get:active{transform:scale(.97)}
+.nav-get .s{display:none}
+@media(min-width:701px) and (max-width:1240px),(max-width:700px){.nav-get .l{display:none}.nav-get .s{display:inline}}
+.lp-cell .fx-sum{margin-top:18px;align-items:center}
+@media(max-width:700px){#lp-dl b,#lp-dl b+span{white-space:nowrap}}
+@media(max-width:760px){html[lang=de] body.sp .sp-hero .sp-h1{font-size:clamp(27px,7.4vw,31px)}}
