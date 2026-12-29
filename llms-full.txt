@@ -1583,7 +1583,7 @@ Simple Finance LLC
 - On the App Store since
 16 June 2026
 - Current version
-3.7, December 2026
+3.7, 29 December 2026
 - Price
 Free, and free for life if you download now
 - Devices
@@ -1601,7 +1601,7 @@ Questions
 - Who makes Simple Finance?
 Simple Finance LLC, a small independent developer. It is not owned by a bank, a lender or an advisory firm.
 - How long has it been around?
-Simple Finance launched on the App Store on 16 June 2026. Version 3.7 came out in December 2026.
+Simple Finance launched on the App Store on 16 June 2026. Version 3.7 came out on 29 December 2026.
 - How is it funded if it’s free?
 Simple Finance is free, and free for life for anyone who downloads it now. There are no ads, no referral fees from banks or card companies, and no selling of data — there is no data on our side to sell.
 - Is it safe to put my finances in it?
