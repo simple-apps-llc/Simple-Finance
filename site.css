@@ -135,3 +135,12 @@ html.menu body .bar .brand,html.menu body .bar .menu-btn{color:#fff!important}
 .sp-main>*+.wrap>:first-child,.sp-main .pl+:not([class*=pl]):not(.ty),.sp-main .ty+.sp-kick{margin-top:clamp(72px,11vh,124px)!important}
 .sp-main h2~h3{margin-top:30px}
 @media (prefers-color-scheme:dark){.ty-cta p,.sv-cta p{color:#EEF6F3}}
+/* hero clips */
+.clip{position:relative;display:block;width:100%;height:100%}
+.clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s;pointer-events:none}
+.clip video.on{opacity:1}
+.sp-phone .clip video{border-radius:calc(var(--pw)*.146)}.lp-bezel .clip video{border-radius:12.6%/5.8%}
+/* the serif g, y and j in big titles were cut at the bottom */
+.sp-h1 em,.sp-final-h em,.sp-main h2 em{padding-bottom:.16em;margin-bottom:-.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (min-width:821px){html[data-p=mac] .sp-fan.tight{height:clamp(300px,34vw,505px);margin-top:clamp(28px,4vh,44px)}}
+.sp-win.has-clip{aspect-ratio:1000/641}.sp-win.has-clip .clip{height:auto}.sp-win .clip video{border-radius:1.2%}
