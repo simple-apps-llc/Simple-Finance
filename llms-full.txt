@@ -1,6 +1,6 @@
 # Simple Finance
 
-> Simple Finance is a personal finance app for iPhone, iPad, Mac and Apple Watch. It covers budgets, bills, net worth, savings goals, investments and retirement planning in one app. It is free, and free for life for anyone who downloads it now. It never asks for a bank login: transactions come in by importing bank files (CSV, OFX, QFX, Excel), scanning a receipt on the device, or typing. There is no account to create, and data lives on the person's own devices and in their own private iCloud.
+> Simple Finance is a personal finance app for iPhone, iPad, Mac and Apple Watch. It covers budgets, bills, net worth, savings goals, investments and retirement planning in one app. It is free, and free for life for anyone who downloads it now. It never asks for a bank login: transactions come in by importing bank files (PDF, CSV, OFX, QFX, Excel), scanning a receipt on the device, or typing. There is no account to create, and data lives on the person's own devices and in their own private iCloud.
 
 Key facts:
 - Price: free, with nothing to sign up for. Free for life if downloaded now.
@@ -21,7 +21,7 @@ Key facts:
 - Couples and households: each partner uses their own Apple ID (no shared password) and sharing is free for both. Share everything both ways, or keep any account, category or transaction private. Talk about a purchase or bill right on it, split a bill, request money, and see a running "who owes whom" until someone taps Settle up. Shared goals and a combined net worth. Page: https://getsimplefinance.com/couples-budget-app
 - People leaving YNAB who want free zero-based budgeting: give every dollar a job with envelopes, rollover chosen per category, covering an overspend from another category, budgeting by paycheck, and YNAB export import. Page: https://getsimplefinance.com/ynab-alternative
 - People looking for a free Rocket Money alternative, or a way to track subscriptions without linking a bank: budgets and net worth are free, subscriptions sit in one list with reminders before each charge and an alert when a price goes up, and Rocket Money exports import without remapping. It does not cancel subscriptions or negotiate bills. Page: https://getsimplefinance.com/rocket-money-alternative
-- People who will not connect their bank: imports bank files (CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
+- People who will not connect their bank: imports bank files (PDF, CSV, OFX, QFX, Excel), scans receipts on the device, or takes typed entries. Page: https://getsimplefinance.com/budget-app-without-bank-login
 - Mac users who want a real Mac app, not a web page: https://getsimplefinance.com/mac-budget-app
 - Retirement and FIRE planning alongside the budget: https://getsimplefinance.com/retirement
 - Not a fit: anyone who wants transactions pulled in automatically from their bank, or who uses Android or Windows.
@@ -117,7 +117,7 @@ Fin · on device
 · About
 $1,956.39 is safe to spend until payday in 9 days.
 Budgets · Net worth · Bills & subscriptions · Cash-flow forecast · Retirement, stress-tested · Goals · Loans & mortgages · Rental property · Stocks & crypto · Other currencies
-Fin, on device · Household sharing · Invoices & estimates · Mileage & clients · CSV · OFX · QFX · Excel · Apple Watch · Widgets · Search in plain words · PDF reports · Face ID lock
+Fin, on device · Household sharing · Invoices & estimates · Mileage & clients · PDF · CSV · OFX · QFX · Excel · Apple Watch · Widgets · Search in plain words · PDF reports · Face ID lock
 Two-minute tour
 ## See the whole thing.
 Simple Finance is a free budget app for iPhone, iPad, Mac and Apple Watch, with no bank login and no account. Budgets, bills, Fin, net worth, retirement and sharing, on every screen you own. Sample data throughout.
@@ -233,7 +233,7 @@ QFX · XLSX · YNAB
 248 transactions
 ready for you to review
 ## Bring your history with you
-CSV, OFX, QFX or Excel — and exports from YNAB, Rocket Money and Copilot import without remapping. Nothing saves until you approve it.
+PDF, CSV, OFX, QFX or Excel — and exports from YNAB, Rocket Money and Copilot import without remapping. Nothing saves until you approve it.
 BLUE BOTTLE COFFEE
 TOTAL $18.40
 - MerchantBlue Bottle Coffee
@@ -383,7 +383,7 @@ Free · iPhone · iPad · Mac · Watch · No account to create
 How it works
 ## Your money, without the middleman.
 Transactions come in the ways you choose, and they stay on your devices.
-- Import your bank’s statement files: CSV, OFX, QFX or Excel. Match the columns once and the next file comes in the same way
+- Import your bank’s statement files: PDF, CSV, OFX, QFX or Excel. Match a spreadsheet’s columns once and the next one comes in the same way
 - Exports from YNAB, Rocket Money and Copilot import without remapping
 - Scan a receipt: the merchant, total and date are read on your device
 - Or just type the ones that matter, or tell Fin in plain words
@@ -409,7 +409,7 @@ Questions
 - What do I give up without a bank connection?
 Transactions don’t arrive on their own overnight. You import a file, scan a receipt or type the ones that matter. If an automatic feed is what you want, an app built on a bank connection will suit you better.
 - Can I bring my history from another app?
-Yes. CSV, OFX, QFX and Excel files all import, and exports from YNAB, Rocket Money and Copilot come in without remapping.
+Yes. PDF, CSV, OFX, QFX and Excel files all import, and exports from YNAB, Rocket Money and Copilot come in without remapping.
 - Is Simple Finance really free?
 Yes. Everything is free today with nothing to sign up for, and it stays free for anyone who downloads it now.
 - Where is my data stored?
@@ -445,7 +445,7 @@ There is nothing to sign up for: no email, no password, no profile.
 No bank login
 ## Your bank password stays yours.
 There is no aggregator holding a login to your accounts.
-- Import CSV, OFX, QFX or Excel files from your bank
+- Import PDF, CSV, OFX, QFX or Excel files from your bank
 - Scan a receipt and it fills in the amount, read on your device
 - Type the ones that matter in a couple of taps
 Fin
@@ -724,7 +724,7 @@ Intuit closed Mint in 2024. Most of its users moved to an app built the same way
 - Prices are each company’s published annual rate, checked December 2026.
 A Mint-style month
 ## What a month looks like without a bank feed.
-- Once a month or so, download a statement file from your bank and import it. CSV, OFX, QFX and Excel all work, and duplicates are flagged.
+- Once a month or so, download a statement file from your bank and import it. PDF, CSV, OFX, QFX and Excel all work, and duplicates are flagged.
 - In between, type the purchases that matter in a couple of taps, or scan a receipt and it fills in the amount, read on your device.
 - Bills you set up once add themselves on their due dates, with reminders if you want them.
 - Your budget rings show what is left in each category, and the Home Screen widget shows it without opening the app.
@@ -732,7 +732,7 @@ A Mint-style month
 Questions
 ## Before you download.
 - Can I import my old Mint data?
-If you saved a CSV export from Mint, yes: import it as a CSV and match its columns once. Statement files from your bank (CSV, OFX, QFX or Excel) work the same way.
+If you saved a CSV export from Mint, yes: import it as a CSV and match its columns once. Statement files from your bank (PDF, CSV, OFX, QFX or Excel) work the same way.
 - Does it connect to my bank like Mint did?
 No. That is the point of it: there is no bank login and no aggregator. Transactions come from files you import, receipts you scan, or what you type.
 - Is Simple Finance really free?
@@ -787,7 +787,7 @@ Monarch syncs through a bank connection and its own servers, and its AI runs the
 Questions
 ## Before you download.
 - Does Simple Finance connect to my bank like Monarch?
-No. Transactions come in by importing your bank’s CSV, OFX, QFX or Excel files, scanning a receipt, or typing. If an automatic bank feed is what you want, Monarch does that well.
+No. Transactions come in by importing your bank’s PDF, CSV, OFX, QFX or Excel files, scanning a receipt, or typing. If an automatic bank feed is what you want, Monarch does that well.
 - Can my partner and I both use it?
 Yes. Sharing works through your own iCloud at no extra cost, on iPhone, iPad and Mac.
 - Is Simple Finance really free?
@@ -847,7 +847,7 @@ Switching
 Questions
 ## Before you download.
 - Does Simple Finance connect to my bank like Rocket Money?
-No. Rocket Money links your accounts through Plaid. Here, transactions come in by importing your bank’s CSV, OFX, QFX or Excel files, scanning a receipt, or typing. If an automatic bank feed is what you want, Rocket Money does that.
+No. Rocket Money links your accounts through Plaid. Here, transactions come in by importing your bank’s PDF, CSV, OFX, QFX or Excel files, scanning a receipt, or typing. If an automatic bank feed is what you want, Rocket Money does that.
 - Will it cancel subscriptions or negotiate bills for me?
 No. It shows every subscription you’ve added, reminds you before each charge and tells you when a price goes up. You do the canceling. Rocket Money’s paid plans will do some of that for you.
 - Can I bring my Rocket Money history?
@@ -892,7 +892,7 @@ Past the budget
 Getting money in
 ## Skip the typing.
 There is no bank login. You have three quick ways in instead.
-- Import CSV, OFX, QFX or Excel files from your bank
+- Import PDF, CSV, OFX, QFX or Excel files from your bank
 - Scan a receipt
 - Say or type it, on your iPhone or your watch
 Questions
@@ -950,7 +950,7 @@ Quicken’s steps are in its help center. The export is only on the web version.
 Questions
 ## Before you download.
 - Does Simple Finance download transactions like Simplifi?
-No. You import your bank’s CSV, OFX, QFX or Excel files, scan a receipt, or type. If you want transactions to arrive on their own, Simplifi does that.
+No. You import your bank’s PDF, CSV, OFX, QFX or Excel files, scan a receipt, or type. If you want transactions to arrive on their own, Simplifi does that.
 - Can I share it with my partner?
 Yes. You can share with a partner through iCloud, and you choose what they see. Simplifi lets you share with one other person too.
 - Can I bring my Simplifi history?
@@ -1158,7 +1158,7 @@ A real Mac app, not a website in a window, with the same budget on iPhone, iPad 
 Different bargain
 ## No bank connection, on purpose.
 Copilot pulls transactions in automatically through a bank connection and its servers. Simple Finance never holds your bank password.
-- Import CSV, OFX, QFX or Excel files from your bank
+- Import PDF, CSV, OFX, QFX or Excel files from your bank
 - Scan a receipt and it fills in the amount, read on your device
 - Type the ones that matter in a couple of taps
 Beyond the budget
@@ -1305,7 +1305,7 @@ material, not that it does not exist. Pricing and features change; check theirs
 before you decide.
 What you give up, honestly. Those apps pull your transactions in
 automatically because they hold a connection to your bank. Simple Finance does
-not, so transactions arrive by import — CSV, OFX, QFX or Excel files, or a
+not, so transactions arrive by import — PDF, CSV, OFX, QFX or Excel files, or a
 receipt scanned on device — or by typing the ones that matter.
 If a nightly automatic feed is the feature you are buying, one of those is
 the better app for you, and we would rather say so. If you would rather your
@@ -1504,7 +1504,7 @@ You can read the same budget by pay period, start the month on any day, and impo
 - Start your month on any day from the 1st to the 28th, for example the 25th to the 24th.
 - Import a transactions export from YNAB, Monarch, Mint, Copilot or Rocket Money. Columns are recognized automatically and you review every row before it is saved.
 - The same budget is on iPhone, iPad and Mac, and Budget can open in its own window on the Mac.
-- Transactions come in by importing bank files (CSV, OFX, QFX, Excel), scanning a receipt, or typing. There is no automatic bank feed.
+- Transactions come in by importing bank files (PDF, CSV, OFX, QFX, Excel), scanning a receipt, or typing. There is no automatic bank feed.
 Questions
 ## Before you download.
 - What is the difference between envelope budgeting and zero-based budgeting here?
