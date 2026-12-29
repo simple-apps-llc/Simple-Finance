@@ -238,3 +238,5 @@ summary .sq{flex:1 1 auto;min-width:0}
 .lp-cell .fx-sum{margin-top:18px;align-items:center}
 @media(max-width:700px){#lp-dl b,#lp-dl b+span{white-space:nowrap}}
 @media(max-width:760px){html[lang=de] body.sp .sp-hero .sp-h1{font-size:clamp(27px,7.4vw,31px)}}
+.hc-more{margin:28px 2px 0;font-weight:600}.hc-more a{color:var(--accent-ink)}
+@media(prefers-color-scheme:dark){.hc-more a{color:var(--accent)}}
