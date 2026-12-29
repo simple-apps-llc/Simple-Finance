@@ -36,6 +36,7 @@ Key facts:
 - [Budget app for Apple Watch](https://getsimplefinance.com/apple-watch-budget-app): the Apple Watch app: left to spend, net worth, stocks, quick log, nine complications; needs the iPhone app
 - [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
 - [Screenshots](https://getsimplefinance.com/gallery)
+- [Set up Simple Finance](https://getsimplefinance.com/setup)
 - [Demo videos](https://getsimplefinance.com/demos)
 - [What's new](https://getsimplefinance.com/whats-new)
 - [Retirement planning](https://getsimplefinance.com/retirement)
@@ -91,7 +92,7 @@ Key facts:
 URL: https://getsimplefinance.com/
 
 Out now
-What’s new in 3.6
+What’s new in 3.7
 ##
 Your whole financial life.
 On nobody’s server but Apple’s.
@@ -183,7 +184,7 @@ Invoices, clients, estimates and mileage in their own books, never mixed into yo
 - Profit by job
 Getting started
 ## Set up in minutes.
-No bank login and nothing to connect. Answer a few questions, or tell Fin in your own words — recorded on a brand-new install.
+No bank login and nothing to connect. Answer a few questions and your budget, bills and net worth are ready. Every step in short videos: https://getsimplefinance.com/setup
 The details
 ## The math you’d do yourself, done for you.
 The small questions money actually raises — answered on the screen
@@ -272,9 +273,9 @@ Bank login — never asked for
 As seen on the App Store
 ## 150+ screens. One app.
 See all 150+
-Out now · 3.6
-What’s new in 3.6: store logos on your transactions, bills that stay paid, and saving an expense without a category.
-Plus a safety copy of your books on your device, German and French too, budgets by paycheck, a wall for your wins, and everything since the 3.0 redesign.
+Out now · 3.7
+What’s new in 3.7: watch your money move on Home and Budget, choose your own logos for stores, accounts, holdings and coins, bring in a PDF bank statement, and transfers that update both balances.
+On iPhone, choose which tabs you see. Everything from 3.6 is still there: store logos, bills that stay paid, and a safety copy of your books on your device.
 See what’s new
 The honest comparison
 Why Simple Finance instead of YNAB, Monarch or Copilot?
@@ -364,7 +365,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -420,7 +421,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -468,7 +469,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -520,7 +521,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -573,7 +574,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -677,7 +678,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -749,7 +750,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -798,7 +799,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -1212,7 +1213,7 @@ Keep reading
 - Simple Finance vs YNAB, Monarch, Copilot and Simplifi
 - Screenshots on Mac, iPhone and iPad
 - Short demo videos
-- What’s new in 3.6
+- What’s new in 3.7
 - Help Center
 ## Try it free.
 Free — and free for life if you download now.
@@ -1582,7 +1583,7 @@ Simple Finance LLC
 - On the App Store since
 16 June 2026
 - Current version
-3.6, 21 December 2026
+3.7, December 2026
 - Price
 Free, and free for life if you download now
 - Devices
@@ -1600,7 +1601,7 @@ Questions
 - Who makes Simple Finance?
 Simple Finance LLC, a small independent developer. It is not owned by a bank, a lender or an advisory firm.
 - How long has it been around?
-Simple Finance launched on the App Store on 16 June 2026. Version 3.6 came out on 21 December 2026.
+Simple Finance launched on the App Store on 16 June 2026. Version 3.7 came out in December 2026.
 - How is it funded if it’s free?
 Simple Finance is free, and free for life for anyone who downloads it now. There are no ads, no referral fees from banks or card companies, and no selling of data — there is no data on our side to sell.
 - Is it safe to put my finances in it?

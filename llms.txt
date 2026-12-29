@@ -36,6 +36,7 @@ Key facts:
 - [Budget app for Apple Watch](https://getsimplefinance.com/apple-watch-budget-app): the Apple Watch app: left to spend, net worth, stocks, quick log, nine complications; needs the iPhone app
 - [Compare](https://getsimplefinance.com/compare): Simple Finance vs YNAB, Monarch, Copilot and Simplifi, with prices checked December 2026
 - [Screenshots](https://getsimplefinance.com/gallery)
+- [Set up Simple Finance](https://getsimplefinance.com/setup): every setup step in short videos: pay, bills, a budget, first expense, accounts, a goal, and bringing in a bank statement (CSV or PDF)
 - [Demo videos](https://getsimplefinance.com/demos)
 - [What's new](https://getsimplefinance.com/whats-new)
 - [Retirement planning](https://getsimplefinance.com/retirement)
