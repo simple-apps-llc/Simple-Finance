@@ -7,11 +7,12 @@ var PC=(function(){
     var f=new Date(first),y=f.getUTCFullYear(),m=f.getUTCMonth(),d=f.getUTCDate(),o=[],i;
     if(freq==='w'||freq==='b'){for(i=0;i<=n;i++)o.push(first+i*DAY*(freq==='w'?7:14));return o}
     if(freq==='m'){for(i=0;i<=n;i++)o.push(D(y,m+i,d));return o}
-    var last=d===new Date(Date.UTC(y,m+1,0)).getUTCDate(),a=last?15:d>15?d-15:d,b=last?31:a===15?31:a+15;
+    var end=freq==='e',last=d===new Date(Date.UTC(y,m+1,0)).getUTCDate(),a=last?15:d>15?d-15:d,b=last?31:a===15?31:a+15;
+    if(d===1||d===15&&!end){a=1;b=15}
     for(i=0;o.length<=n;i++)[D(y,m+i,a),D(y,m+i,b)].forEach(function(t){if(t>=first&&o.length<=n)o.push(t)});
     return o;
   }
-  var N={w:9,b:5,s:4,m:3},Y={w:52,b:26,s:24,m:12};
+  var N={w:9,b:5,s:4,e:4,m:3},Y={w:52,b:26,s:24,e:24,m:12};
   /* cents in, cents out. A bill belongs to the last payday on or before the day it's due. */
   function plan(today,first,freq,pay,bills){
     var n=Y[freq],p=paydays(first,freq,n),early=[],out=[],i;

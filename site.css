@@ -193,7 +193,7 @@ body.sp .sp-hero.center .sp-fan{margin-top:clamp(20px,3vh,34px)}
 @media(max-width:700px){body.sp .sp-hero.center .lp-rvs{margin-top:14px}}
 /* "Get it on iPhone": a scan code for people at a computer */
 .qr-w{display:none}
-@media(min-width:901px) and (hover:hover){.qr-w{position:relative;display:inline-block}.qr-w.on{z-index:40}.sp-cta{position:relative;z-index:9}}
+@media(min-width:901px) and (hover:hover){.qr-w{position:relative;display:inline-block}.qr-w.on{z-index:40}.sp-cta,.lp-cta{position:relative;z-index:9}}
 .qr-b{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px 0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#F3FBF8;font:600 15.5px/1 var(--display,inherit);cursor:pointer;transition:background .3s,border-color .3s}
 .qr-b svg{width:18px;height:18px;color:#2EDDB0}
 .qr-b:hover,.qr-w.on .qr-b{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)}

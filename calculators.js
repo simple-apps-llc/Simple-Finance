@@ -69,7 +69,7 @@ if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
     fire:function(v){if(v.spend<=0||v.wdr<=0)return bad(_('Add what you’d spend in a year.'));bad();var r=SFCalc.fire(v);
       put('.sc-l',_(r.years===0?'You could stop':r.ok?'You could stop working at':'Not within 80 years'));
       put('.dp-span',r.years===0?_('What you have already covers it.'):r.ok?_('That’s {0} from now.',span(r.years*12)):_('Try saving more, or spending a little less later.'));
-      put('.sc-a',usd(r.need));put('.sc-b',usd(r.coast));put('.sc-bt',_(v.have>=r.coast?'You’re there: it can grow on its own by {0}':'Then it can grow on its own by {0}',v.at));
+      put('.sc-a',usd(r.need));put('.sc-b',usd(r.coast));$('.sc-b').parentElement.hidden=v.age>=v.at&&v.have<r.coast;put('.sc-bt',_(v.have>=r.coast?'You’re there: it can grow on its own by {0}':'Then it can grow on its own by {0}',v.at));
       show({pts:r.pts,line:r.need,lineText:_('What you need, {0}',short(r.need)),x0:_('Age {0}',v.age),x1:_('Age {0}',r.age),n:r.age,fmt:function(n){return r.years===0?_('Now'):r.ok?String(Math.round(n)):_('80+ years')},when:function(k){return _('Age {0}',Math.round(v.age+k*r.years))}})},
     goal:function(v){var ef=f.dataset.mode==='fund',g=ef?v.exp*v.mon:v.goal;if(g<=0)return bad(_(ef?'Add what you spend in a month.':'Add how much you want to save.'));var r=SFCalc.goal({goal:g,have:v.have,add:v.add,apy:v.apy});
       if(!r.ok)return bad(_('Add an amount to save each month to see the date.'));bad();
