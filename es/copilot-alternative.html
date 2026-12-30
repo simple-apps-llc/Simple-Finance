@@ -1343,7 +1343,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
     var t0 = 0;
     (function f(t) {
       if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - p, 3);
+      var p = Math.max(0, Math.min(1, (t - t0) / 1100)), e = 1 - Math.pow(1 - p, 3);
       el.textContent = Math.round(to * e);
       if (p < 1) requestAnimationFrame(f);
     })(performance.now());

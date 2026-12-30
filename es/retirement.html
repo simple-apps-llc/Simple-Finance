@@ -1491,7 +1491,7 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
     var t0 = 0;
     (function f(t) {
       if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - p, 3);
+      var p = Math.max(0, Math.min(1, (t - t0) / 1100)), e = 1 - Math.pow(1 - p, 3);
       el.textContent = Math.round(to * e);
       if (p < 1) requestAnimationFrame(f);
     })(performance.now());
@@ -1897,6 +1897,6 @@ send(location.pathname,n);
 document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*='apps.apple.com']"):null;if(a)send(/Macintosh/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)?"@store-mac":"@store-ios",0)},true);
 }catch(e){}})();
 </script>
-<script src="/try.js?v=3" defer></script>
+<script src="/try.js?v=4" defer></script>
 <div class="sp-dl" id="sp-dl" aria-hidden="true"><img class="ic" src="../help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>Simple Finance</b><span>Sin conectar tu banco</span></div><a tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-es-retirement-bar&amp;mt=8" aria-label="Descarga Simple Finance en el App Store"><img src="../help/img/appstore-badge-white.svg" alt="Descárgalo en el App Store" width="120" height="40"></a></div><script>(function(){try{var bar=document.getElementById('sp-dl'),hero=document.querySelector('a[href*="-hero&"]'),fins=[].slice.call(document.querySelectorAll('.sp-final,footer')),seen=[];if(!document.querySelector('.sp-final')){var ls=document.querySelectorAll('main a[href*="apps.apple.com"]'),l=ls[ls.length-1];if(l&&l!==hero)fins.push(l)}if(!bar||!hero||!('IntersectionObserver' in window))return;var heroOut=false,finIn=false,a=bar.querySelector('a');function set(){var on=heroOut&&!finIn;bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',on?'false':'true');if(a)a.tabIndex=on?0:-1}new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;set()}).observe(hero);var fo=new IntersectionObserver(function(e){e.forEach(function(x){var i=seen.indexOf(x.target);if(x.isIntersecting){if(i<0)seen.push(x.target)}else if(i>=0)seen.splice(i,1)});finIn=seen.length>0;set()});fins.forEach(function(x){fo.observe(x)})}catch(_){}})();</script>
 </body></html>

@@ -49,7 +49,7 @@ const tick = to => {
   const from = shown ?? to, t0 = performance.now();
   const paint = v => { leftEl.textContent = c2.format(Math.abs(v)); shown = v; };
   if (calm || from === to) return paint(to);
-  const f = now => { const p = Math.min(1, (now - t0) / 500); paint(from + (to - from) * (1 - (1 - p) ** 3)); if (p < 1) raf = requestAnimationFrame(f); else paint(to); };
+  const f = now => { const p = Math.max(0, Math.min(1, (now - t0) / 500)); paint(from + (to - from) * (1 - (1 - p) ** 3)); if (p < 1) raf = requestAnimationFrame(f); else paint(to); };
   raf = requestAnimationFrame(f);
 };
 const cents = n => Math.round(n * 100) / 100;
