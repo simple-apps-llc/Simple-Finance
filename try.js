@@ -11,7 +11,7 @@ const T = ({
 })[lang] || null;
 const L = T || {};
 const fill = (s, o) => s.replace(/\{(\w)\}/g, (_, k) => o[k]);
-const loc = { en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR' }[lang] || 'en-US';
+const loc = { en: 'en-US', es: 'es-US', de: 'de-DE', fr: 'fr-FR' }[lang] || 'en-US';
 const cur = d => new Intl.NumberFormat(loc, { style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol', minimumFractionDigits: d, maximumFractionDigits: d });
 const c2 = cur(2), c0 = cur(0), pct = new Intl.NumberFormat(loc, { style: 'percent' });
 const $ = s => root.querySelector(s), $$ = s => [...root.querySelectorAll(s)];
