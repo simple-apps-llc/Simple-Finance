@@ -31,6 +31,10 @@ Key facts:
 - [Best free budget apps for iPhone and Mac](https://getsimplefinance.com/best-budget-apps): seven free budget apps compared (Simple Finance, Goodbudget, EveryDollar, Dime, Actual Budget, Empower, Honeydue), checked December 2026
 - [Best budget apps for Mac](https://getsimplefinance.com/best-budget-apps-mac): eight budget and personal finance apps with a real Mac app compared, free and paid (Simple Finance, Actual Budget, Banktivity, Copilot Money, Quicken Classic, MoneyWiz, Moneydance, GnuCash), checked December 2026
 - [Net worth tracker](https://getsimplefinance.com/net-worth-tracker): track net worth (accounts, property, loans, stocks, crypto, other currencies) without linking accounts; history chart and PDF statement; compares five trackers (Simple Finance, Empower, Monarch, Copilot, Kubera), checked December 2026
+- [Free money calculators](https://getsimplefinance.com/calculators): all the web calculators in one place, no sign-up
+- [Savings goal and emergency fund calculator](https://getsimplefinance.com/savings-goal-calculator): the month a goal or emergency fund is reached, with interest
+- [Early retirement (FIRE) calculator](https://getsimplefinance.com/early-retirement-calculator): FIRE number, the age work becomes optional, and the Coast FIRE amount
+- [Subscription cost calculator](https://getsimplefinance.com/subscription-cost-calculator): yearly and ten-year cost, and what cancelling one keeps
 - [Paycheck budget calculator](https://getsimplefinance.com/paycheck-budget-calculator): free web calculator, no app needed: which paycheck covers which bill, what is left from each check, and a steady amount to spend every payday; runs in the browser and stores nothing
 - [Debt payoff calculator](https://getsimplefinance.com/debt-payoff-calculator): free web calculator, no app needed: debt-free date, interest, and snowball vs avalanche for up to 12 debts; runs in the browser and stores nothing
 - [Envelope budgeting app](https://getsimplefinance.com/envelope-budgeting-app): envelope and zero-based budgeting: to-assign headline, rollover per category, cover an overspend, budget by paycheck
