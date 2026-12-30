@@ -33,6 +33,7 @@ Key facts:
 - [Net worth tracker](https://getsimplefinance.com/net-worth-tracker): track net worth (accounts, property, loans, stocks, crypto, other currencies) without linking accounts; history chart and PDF statement; compares five trackers (Simple Finance, Empower, Monarch, Copilot, Kubera), checked December 2026
 - [Import a bank statement into a budget](https://getsimplefinance.com/import-bank-statement): PDF, CSV, OFX, QFX and Excel files, read on the device, checked line by line
 - [Budget app with investment tracking](https://getsimplefinance.com/budget-app-with-investment-tracking): stocks, funds and crypto next to the budget, no brokerage login
+- [Every feature](https://getsimplefinance.com/features): the full list of what the app does, including its 19 calculators
 - [Free money calculators](https://getsimplefinance.com/calculators): all the web calculators in one place, no sign-up
 - [Net worth calculator](https://getsimplefinance.com/net-worth-calculator): what you own minus what you owe
 - [50/30/20 calculator](https://getsimplefinance.com/50-30-20-calculator): splits take-home pay into needs, wants and savings, by month and by paycheck
