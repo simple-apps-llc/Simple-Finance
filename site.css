@@ -257,3 +257,4 @@ main,.sp-aura{overflow-x:clip}.sp-aura canvas{max-width:100%}
 .showcase figure:only-of-type,.shots .shot:only-of-type{margin-inline:auto}
 @media(max-width:700px){.cmp-wrap table.cmp.rm td:not(:first-child):not(.us),.cmp-wrap table.cmp.rm th:not(:first-child):not(.us){min-width:0}}
 @media(max-width:350px){.cmp-wrap table.cmp.rm{font-size:11px;letter-spacing:-.03em}.cmp-wrap table.cmp.rm td,.cmp-wrap table.cmp.rm th{padding-inline:3px!important}.cmp-wrap table.cmp.rm th{font-size:9.5px!important}.cmp-wrap table.cmp.rm th:first-child,.cmp-wrap table.cmp.rm td:first-child{min-width:84px;width:84px}}
+@media(max-width:700px){#demos .lp-lede{padding-inline:22px;box-sizing:border-box}}

@@ -27,6 +27,7 @@ var SFX=(function(){
   if(!en){after=sign[sign.length-1].type==='currency';sign=sign.filter(function(p){return p.type==='currency'})[0].value}
   function local(r){if(en)return;[].forEach.call(r.querySelectorAll('.i>i'),function(i){if(i.textContent!=='$')return;i.textContent=sign;if(after)i.parentNode.appendChild(i)});
     [].forEach.call(r.querySelectorAll('input[inputmode=decimal],input[inputmode=numeric]'),function(i){i.value=v(i.value)})}
+  document.addEventListener('focusout',function(e){var i=e.target,x;if(!i.matches||!i.matches('form.dp input[inputmode=decimal],form.dp input[inputmode=numeric]'))return;x=num(i.value);if(x!==null&&x>=1000&&x%1===0)i.value=n(x)});
   if(!en){[].forEach.call(document.querySelectorAll('.mo'),function(e){e.textContent=money(+e.dataset.v,/\.\d/.test(e.dataset.v)?2:0)});[].forEach.call(document.querySelectorAll('form.dp'),local);[].forEach.call(document.querySelectorAll('template'),function(e){local(e.content)})}
   return{t:t,money:money,small:small,n:n,num:num,span:span,month:month,day:day,cap:cap,v:v,en:en};
 })();
