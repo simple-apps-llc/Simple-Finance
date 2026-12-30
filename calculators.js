@@ -66,7 +66,7 @@ if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
       show({pts:r.pts,line:r.need,lineText:'What you need, '+short(r.need),x0:'Age '+v.age,x1:'Age '+r.age,n:r.age,fmt:function(n){return r.years===0?'Now':r.ok?String(Math.round(n)):'80+ years'},when:function(k){return'Age '+Math.round(v.age+k*r.years)}})},
     goal:function(v){var ef=f.dataset.mode==='fund',g=ef?v.exp*v.mon:v.goal;if(g<=0)return bad(ef?'Add what you spend in a month.':'Add how much you want to save.');var r=SFCalc.goal({goal:g,have:v.have,add:v.add,apy:v.apy});
       if(!r.ok)return bad('Add an amount to save each month to see the date.');bad();
-      put('.sc-l',r.months?'You’ll get there in':'You’re already there');put('.dp-span',r.months?'That’s '+date(r.months)+'.':'You have what you need.');
+      put('.sc-l',r.months?'Time to go':'You’re there');put('.dp-span',r.months?'That’s '+date(r.months)+'.':'You have what you need.');
       put('.sc-a',usd(g));put('.sc-at',ef?v.mon+(v.mon===1?' month':' months')+' of spending':'Your goal');put('.sc-b',usd(r.interest));
       show({pts:r.pts,line:g,lineText:(ef?'Your cushion, ':'Your goal, ')+short(g),x0:'Today',x1:r.months?date(r.months):'Today',n:r.months,fmt:function(n){return r.months?span(Math.round(n)):'Done'},when:function(k){return date(Math.round(k*r.months))}})},
     subs:function(){var L=all('.sc-sub').map(function(e){return{amt:read(e.querySelector('[name=amt]'))||0,per:e.querySelector('select').value,on:e.querySelector('[role=switch]').getAttribute('aria-checked')==='true'}}),r=SFCalc.subs(L,4);

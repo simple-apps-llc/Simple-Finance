@@ -68,3 +68,5 @@
 .pl-tabs button[aria-selected=true]{background:#0D1C1A;color:#fff}
 @media(max-width:760px){.pl{grid-template-columns:minmax(0,1fr);padding:24px 18px;border-radius:26px}.pl-r{padding:18px 16px;border-radius:22px;min-height:0}.pl-chat{min-height:300px}.pl-rc{grid-template-columns:minmax(0,128px) minmax(0,1fr)}.pl-dev{gap:9px}.pl-s{border-width:5px}.pl-s small{font-size:13px}.pl-s.wt{border-radius:20px}.pl-tabs button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){.pl *,.pl *::after{animation:none!important;transition:none!important}}
+
+@media(max-width:480px){.pl-s.wt b{font-size:14px;letter-spacing:-.03em}}

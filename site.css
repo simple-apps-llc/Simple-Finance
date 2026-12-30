@@ -253,3 +253,7 @@ main,.sp-aura{overflow-x:clip}.sp-aura canvas{max-width:100%}
 /* the download bar's words always end before the App Store button */
 .lp-dl .t,.sp-dl .t{min-width:0;overflow:hidden}.lp-dl .t b,.lp-dl .t span,.sp-dl .t b,.sp-dl .t span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:350px){.lp-dl img.ic,.sp-dl img.ic{display:none!important}}
+/* a row with one picture sits in the middle; two-app tables fit a phone */
+.showcase figure:only-of-type,.shots .shot:only-of-type{margin-inline:auto}
+@media(max-width:700px){.cmp-wrap table.cmp.rm td:not(:first-child):not(.us),.cmp-wrap table.cmp.rm th:not(:first-child):not(.us){min-width:0}}
+@media(max-width:350px){.cmp-wrap table.cmp.rm{font-size:11px;letter-spacing:-.03em}.cmp-wrap table.cmp.rm td,.cmp-wrap table.cmp.rm th{padding-inline:3px!important}.cmp-wrap table.cmp.rm th{font-size:9.5px!important}.cmp-wrap table.cmp.rm th:first-child,.cmp-wrap table.cmp.rm td:first-child{min-width:84px;width:84px}}
