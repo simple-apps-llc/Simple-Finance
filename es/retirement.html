@@ -1733,13 +1733,13 @@ html.menu .bar .seg{background:rgba(255,255,255,.08)!important;border-color:rgba
       ctx.stroke();
       // the day you retire, and the axis
       ctx.fillStyle = 'rgba(214,232,227,.55)'; ctx.font = '600 ' + (11.5 * dpr) + 'px -apple-system,BlinkMacSystemFont,sans-serif';
-      ctx.fillText('Today', X(0), Hh - 2 * dpr);
+      ctx.fillText('Hoy', X(0), Hh - 2 * dpr);
       var lbl = 'Más adelante', lw = ctx.measureText(lbl).width;
       ctx.fillText(lbl, X(S - 1) - lw, Hh - 2 * dpr);
       if (upto > RET) {
         ctx.strokeStyle = 'rgba(255,255,255,.22)'; ctx.setLineDash([4 * dpr, 6 * dpr]); ctx.lineWidth = 1 * dpr;
         ctx.beginPath(); ctx.moveTo(X(RET), pad); ctx.lineTo(X(RET), pad + gh); ctx.stroke(); ctx.setLineDash([]);
-        var rl = 'Retire', rw = ctx.measureText(rl).width;
+        var rl = 'Retiro', rw = ctx.measureText(rl).width;
         ctx.fillText(rl, X(RET) - rw / 2, Hh - 2 * dpr);
       }
       if (prog < 1) raf = requestAnimationFrame(draw); else done = true;
