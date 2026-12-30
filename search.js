@@ -1,0 +1,43 @@
+/* Site search: calculators, features, pages and help. The list loads the first time it opens. */
+(function(){
+  var btns=document.querySelectorAll('.find-btn'); if(!btns.length||!window.HTMLDialogElement) return;
+  var dlg,inp,out,data,sel=-1,from;
+  var N={c:'Calculators you can use now',f:'In the app',p:'Pages',h:'Help'},ORDER=['c','f','p','h'],MAX={c:9,f:6,p:4,h:6};
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'')}
+  function build(){
+    var st=document.createElement('style');
+    st.textContent='.sfs{position:fixed;inset:0;margin:9vh auto auto;width:min(640px,calc(100vw - 32px));max-width:none;max-height:min(76vh,720px);padding:0;border:0;border-radius:24px;overflow:hidden;background:#fff;color:#0C1F36;box-shadow:0 40px 90px -20px rgba(2,10,20,.6);font:400 16px/1.4 var(--sans,-apple-system,system-ui,sans-serif)}.sfs[open]{display:flex;flex-direction:column}.sfs::backdrop{background:rgba(6,18,32,.6)}'+
+    '.sfs-t{display:flex;align-items:center;gap:12px;padding:0 8px 0 20px;border-bottom:1px solid #E2EBEA;flex:none}.sfs-t svg{width:20px;height:20px;color:#5C6F7A;flex:none}.sfs input{flex:1;min-width:0;height:62px;border:0!important;outline:0!important;box-shadow:none!important;background:none!important;padding:0!important;margin:0!important;font:inherit;font-size:19px;color:#0C1F36;-webkit-appearance:none;appearance:none}.sfs input::-webkit-search-cancel-button{display:none}.sfs-x{height:44px;padding:0 14px;border:0;background:none;font:600 16px/1 inherit;font-family:inherit;color:#07604B;cursor:pointer;border-radius:12px}'+
+    '.sfs-o{overflow:auto;overscroll-behavior:contain;padding:6px 10px 14px;-webkit-overflow-scrolling:touch}.sfs h3{margin:14px 12px 4px!important;padding:0;font:600 14px/1.3 inherit;font-family:inherit;color:#5C6F7A;letter-spacing:0;text-transform:none}.sfs-o a{display:block;padding:10px 12px;min-height:44px;box-sizing:border-box;border-radius:12px;color:#0C1F36;text-decoration:none}.sfs-o a b{display:block;font-weight:600;font-size:16.5px;line-height:1.3}.sfs-o a small{display:block;margin-top:1px;font-size:14.5px;color:#41525F}.sfs-o a.on{background:#E8F7F1}@media(hover:hover){.sfs-o a:hover{background:#F1F7F6}}.sfs-e{padding:26px 14px;color:#41525F;text-align:center}'+
+    '@media(max-width:700px){.sfs{margin-top:max(10px,env(safe-area-inset-top));width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}}@media(prefers-reduced-motion:no-preference){.sfs[open]{animation:sfsI .28s cubic-bezier(.2,.9,.25,1)}@keyframes sfsI{from{opacity:0;transform:translateY(-14px) scale(.98)}}}';
+    document.head.appendChild(st);
+    dlg=document.createElement('dialog'); dlg.className='sfs'; dlg.setAttribute('aria-label','Search the site');
+    dlg.innerHTML='<div class="sfs-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg><input type="search" placeholder="Calculators, features, help" aria-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" class="sfs-x">Close</button></div><div class="sfs-o"></div>';
+    document.body.appendChild(dlg); inp=dlg.querySelector('input'); out=dlg.querySelector('.sfs-o');
+    dlg.querySelector('.sfs-x').onclick=function(){dlg.close()};
+    dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();else if(e.target.closest('.sfs-o a'))setTimeout(function(){dlg.close()},0)});
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';if(from)from.focus({preventScroll:true})});
+    inp.addEventListener('input',draw);
+    inp.addEventListener('keydown',function(e){var a=out.querySelectorAll('a');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!a.length)return;sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;mark(a)}else if(e.key==='Enter'){e.preventDefault();var g=a[Math.max(0,sel)];if(g)g.click()}});
+  }
+  function mark(a){[].forEach.call(a,function(x,i){x.classList.toggle('on',i===sel);if(i===sel)x.scrollIntoView({block:'nearest'})})}
+  function row(r){var a=document.createElement('a');a.href=r[3];var b=document.createElement('b');b.textContent=r[1];a.appendChild(b);if(r[2]){var s=document.createElement('small');s.textContent=r[2];a.appendChild(s)}return a}
+  function draw(){
+    if(!data)return; var w=norm(inp.value).split(/[^a-z0-9%]+/).filter(Boolean),g={c:[],f:[],p:[],h:[]}; sel=-1; out.textContent='';
+    data.forEach(function(r){
+      if(!w.length){if(r[0]==='c')g.c.push([0,r]);return}
+      var t=r._t||(r._t=' '+norm(r[1]).replace(/[^a-z0-9%]+/g,' ')),x=r._x||(r._x=' '+norm(r[2]+' '+r[4]).replace(/[^a-z0-9%]+/g,' ')),s=0;
+      for(var i=0;i<w.length;i++){var k=t.indexOf(' '+w[i])>=0?5:x.indexOf(' '+w[i])>=0?2:(w[i].length>3&&(t+x).indexOf(w[i])>=0)?1:0;if(!k)return;s+=k}
+      g[r[0]].push([s,r]);
+    });
+    var any=0; ORDER.forEach(function(k){if(!g[k].length)return;any=1;var h=document.createElement('h3');h.textContent=N[k];out.appendChild(h);g[k].sort(function(a,b){return b[0]-a[0]}).slice(0,MAX[k]).forEach(function(z){out.appendChild(row(z[1]))})});
+    if(!any){var e=document.createElement('p');e.className='sfs-e';e.textContent='Nothing by that name. Try a shorter word.';out.appendChild(e);out.appendChild(row(['','Ask us','We read every message','/help/contact']))}
+    out.scrollTop=0;
+  }
+  function open(b){
+    if(!dlg)build(); if(dlg.open)return; from=b||null; inp.value=''; dlg.showModal(); document.documentElement.style.overflow='hidden'; inp.focus();
+    if(data)draw(); else fetch('/search-index.json?v=1').then(function(r){return r.json()}).then(function(j){data=j;draw()}).catch(function(){location.href='/support'});
+  }
+  [].forEach.call(btns,function(b){b.addEventListener('click',function(){open(b)})});
+  addEventListener('keydown',function(e){var t=e.target;if((e.key==='k'&&(e.metaKey||e.ctrlKey))||(e.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&!t.isContentEditable)){e.preventDefault();open()}});
+})();

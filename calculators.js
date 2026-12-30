@@ -16,7 +16,14 @@ var SFCalc=(function(){
     var keep=all-cut,r=Math.pow(1+apy/100,1/12)-1,b=0,p=[0],i;
     for(i=1;i<=120;i++){p.push(keep*i)}for(i=0;i<120;i++)b=b*(1+r)+cut;
     return{month:keep,year:keep*12,ten:keep*120,cut:cut*12,grown:b,pts:p}}
-  return{fire:fire,goal:goal,subs:subs};
+  /* Mortgage: the standard level payment, then month by month with anything extra. */
+  function mort(v){var loan=Math.max(v.price-v.down,0),r=v.rate/1200,n=Math.round(v.term*12),q=Math.pow(1+r,n),pay=r>0?loan*r*q/(q-1):loan/n;
+    function run(x){var b=loan,m=0,t=0,p=[b],i;while(b>.005&&m<n+1){i=b*r;t+=i;b=Math.max(b+i-pay-x,0);m++;p.push(b)}return{m:Math.min(m,n),t:t,p:p}}
+    var a=run(0),e=v.extra>0?run(v.extra):a;return{loan:loan,pay:pay,months:e.m,interest:e.t,sooner:a.m-e.m,saved:a.t-e.t,pts:e.p}}
+  /* Growth: the yearly return already includes compounding; money goes in at the end of each month. */
+  function grow(v){var r=Math.pow(1+v.ret/100,1/12)-1,b=v.have,n=Math.round(v.yrs*12),p=[b],i;for(i=0;i<n;i++){b=b*(1+r)+v.add;p.push(b)}
+    var put=v.have+v.add*n;return{end:b,put:put,earned:b-put,months:n,pts:p}}
+  return{fire:fire,goal:goal,subs:subs,mort:mort,grow:grow};
 })();
 if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
   var f=document.getElementById('sc');if(!f)return;
@@ -69,6 +76,13 @@ if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
       put('.sc-l',r.months?'Time to go':'You’re there');put('.dp-span',r.months?'That’s '+date(r.months)+'.':'You have what you need.');
       put('.sc-a',usd(g));put('.sc-at',ef?v.mon+(v.mon===1?' month':' months')+' of spending':'Your goal');put('.sc-b',usd(r.interest));
       show({pts:r.pts,line:g,lineText:(ef?'Your cushion, ':'Your goal, ')+short(g),x0:'Today',x1:r.months?date(r.months):'Today',n:r.months,fmt:function(n){return r.months?span(Math.round(n)):'Done'},when:function(k){return date(Math.round(k*r.months))}})},
+    mort:function(v){if(v.price<=0)return bad('Add the price of the home.');if(v.down>=v.price)return bad('Your down payment covers the whole price, so there’s no loan.');bad();var r=SFCalc.mort(v),ti=v.ti||0;
+      put('.sc-l','Each month');put('.dp-span',(v.extra>0?'Plus the '+usd(v.extra)+' extra you’re adding. ':'')+(ti?usd(r.pay)+' for the loan, '+usd(ti)+' for taxes and insurance.':'For a '+usd(r.loan)+' loan. Taxes and insurance are separate.'));
+      put('.sc-a',usd(r.interest));put('.sc-at',r.saved>.5?usd(r.saved)+' less than without the extra':'over the whole loan');put('.sc-b',date(r.months));put('.sc-bt',r.sooner>0?span(r.sooner)+' sooner':'after '+span(r.months));
+      show({pts:r.pts,x0:'Today',x1:date(r.months),n:r.pay+ti,fmt:function(n){return usd(n)},when:function(k){return date(Math.round(k*(r.pts.length-1)))+', still owed'}})},
+    grow:function(v){if(!(v.have>0||v.add>0))return bad('Add something to start with, or an amount each month.');bad();var r=SFCalc.grow(v);
+      put('.sc-l','You’d have about');put('.dp-span','After '+span(r.months)+'.');put('.sc-a',usd(r.put));put('.sc-b',usd(r.earned));put('.sc-bt',r.end>0?Math.round(r.earned/r.end*100)+'% of the total':'');
+      show({pts:r.pts,x0:'Today',x1:date(r.months),n:r.end,fmt:function(n){return usd(n)},when:function(k){return k<.01?'Today':'After '+span(Math.max(1,Math.round(k*r.months)))}})},
     subs:function(){var L=all('.sc-sub').map(function(e){return{amt:read(e.querySelector('[name=amt]'))||0,per:e.querySelector('select').value,on:e.querySelector('[role=switch]').getAttribute('aria-checked')==='true'}}),r=SFCalc.subs(L,4);
       if(!L.some(function(s){return s.amt>0}))return bad('Add what one of them costs.');bad();
       put('.sc-l','You pay every year');put('.dp-span','That’s '+usd(r.month,true)+' a month.');put('.sc-a',usd(r.ten));put('.sc-b',usd(r.cut));put('.sc-bt',r.cut?'Put away monthly at 4%, about '+usd(r.grown)+' in 10 years':'Switch one off to see');
