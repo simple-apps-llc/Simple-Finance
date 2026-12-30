@@ -245,3 +245,11 @@ summary .sq{flex:1 1 auto;min-width:0}
 @media(prefers-reduced-motion:no-preference){html.js table.cmp.rv-t tbody tr>*{opacity:0;transform:translateY(12px)}
  html.js table.cmp.rv-t.in tbody tr>*{opacity:1;transform:none;transition:opacity .5s calc(var(--r)*60ms),transform .6s cubic-bezier(.2,.9,.25,1) calc(var(--r)*60ms)}
  html.js table.cmp.rv-t.in tbody tr>.us{transition-delay:calc(var(--r)*60ms + 90ms)}}
+
+/* thumbs: the review dots look the same, with room to tap around them */
+@media(max-width:760px),(pointer:coarse){.lp-rvs-d button{width:36px;height:44px;margin:-10px 0}}
+/* nothing behind a page top may widen the page (sticky parts keep working under clip) */
+main,.sp-aura{overflow-x:clip}.sp-aura canvas{max-width:100%}
+/* the download bar's words always end before the App Store button */
+.lp-dl .t,.sp-dl .t{min-width:0;overflow:hidden}.lp-dl .t b,.lp-dl .t span,.sp-dl .t b,.sp-dl .t span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:350px){.lp-dl img.ic,.sp-dl img.ic{display:none!important}}

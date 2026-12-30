@@ -1279,7 +1279,7 @@ body.nav-l .lp-index i{background:rgba(12,31,54,.22)}
 .lp-index a.on i{height:22px;background:#12B88B}
 .lp-index span{font:600 12px/1 var(--display);letter-spacing:.02em;white-space:nowrap;padding:6px 9px;border-radius:8px;
   background:#0C1F36;color:#fff;opacity:0;transform:translateX(6px);transition:opacity .25s,transform .35s var(--ease);pointer-events:none}
-.lp-index:hover span,.lp-index a:focus-visible span{opacity:1;transform:none}
+.lp-index,.lp-index.show,.lp-index a{pointer-events:none}.lp-index.show i{position:relative;pointer-events:auto}.lp-index i::after{content:"";position:absolute;inset:-10px -14px -10px -12px}.lp-index:hover span,.lp-index a:focus-visible span{opacity:1;transform:none}
 .lp-index a:hover i{background:#12B88B}
 @media (max-width:1100px){.lp-index{display:none}}
 
@@ -3037,7 +3037,7 @@ aria-label="Votre Mac, iPhone, iPad et Apple Watch se synchronisent avec votre p
   requestAnimationFrame(frame);
 })();
 </script>
-<div class="lp-dl" id="lp-dl" aria-hidden="true"><img class="ic" src="../help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>App de budget gratuite</b><span>Sans banque, sans compte</span></div><a class="cta lp-badge" tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-fr-home-bar&amp;mt=8" aria-label="Télécharger Simple Finance sur l’App Store"><img src="../help/img/appstore-badge-white.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a></div>
+<div class="lp-dl" id="lp-dl" aria-hidden="true"><img class="ic" src="../help/img/logo-180.png?v=2" alt="" width="40" height="40"><div class="t"><b>App gratuite</b><span>Sans accès bancaire</span></div><a class="cta lp-badge" tabindex="-1" href="https://apps.apple.com/app/apple-store/id6777039726?pt=128975610&amp;ct=web-fr-home-bar&amp;mt=8" aria-label="Télécharger Simple Finance sur l’App Store"><img src="../help/img/appstore-badge-white.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a></div>
 <script>
 (function(){try{
 var bar=document.getElementById('lp-dl'),hero=document.querySelector('.lp-cta'),fin=document.querySelector('.lp-final-cta');

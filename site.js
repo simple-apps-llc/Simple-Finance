@@ -70,7 +70,7 @@ if(!still)setInterval(function(){var now=performance.now(),dt=now-last;last=now;
   var b=w.firstChild;function set(o){w.classList.toggle('on',o);b.setAttribute('aria-expanded',o)}
   w.addEventListener('mouseenter',function(){clearTimeout(t);set(true)});w.addEventListener('mouseleave',function(){t=setTimeout(function(){set(false)},160)});
   b.addEventListener('click',function(e){if(e.detail===0)set(!w.classList.contains('on'));else set(true)});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});w.addEventListener('focusout',function(){set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});w.addEventListener('focusout',function(){set(false)});document.addEventListener('pointerdown',function(e){if(!w.contains(e.target))set(false)});
 })();
 
 /* Comparison tables: rows arrive in order the first time the table is seen. */
