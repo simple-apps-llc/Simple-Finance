@@ -10,8 +10,8 @@ var SFMap=(function(){
 if(typeof module!=='undefined')module.exports=SFMap;else(function(){
   var f=document.getElementById('mm');if(!f)return;
   var kind=f.dataset.calc,$=function(s){return f.querySelector(s)},all=function(s){return[].slice.call(f.querySelectorAll(s))},still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function usd(n){return(n<0?'−$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US')}
-  function read(i){var s=i.value.replace(/[$,%\s]/g,''),n=s===''?0:/^\d*\.?\d*$/.test(s)&&s!=='.'?+s:NaN,ok=n>=0&&n<=1e9;i.setAttribute('aria-invalid',!ok);return ok?n:null}
+  var _=SFX.t;function usd(n){n=Math.round(n);return SFX.money(n===0?0:n)}
+  function read(i){var n=SFX.num(i.value),ok;if(n===null)n=0;ok=n>=0&&n<=1e9;i.setAttribute('aria-invalid',!ok);return ok?n:null}
   function roll(e,to){var from=e._v===undefined?0:e._v,t0=performance.now();cancelAnimationFrame(e._r);e._v=to;if(still||document.hidden||!seen){e.textContent=usd(to);return}
     (function step(){var k=Math.min(1,(performance.now()-t0)/620),q=1-Math.pow(1-k,4);e.textContent=usd(from+(to-from)*q);if(k<1)e._r=requestAnimationFrame(step)})()}
   function bad(t){$('.dp-out').hidden=!!t;$('.dp-empty').hidden=!t;$('.dp-empty').textContent=t||''}
@@ -19,12 +19,12 @@ if(typeof module!=='undefined')module.exports=SFMap;else(function(){
   function bar(el,list,top){list.forEach(function(x,i){var s=el.children[i];if(!s){s=document.createElement('i');el.append(s);s.style.width='0%'}s.style.opacity=TINT[i%5];s.dataset.w=x.v/top*100});while(el.children.length>list.length)el.lastChild.remove();paint()}
   function paint(){if(seen)requestAnimationFrame(function(){all('[data-w]').forEach(function(e){e.style.width=e.dataset.w+'%'})})}
   function rows(s){return all(s+' .mm-row').map(function(r){return{n:r.querySelector('[name=n]').value,v:read(r.querySelector('[name=v]'))}})}
-  var RUN={worth:function(){var a=rows('.mm-own'),b=rows('.mm-owe');if(a.concat(b).some(function(x){return x.v===null}))return bad('Check the box marked in red.');
-      var r=SFMap.worth(a.map(function(x){return x.v}),b.map(function(x){return x.v}));if(!r.own&&!r.owe)return bad('Add something you own or owe.');bad();
+  var RUN={worth:function(){var a=rows('.mm-own'),b=rows('.mm-owe');if(a.concat(b).some(function(x){return x.v===null}))return bad(_('Check the box marked in red.'));
+      var r=SFMap.worth(a.map(function(x){return x.v}),b.map(function(x){return x.v}));if(!r.own&&!r.owe)return bad(_('Add something you own or owe.'));bad();
       roll($('.mm-net'),r.net);roll($('.mm-a'),r.own);roll($('.mm-b'),r.owe);var top=Math.max(r.own,r.owe);bar($('.mm-ba'),a,top);bar($('.mm-bb'),b,top);
-      $('.mm-say').textContent=r.owe===0?'You don’t owe anything.':r.net<0?'You owe more than you own right now. Paying down debt and saving both move this up.':'For every $1 you own, you owe '+Math.round(r.owe/r.own*100)+'¢.'},
-    split:function(){var p=read($('[name=pay]')),fr=$('[name=freq]').value,P=$('[data-s][aria-pressed=true]').dataset.s.split(',').map(Number);if(p===null)return bad('Check the box marked in red.');if(!p)return bad('Add what one paycheck brings home.');bad();
-      var r=SFMap.split(p,fr,P);roll($('.mm-net'),r.month);all('.mm-part').forEach(function(e,i){roll(e.querySelector('b'),r.by[i]);e.querySelector('em').textContent=P[i]+'%';e.querySelector('small').textContent=fr==='m'?'':usd(r.check[i])+' from each check';e.querySelector('i i').dataset.w=P[i]});paint()}};
+      $('.mm-say').textContent=r.owe===0?_('You don’t owe anything.'):r.net<0?_('You owe more than you own right now. Paying down debt and saving both move this up.'):SFX.en?'For every $1 you own, you owe '+Math.round(r.owe/r.own*100)+'¢.':_('For every {0} you own, you owe {1}.',SFX.money(1),SFX.money(Math.round(r.owe/r.own*100)/100,2))},
+    split:function(){var p=read($('[name=pay]')),fr=$('[name=freq]').value,P=$('[data-s][aria-pressed=true]').dataset.s.split(',').map(Number);if(p===null)return bad(_('Check the box marked in red.'));if(!p)return bad(_('Add what one paycheck brings home.'));bad();
+      var r=SFMap.split(p,fr,P);roll($('.mm-net'),r.month);all('.mm-part').forEach(function(e,i){roll(e.querySelector('b'),r.by[i]);e.querySelector('em').textContent=P[i]+'%';e.querySelector('small').textContent=fr==='m'?'':_('{0} from each check',usd(r.check[i]));e.querySelector('i i').dataset.w=P[i]});paint()}};
   f.addEventListener('input',function(){$('.dp-ex').hidden=true;RUN[kind]()});f.addEventListener('submit',function(e){e.preventDefault()});
   f.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
     if(b.dataset.s){all('[data-s]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});RUN[kind]()}

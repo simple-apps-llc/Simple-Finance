@@ -34,37 +34,36 @@ var PC=(function(){
 (function(){
   var f=document.getElementById('pc'),$=function(s){return f.querySelector(s)},list=$('.dp-list'),tpl=document.getElementById('pc-row'),out=$('.pc-checks'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
   var now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),mode='due';
-  function money(c){var n=Math.abs(c)/100;return(c<0?'−$':'$')+n.toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2})}
-  function day(t){return new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}
-  function num(i,max){var v=i.value.replace(/[$,\s]/g,''),ok=v===''||/^\d*\.?\d*$/.test(v)&&v!=='.'&&+v<=max;i.setAttribute('aria-invalid',!ok);return ok&&v!==''?+v:null}
-  function row(n,a,d){var r=tpl.content.firstElementChild.cloneNode(true),i=r.querySelectorAll('input');i[0].value=n;i[1].value=a;i[2].value=d;r.setAttribute('aria-label',n||'Bill');list.appendChild(r);tidy();return r}
-  function tidy(){var r=list.children;$('.dp-add').hidden=r.length>=20;[].forEach.call(r,function(e){var b=e.querySelector('.dp-x');b.hidden=r.length<2;b.setAttribute('aria-label','Remove '+(e.querySelector('[name=name]').value||'this bill'))})}
+  var _=SFX.t,day=SFX.day;function money(c){return SFX.money(c/100,c%100?2:0)}
+  function num(i,max){var v=SFX.num(i.value),ok=v===null||v<=max;i.setAttribute('aria-invalid',!ok);return ok?v:null}
+  function row(n,a,d){var r=tpl.content.firstElementChild.cloneNode(true),i=r.querySelectorAll('input');i[0].value=n;i[1].value=a;i[2].value=d;r.setAttribute('aria-label',n||_('Bill'));list.appendChild(r);tidy();return r}
+  function tidy(){var r=list.children;$('.dp-add').hidden=r.length>=20;[].forEach.call(r,function(e){var b=e.querySelector('.dp-x');b.hidden=r.length<2;b.setAttribute('aria-label',_('Remove {0}',e.querySelector('[name=name]').value||_('this bill')))})}
   function iso(t){return new Date(t).toISOString().slice(0,10)}
   var fri=today+((5-new Date(today).getUTCDay()+7)%7||7)*PC.DAY;f.first.value=iso(fri);f.first.min=iso(today);f.first.max=iso(today+31*PC.DAY);
-  [['Rent','1,250',1],['Car loan','310',12],['Phone','65',18],['Electric','120',22],['Card','90',26],['Internet','70',5]].forEach(function(b){row(b[0],b[1],b[2])});
+  [['Rent','1,250',1],['Car loan','310',12],['Phone','65',18],['Electric','120',22],['Card','90',26],['Internet','70',5]].forEach(function(b){row(_(b[0]),SFX.v(b[1]),b[2])});
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
   function draw(){
     var pay=num(f.pay,1e6),first=Date.parse(f.first.value+'T00:00:00Z'),ask='',bills=[];
     [].forEach.call(list.children,function(r){var i=r.querySelectorAll('input'),a=num(i[1],1e6),d=num(i[2],31);if(d!==null&&(d<1||d%1)){i[2].setAttribute('aria-invalid',true);d=null}
-      if(a&&d)bills.push({name:i[0].value.trim()||'Bill',amt:Math.round(a*100),day:d});else if(a&&!d)ask='Add the day '+(i[0].value.trim()||'that bill')+' is due (1 to 31) to include it.'});
+      if(a&&d)bills.push({name:i[0].value.trim()||_('Bill'),amt:Math.round(a*100),day:d});else if(a&&!d)ask=_('Add the day {0} is due (1 to 31) to include it.',i[0].value.trim()||_('that bill'))});
     var bad=!(first>=today&&first<=today+31*PC.DAY);f.first.setAttribute('aria-invalid',bad);
-    if(bad)ask='Pick your next payday, within the next month.';if(!pay)ask='Add what one paycheck brings in.';
+    if(bad)ask=_('Pick your next payday, within the next month.');if(!pay)ask=_('Add what one paycheck brings in.');
     $('.dp-ask').textContent=ask;$('.dp-ask').hidden=!ask;
     var ok=pay&&!bad;$('.dp-out').hidden=!ok;$('.dp-empty').hidden=!!ok;if(!ok)return;
     pay=Math.round(pay*100);var R=PC.plan(today,first,f.freq.value,pay,bills),short=R.checks.filter(function(c){return c.left<0}),low=R.checks.reduce(function(a,c){return c.left<a.left?c:a});
-    $('.pc-l').textContent=mode==='due'?'Tightest check':'Spend from every check';
-    $('.dp-when').textContent=mode==='due'?(low.left<0?money(-low.left)+' short':money(low.left)+' left'):R.even<0?'Bills are more than your pay':money(R.even);
-    $('.dp-span').textContent=mode==='due'?(short.length?'The '+day(low.at)+' check doesn’t cover its bills on its own.'+(R.even<0?' Over a year, neither do the others.':' Try “Same amount every check”.'):'on '+day(low.at)+', after the bills due before the next one.'):R.even<0?'Over a year, these checks don’t cover these bills.':R.start?'To begin, have '+money(R.start)+' already saved. After that, each check tops it back up in time.':'Set the rest aside, and the bigger bills are covered when they’re due.';
+    $('.pc-l').textContent=_(mode==='due'?'Tightest check':'Spend from every check');
+    $('.dp-when').textContent=mode==='due'?_(low.left<0?'{0} short':'{0} left',money(Math.abs(low.left))):R.even<0?_('Bills are more than your pay'):money(R.even);
+    $('.dp-span').textContent=mode==='due'?(short.length?_('The {0} check doesn’t cover its bills on its own.',day(low.at))+' '+_(R.even<0?'Over a year, neither do the others.':'Try “Same amount every check”.'):_('on {0}, after the bills due before the next one.',day(low.at))):R.even<0?_('Over a year, these checks don’t cover these bills.'):R.start?_('To begin, have {0} already saved. After that, each check tops it back up in time.',money(R.start)):_('Set the rest aside, and the bigger bills are covered when they’re due.');
     var was={};if(!still)[].forEach.call(out.querySelectorAll('[data-k]'),function(e){was[e.dataset.k]=e.getBoundingClientRect()});
     out.textContent='';
     R.checks.forEach(function(c,i){
       var li=el('li',c===low&&mode==='due'?'pc-c low':'pc-c'),h=el('div','pc-h'),w=el('div','pc-bar'),u=el('ul');
-      h.append(el('b','',day(c.at)),el('span',c.left<0&&mode==='due'?'neg':'',mode==='due'?(c.left<0?money(-c.left)+' short':money(c.left)+' left'):c.hold?money(c.hold)+' saved':'Savings used'));
+      h.append(el('b','',day(c.at)),el('span',c.left<0&&mode==='due'?'neg':'',mode==='due'?_(c.left<0?'{0} short':'{0} left',money(Math.abs(c.left))):c.hold?_('{0} saved',money(c.hold)):_('Savings used')));
       var part=Math.min(100,c.sum/pay*100);w.style.setProperty('--w',part+'%');w.style.setProperty('--i',i);w.setAttribute('aria-hidden','true');w.append(el('i'));
-      c.bills.forEach(function(b){var x=el('li');x.dataset.k=b.b.name+'|'+iso(b.at);x.append(el('span','n',b.b.name),el('span','d','due '+day(b.at)),el('span','a',money(b.b.amt)));u.append(x)});
-      if(!c.bills.length)u.append(el('li','none','No bills before the next check'));
+      c.bills.forEach(function(b){var x=el('li');x.dataset.k=b.b.name+'|'+iso(b.at);x.append(el('span','n',b.b.name),el('span','d',_('due {0}',day(b.at))),el('span','a',money(b.b.amt)));u.append(x)});
+      if(!c.bills.length)u.append(el('li','none',_('No bills before the next check')));
       li.append(h,w,u);out.append(li)});
-    var e=$('.pc-early');e.hidden=!R.early.length;e.textContent=R.early.length?'Due before your next payday, so it comes from money you already have: '+R.early.map(function(x){return x.b.name+' '+money(x.b.amt)+' ('+day(x.at)+')'}).join(', ')+'.':'';
+    var e=$('.pc-early');e.hidden=!R.early.length;e.textContent=R.early.length?_('Due before your next payday, so it comes from money you already have:')+' '+R.early.map(function(x){return x.b.name+' '+money(x.b.amt)+' ('+day(x.at)+')'}).join(', ')+'.':'';
     if(!still)[].forEach.call(out.querySelectorAll('[data-k]'),function(x,i){var a=was[x.dataset.k],b=x.getBoundingClientRect(),dx=a?a.left-b.left:0,dy=a?a.top-b.top:14;if(!a||Math.abs(dx)+Math.abs(dy)>2)x.animate([{transform:'translate('+dx+'px,'+dy+'px)',opacity:a?1:0},{transform:'none',opacity:1}],{duration:a?560:420,delay:a?0:i*22,easing:'cubic-bezier(.2,.9,.25,1)',fill:'backwards'})});
   }
   f.addEventListener('input',function(e){if(e.target.name==='name')tidy();$('.dp-ex').hidden=true;draw()});

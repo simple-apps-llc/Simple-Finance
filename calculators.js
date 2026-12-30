@@ -29,11 +29,11 @@ if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
   var f=document.getElementById('sc');if(!f)return;
   var kind=f.dataset.calc,$=function(s){return f.querySelector(s)},all=function(s){return[].slice.call(f.querySelectorAll(s))};
   var still=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg';
-  function usd(n,c){return(n<0?'−$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:c?2:0,maximumFractionDigits:c?2:0})}
-  function short(n){var a=Math.abs(n);return'$'+(a>=1e6?(n/1e6).toFixed(a>=1e7?0:1).replace(/\.0$/,'')+'M':a>=1e3?Math.round(n/1e3)+'K':Math.round(n))}
-  function span(m){var y=Math.floor(m/12),k=m%12,o=[];if(y)o.push(y+(y===1?' year':' years'));if(k||!y)o.push(k+(k===1?' month':' months'));return o.join(' ')}
-  function date(m){var d=new Date();d.setDate(1);d.setMonth(d.getMonth()+m);return d.toLocaleDateString('en-US',{month:'long',year:'numeric'})}
-  function read(i){var s=i.value.replace(/[$,%\s]/g,''),n=s===''?0:/^\d*\.?\d*$/.test(s)&&s!=='.'?+s:NaN,lo=+(i.dataset.lo||0),hi=+(i.dataset.hi||1e9),ok=n>=lo&&n<=hi;i.setAttribute('aria-invalid',!ok);return ok?n:null}
+  var _=SFX.t;
+  function usd(n,c){return SFX.money(n,c?2:0)}
+  function short(n){if(!SFX.en)return SFX.small(n);var a=Math.abs(n);return'$'+(a>=1e6?(n/1e6).toFixed(a>=1e7?0:1).replace(/\.0$/,'')+'M':a>=1e3?Math.round(n/1e3)+'K':Math.round(n))}
+  var span=SFX.span,date=function(m){return SFX.cap(SFX.month(m))};
+  function read(i){var n=SFX.num(i.value)||(SFX.num(i.value)===null?0:SFX.num(i.value)),lo=+(i.dataset.lo||0),hi=+(i.dataset.hi||1e9),ok=n>=lo&&n<=hi;i.setAttribute('aria-invalid',!ok);return ok?n:null}
 
   /* one clock for the figure and the line, so they move as one thing */
   var svg=$('.sc-svg'),cur=null,want=null,t0=0,raf=0,DUR=620,num=$('.sc-n'),tip=$('.dp-tip'),W=560,H=230,L=8,R=8,T=26,B=26,at=null;
@@ -66,33 +66,33 @@ if(typeof module!=='undefined')module.exports=SFCalc;else(function(){
   function bad(t){$('.dp-out').hidden=!!t;$('.dp-empty').hidden=!t;$('.dp-empty').textContent=t||''}
 
   var RUN={
-    fire:function(v){if(v.spend<=0||v.wdr<=0)return bad('Add what you’d spend in a year.');bad();var r=SFCalc.fire(v);
-      put('.sc-l',r.years===0?'You could stop':r.ok?'You could stop working at':'Not within 80 years');
-      put('.dp-span',r.years===0?'What you have already covers it.':r.ok?'That’s '+r.years+(r.years===1?' year':' years')+' from now.':'Try saving more, or spending a little less later.');
-      put('.sc-a',usd(r.need));put('.sc-b',usd(r.coast));put('.sc-bt',v.have>=r.coast?'You’re there: it can grow on its own by '+v.at:'Then it can grow on its own by '+v.at);
-      show({pts:r.pts,line:r.need,lineText:'What you need, '+short(r.need),x0:'Age '+v.age,x1:'Age '+r.age,n:r.age,fmt:function(n){return r.years===0?'Now':r.ok?String(Math.round(n)):'80+ years'},when:function(k){return'Age '+Math.round(v.age+k*r.years)}})},
-    goal:function(v){var ef=f.dataset.mode==='fund',g=ef?v.exp*v.mon:v.goal;if(g<=0)return bad(ef?'Add what you spend in a month.':'Add how much you want to save.');var r=SFCalc.goal({goal:g,have:v.have,add:v.add,apy:v.apy});
-      if(!r.ok)return bad('Add an amount to save each month to see the date.');bad();
-      put('.sc-l',r.months?'Time to go':'You’re there');put('.dp-span',r.months?'That’s '+date(r.months)+'.':'You have what you need.');
-      put('.sc-a',usd(g));put('.sc-at',ef?v.mon+(v.mon===1?' month':' months')+' of spending':'Your goal');put('.sc-b',usd(r.interest));
-      show({pts:r.pts,line:g,lineText:(ef?'Your cushion, ':'Your goal, ')+short(g),x0:'Today',x1:r.months?date(r.months):'Today',n:r.months,fmt:function(n){return r.months?span(Math.round(n)):'Done'},when:function(k){return date(Math.round(k*r.months))}})},
-    mort:function(v){if(v.price<=0)return bad('Add the price of the home.');if(v.down>=v.price)return bad('Your down payment covers the whole price, so there’s no loan.');bad();var r=SFCalc.mort(v),ti=v.ti||0;
-      put('.sc-l','Each month');put('.dp-span',(v.extra>0?'Plus the '+usd(v.extra)+' extra you’re adding. ':'')+(ti?usd(r.pay)+' for the loan, '+usd(ti)+' for taxes and insurance.':'For a '+usd(r.loan)+' loan. Taxes and insurance are separate.'));
-      put('.sc-a',usd(r.interest));put('.sc-at',r.saved>.5?usd(r.saved)+' less than without the extra':'over the whole loan');put('.sc-b',date(r.months));put('.sc-bt',r.sooner>0?span(r.sooner)+' sooner':'after '+span(r.months));
-      show({pts:r.pts,x0:'Today',x1:date(r.months),n:r.pay+ti,fmt:function(n){return usd(n)},when:function(k){return date(Math.round(k*(r.pts.length-1)))+', still owed'}})},
-    grow:function(v){if(!(v.have>0||v.add>0))return bad('Add something to start with, or an amount each month.');bad();var r=SFCalc.grow(v);
-      put('.sc-l','You’d have about');put('.dp-span','After '+span(r.months)+'.');put('.sc-a',usd(r.put));put('.sc-b',usd(r.earned));put('.sc-bt',r.end>0?Math.round(r.earned/r.end*100)+'% of the total':'');
-      show({pts:r.pts,x0:'Today',x1:date(r.months),n:r.end,fmt:function(n){return usd(n)},when:function(k){return k<.01?'Today':'After '+span(Math.max(1,Math.round(k*r.months)))}})},
+    fire:function(v){if(v.spend<=0||v.wdr<=0)return bad(_('Add what you’d spend in a year.'));bad();var r=SFCalc.fire(v);
+      put('.sc-l',_(r.years===0?'You could stop':r.ok?'You could stop working at':'Not within 80 years'));
+      put('.dp-span',r.years===0?_('What you have already covers it.'):r.ok?_('That’s {0} from now.',span(r.years*12)):_('Try saving more, or spending a little less later.'));
+      put('.sc-a',usd(r.need));put('.sc-b',usd(r.coast));put('.sc-bt',_(v.have>=r.coast?'You’re there: it can grow on its own by {0}':'Then it can grow on its own by {0}',v.at));
+      show({pts:r.pts,line:r.need,lineText:_('What you need, {0}',short(r.need)),x0:_('Age {0}',v.age),x1:_('Age {0}',r.age),n:r.age,fmt:function(n){return r.years===0?_('Now'):r.ok?String(Math.round(n)):_('80+ years')},when:function(k){return _('Age {0}',Math.round(v.age+k*r.years))}})},
+    goal:function(v){var ef=f.dataset.mode==='fund',g=ef?v.exp*v.mon:v.goal;if(g<=0)return bad(_(ef?'Add what you spend in a month.':'Add how much you want to save.'));var r=SFCalc.goal({goal:g,have:v.have,add:v.add,apy:v.apy});
+      if(!r.ok)return bad(_('Add an amount to save each month to see the date.'));bad();
+      put('.sc-l',_(r.months?'Time to go':'You’re there'));put('.dp-span',r.months?_('That’s {0}.',SFX.month(r.months)):_('You have what you need.'));
+      put('.sc-a',usd(g));put('.sc-at',ef?_(v.mon===1?'{0} month of spending':'{0} months of spending',v.mon):_('Your goal'));put('.sc-b',usd(r.interest));
+      show({pts:r.pts,line:g,lineText:_(ef?'Your cushion, {0}':'Your goal, {0}',short(g)),x0:_('Today'),x1:r.months?date(r.months):_('Today'),n:r.months,fmt:function(n){return r.months?span(Math.round(n)):_('Done')},when:function(k){return date(Math.round(k*r.months))}})},
+    mort:function(v){if(v.price<=0)return bad(_('Add the price of the home.'));if(v.down>=v.price)return bad(_('Your down payment covers the whole price, so there’s no loan.'));bad();var r=SFCalc.mort(v),ti=v.ti||0;
+      put('.sc-l',_('Each month'));put('.dp-span',(v.extra>0?_('Plus the {0} extra you’re adding.',usd(v.extra))+' ':'')+(ti?_('{0} for the loan, {1} for taxes and insurance.',usd(r.pay),usd(ti)):_('For a {0} loan. Taxes and insurance are separate.',usd(r.loan))));
+      put('.sc-a',usd(r.interest));put('.sc-at',r.saved>.5?_('{0} less than without the extra',usd(r.saved)):_('over the whole loan'));put('.sc-b',date(r.months));put('.sc-bt',r.sooner>0?_('{0} sooner',span(r.sooner)):_('after {0}',span(r.months)));
+      show({pts:r.pts,x0:_('Today'),x1:date(r.months),n:r.pay+ti,fmt:function(n){return usd(n)},when:function(k){return _('{0}, still owed',date(Math.round(k*(r.pts.length-1))))}})},
+    grow:function(v){if(!(v.have>0||v.add>0))return bad(_('Add something to start with, or an amount each month.'));bad();var r=SFCalc.grow(v);
+      put('.sc-l',_('You’d have about'));put('.dp-span',_('After {0}',span(r.months))+'.');put('.sc-a',usd(r.put));put('.sc-b',usd(r.earned));put('.sc-bt',r.end>0?_('{0}% of the total',Math.round(r.earned/r.end*100)):'');
+      show({pts:r.pts,x0:_('Today'),x1:date(r.months),n:r.end,fmt:function(n){return usd(n)},when:function(k){return k<.01?_('Today'):_('After {0}',span(Math.max(1,Math.round(k*r.months))))}})},
     subs:function(){var L=all('.sc-sub').map(function(e){return{amt:read(e.querySelector('[name=amt]'))||0,per:e.querySelector('select').value,on:e.querySelector('[role=switch]').getAttribute('aria-checked')==='true'}}),r=SFCalc.subs(L,4);
-      if(!L.some(function(s){return s.amt>0}))return bad('Add what one of them costs.');bad();
-      put('.sc-l','You pay every year');put('.dp-span','That’s '+usd(r.month,true)+' a month.');put('.sc-a',usd(r.ten));put('.sc-b',usd(r.cut));put('.sc-bt',r.cut?'Put away monthly at 4%, about '+usd(r.grown)+' in 10 years':'Switch one off to see');
-      show({pts:r.pts,x0:'Today',x1:'10 years',n:r.year,fmt:function(n){return usd(n)},when:function(k){return k<.05?'Today':'After '+span(Math.round(k*120))}})}
+      if(!L.some(function(s){return s.amt>0}))return bad(_('Add what one of them costs.'));bad();
+      put('.sc-l',_('You pay every year'));put('.dp-span',_('That’s {0} a month.',usd(r.month,true)));put('.sc-a',usd(r.ten));put('.sc-b',usd(r.cut));put('.sc-bt',r.cut?_('Put away monthly at 4%, about {0} in 10 years',usd(r.grown)):_('Switch one off to see'));
+      show({pts:r.pts,x0:_('Today'),x1:span(120),n:r.year,fmt:function(n){return usd(n)},when:function(k){return k<.05?_('Today'):_('After {0}',span(Math.round(k*120)))}})}
   };
   function go(){var v={};all('input[name]').forEach(function(i){if(!i.closest('.sc-sub')&&!i.closest('[hidden]'))v[i.name]=read(i)});
-    for(var k in v)if(v[k]===null)return bad('Check the box marked in red.');RUN[kind](v)}
+    for(var k in v)if(v[k]===null)return bad(_('Check the box marked in red.'));RUN[kind](v)}
   function fill(r){var a=+r.min,b=+r.max;r.style.setProperty('--f',Math.max(0,Math.min(100,(r.value-a)/(b-a)*100))+'%')}
   all('.sc-f').forEach(function(x){var i=x.querySelector('input[name]'),r=x.querySelector('input[type=range]');if(!r)return;fill(r);
-    r.addEventListener('input',function(){i.value=(+r.value).toLocaleString('en-US');fill(r)});i.addEventListener('input',function(){var n=read(i);if(n!==null){r.value=n;fill(r)}})});
+    r.addEventListener('input',function(){i.value=SFX.n(+r.value);fill(r)});i.addEventListener('input',function(){var n=read(i);if(n!==null){r.value=n;fill(r)}})});
   f.addEventListener('input',function(){$('.dp-ex').hidden=true;go()});f.addEventListener('submit',function(e){e.preventDefault()});
   f.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
     if(b.dataset.m){f.dataset.mode=b.dataset.m;all('[data-m]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});all('[data-only]').forEach(function(x){x.hidden=x.dataset.only!==b.dataset.m});go()}
