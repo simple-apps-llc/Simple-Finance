@@ -3,6 +3,10 @@
   var btns=document.querySelectorAll('.find-btn'); if(!btns.length||!window.HTMLDialogElement) return;
   var dlg,inp,out,data,sel=-1,from;
   var N={c:'Calculators you can use now',f:'In the app',p:'Pages',h:'Help'},ORDER=['c','f','p','h'],MAX={c:9,f:6,p:4,h:6};
+  var SKIP=/^(a|an|the|my|with|to|do|i|how|is|it|in|of|for|and|or|can|on|your|me|does|what)$/,SAME={couple:'partner',couples:'partner',spouse:'partner',husband:'partner',wife:'partner',girlfriend:'partner',boyfriend:'partner',house:'home',loan:'loan',cc:'credit card',stock:'stocks',crypto:'crypto',mint:'mint',cost:'price',free:'free',password:'login',security:'lock',excel:'spreadsheet',paycheque:'paycheck',salary:'paycheck'};
+  /* one letter wrong, missing, extra or swapped still counts */
+  function near(a,b){if(a===b)return true;var i=0,x=a.length,y=b.length;if(Math.abs(x-y)>1)return false;while(i<x&&i<y&&a[i]===b[i])i++;return x===y?a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2)):x>y?a.slice(i+1)===b.slice(i):a.slice(i)===b.slice(i+1)}
+  function hit(q,t,x,loose){if(t.indexOf(' '+q)>=0)return 5;if(x.indexOf(' '+q)>=0)return 2;if(q.length>3&&(t+x).indexOf(q)>=0)return 1;if(loose&&q.length>4&&(t+x).split(' ').some(function(z){return z.length>3&&(near(q,z)||near(q,z.slice(0,q.length)))}))return 1;return 0}
   function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'')}
   function build(){
     var st=document.createElement('style');
@@ -24,12 +28,14 @@
   function row(r){var a=document.createElement('a');a.href=r[3];var b=document.createElement('b');b.textContent=r[1];a.appendChild(b);if(r[2]){var s=document.createElement('small');s.textContent=r[2];a.appendChild(s)}return a}
   function draw(){
     if(!data)return; var w=norm(inp.value).split(/[^a-z0-9%]+/).filter(Boolean),g={c:[],f:[],p:[],h:[]}; sel=-1; out.textContent='';
-    data.forEach(function(r){
+    var all=w,loose=0; w=w.filter(function(x){return!SKIP.test(x)}); if(!w.length)w=all;
+    function look(){data.forEach(function(r){
       if(!w.length){if(r[0]==='c')g.c.push([0,r]);return}
       var t=r._t||(r._t=' '+norm(r[1]).replace(/[^a-z0-9%]+/g,' ')),x=r._x||(r._x=' '+norm(r[2]+' '+r[4]).replace(/[^a-z0-9%]+/g,' ')),s=0;
-      for(var i=0;i<w.length;i++){var k=t.indexOf(' '+w[i])>=0?5:x.indexOf(' '+w[i])>=0?2:(w[i].length>3&&(t+x).indexOf(w[i])>=0)?1:0;if(!k)return;s+=k}
+      for(var i=0;i<w.length;i++){var k=Math.max(hit(w[i],t,x,loose),SAME[w[i]]?hit(SAME[w[i]],t,x,0):0);if(!k)return;s+=k}
       g[r[0]].push([s,r]);
-    });
+    })}
+    look(); if(w.length&&!g.c.length&&!g.f.length&&!g.p.length&&!g.h.length){loose=1;look()}
     var any=0; ORDER.forEach(function(k){if(!g[k].length)return;any=1;var h=document.createElement('h3');h.textContent=N[k];out.appendChild(h);g[k].sort(function(a,b){return b[0]-a[0]}).slice(0,MAX[k]).forEach(function(z){out.appendChild(row(z[1]))})});
     if(!any){var e=document.createElement('p');e.className='sfs-e';e.textContent='Nothing by that name. Try a shorter word.';out.appendChild(e);out.appendChild(row(['','Ask us','We read every message','/help/contact']))}
     out.scrollTop=0;
